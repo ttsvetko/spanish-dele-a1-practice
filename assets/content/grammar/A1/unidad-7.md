@@ -32,12 +32,10 @@ PONER significa colocar algo y TRAER significa llevar algo hacia el lugar donde 
 
 Прякото допълнение назовава човека или предмета, върху който директно се извършва действието. Отговаря на „кого?“ или „какво?“. Когато вече е ясно за кой предмет говорим, можем да заменим съществителното с LO, LA, LOS или LAS. Изборът зависи от граматическия род и число на заменяната дума, а не от пола на говорещия.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El objeto directo nombra a la persona o cosa que recibe directamente la acción del verbo. Cuando ya sabemos de qué persona o cosa hablamos, podemos sustituir el nombre por LO, LA, LOS o LAS. El pronombre concuerda en género y número con el nombre sustituido.
 
-</details>
 
 | Род и число | Местоимение | Пример |
 | --- | --- | --- |
@@ -56,12 +54,10 @@ El objeto directo nombra a la persona o cosa que recibe directamente la acción 
 
 Когато местоимението замества пряко допълнение, то обикновено стои НЕПОСРЕДСТВЕНО ПРЕД спрегнатия глагол: LO TOMO, LA COMPRO, LOS PREPARO, LAS COMO. Ако назовем предмета в началото на изречението, за да го откроим, повтаряме и местоимението пред глагола: EL PESCADO, LO COCINO AL VAPOR. Това не е излишно повторение, а нормална конструкция в испанския.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El pronombre de objeto directo suele colocarse inmediatamente DELANTE del verbo conjugado: LO TOMO, LA COMPRO, LOS PREPARO, LAS COMO. Si mencionamos el objeto al principio para destacarlo, repetimos también el pronombre delante del verbo: EL PESCADO, LO COCINO AL VAPOR.
 
-</details>
 
 **Примери**
 
@@ -73,12 +69,10 @@ El pronombre de objeto directo suele colocarse inmediatamente DELANTE del verbo 
 
 Важна особеност от Unidad 7: НЕ използваме LO/LA/LOS/LAS, когато прякото допълнение е съществително БЕЗ определител или притежателен/показателен определител. Например: ¿Esta sopa lleva cebolla? — No, no lleva. Не казваме *No, no la lleva*, ако говорим за лук като неопределена съставка. Но ако говорим за конкретната супа или за конкретната съставка, която вече е назована с определител, използваме местоимението: ¿La cebolla? — No, no la lleva. Сравнявай дали съществителното е конкретно определено, а не просто дали е споменато преди.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 En esta unidad hay una regla importante: NO usamos LO/LA/LOS/LAS cuando el objeto directo es un nombre SIN determinante (artículo, posesivo o demostrativo). Por ejemplo: ¿Esta sopa lleva cebolla? — No, no lleva. En cambio, si hablamos de un objeto determinado, usamos el pronombre: ¿La cebolla? — No, no la lleva.
 
-</details>
 
 | Ситуация | Пример | Защо? |
 | --- | --- | --- |
@@ -96,12 +90,10 @@ En esta unidad hay una regla importante: NO usamos LO/LA/LOS/LAS cuando el objet
 
 DE често посочва основната съставка, вида или съдържанието: SOPA DE VERDURAS (зеленчукова супа), TORTILLA DE PATATAS (тортиля с картофи), ZUMO DE NARANJA (портокалов сок). CON въвежда добавка или нещо, с което храната се комбинира/сервира: CAFÉ CON LECHE (кафе с мляко), CARNE CON PATATAS (месо с картофи). При въпрос за съставка използваме ¿DE QUÉ ES…? — ¿De qué es la sopa? — Es de verduras. При въпрос за добавка/гарнитура: ¿CON QUÉ VIENE…? — ¿El pollo viene con ensalada?
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 DE indica a menudo el ingrediente principal, el tipo o el contenido: SOPA DE VERDURAS, TORTILLA DE PATATAS, ZUMO DE NARANJA. CON introduce algo que se añade o acompaña: CAFÉ CON LECHE, CARNE CON PATATAS. Para preguntar por el ingrediente usamos ¿DE QUÉ ES…? y para preguntar por el acompañamiento podemos usar ¿CON QUÉ VIENE…?
 
-</details>
 
 **Примери**
 
@@ -114,12 +106,10 @@ DE indica a menudo el ingrediente principal, el tipo o el contenido: SOPA DE VER
 
 За да попитаме какъв вид храна е нещо, използваме ¿QUÉ ES…? — ¿Qué es la merluza? — Un pescado. За да уточним дали е месо или риба: ¿Es carne o pescado? За съставките използваме ¿QUÉ LLEVA…? — El guacamole, ¿qué lleva? — Lleva aguacate, tomate, cebolla, limón y sal. LLEVAR тук означава „съдържам/имам като съставка“, а не „нося върху себе си“. В отговора често може да се пропусне повторението на подлога.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para preguntar qué tipo de alimento es algo usamos ¿QUÉ ES…?: ¿Qué es la merluza? — Un pescado. Para preguntar por los ingredientes usamos ¿QUÉ LLEVA…?: El guacamole, ¿qué lleva? — Lleva aguacate, tomate, cebolla, limón y sal. Aquí LLEVAR significa contener o tener como ingrediente.
 
-</details>
 
 **Примери**
 
@@ -131,12 +121,10 @@ Para preguntar qué tipo de alimento es algo usamos ¿QUÉ ES…?: ¿Qué es la 
 
 Думите за начина на приготвяне често са прилагателни и се съгласуват с храната по род и число: CRUDO/CRUDA/CRUDOS/CRUDAS; FRITO/FRITA/FRITOS/FRITAS; COCIDO/COCIDA/COCIDOS/COCIDAS; ASADO/ASADA/ASADOS/ASADAS; GUISADO/GUISADA/GUISADOS/GUISADAS; SALTEADO/A/OS/AS. При изрази с A/AL използваме: A LA PLANCHA (на плоча), A LA PARRILLA (на скара), AL HORNO (на фурна), AL VAPOR (на пара).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Las palabras que describen cómo está preparado un alimento concuerdan con el nombre en género y número: CRUDO/A/OS/AS, FRITO/A/OS/AS, COCIDO/A/OS/AS, ASADO/A/OS/AS, GUISADO/A/OS/AS y SALTEADO/A/OS/AS. También usamos expresiones: A LA PLANCHA, A LA PARRILLA, AL HORNO y AL VAPOR.
 
-</details>
 
 | Мъжки род | Женски род | Множествено число |
 | --- | --- | --- |
@@ -154,12 +142,10 @@ Las palabras que describen cómo está preparado un alimento concuerdan con el n
 
 В заведенията учебникът препоръчва учтивите форми USTED/USTEDES. Персоналът може да попита ¿Qué desea? (Какво желаете?), ¿Qué le pongo? (Какво да Ви сложа?), ¿Para beber? (За пиене?), ¿Alguna cosa de postre? (Нещо за десерт?). Клиентът може да поръча с PARA MÍ… (За мен…), UNA… POR FAVOR, а за допълнително — ¿Me pone otra agua? / ¿Me trae un poco más de pan? За сметката: ¿Cuánto es?, ¿Qué le debo?, La cuenta, por favor. В менюто: DE PRIMERO / DE ENTRANTE (за предястие), DE SEGUNDO / PLATO PRINCIPAL (за основно), DE POSTRE (за десерт).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 En los bares y restaurantes es habitual usar USTED o USTEDES para dirigirse a los clientes. El personal puede preguntar ¿Qué desea?, ¿Qué le pongo?, ¿Para beber? o ¿Alguna cosa de postre? El cliente puede pedir con PARA MÍ… o UNA… POR FAVOR. Para pedir algo más: ¿Me pone otra agua? / ¿Me trae un poco más de pan? Para pagar: ¿Cuánto es?, ¿Qué le debo? o La cuenta, por favor.
 
-</details>
 
 **Примери**
 
@@ -172,12 +158,10 @@ En los bares y restaurantes es habitual usar USTED o USTEDES para dirigirse a lo
 
 Когато описваме последователността на ястията или поръчката, използваме PRIMERO (първо), DESPUÉS (след това), а за избор можем да кажем PARA MÍ… (за мен…). Тези думи не променят формата на глагола; служат за подреждане на информацията.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para ordenar los platos o explicar la secuencia usamos PRIMERO y DESPUÉS. Para indicar nuestra elección podemos decir PARA MÍ… Estas expresiones no cambian la forma del verbo.
 
-</details>
 
 **Примери**
 
