@@ -18,6 +18,7 @@ export class LearningTestPlayerComponent implements OnInit {
   loading = true;
   error = '';
   submitted = false;
+  visibleHints: Record<string, boolean> = {};
   answers: Record<string, any> = {};
   score = 0;
   maxScore = 0;
@@ -52,6 +53,8 @@ export class LearningTestPlayerComponent implements OnInit {
   }
 
   fillPrompt(text: string): string { return text.replace(/\{\{[^}]+\}\}/g, '_____'); }
+
+  toggleHint(questionId: string): void { this.visibleHints[questionId] = !this.visibleHints[questionId]; }
 
   matchingOptions(questionId: string): string[] {
     const question = this.getQuestion(questionId);
@@ -165,5 +168,5 @@ export class LearningTestPlayerComponent implements OnInit {
     return Math.round(this.gradeQuestion(question) * 100) / 100;
   }
 
-  restart(): void { this.answers = {}; this.submitted = false; this.score = 0; this.maxScore = 0; }
+  restart(): void { this.answers = {}; this.visibleHints = {}; this.submitted = false; this.score = 0; this.maxScore = 0; }
 }
