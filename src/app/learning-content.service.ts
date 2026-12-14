@@ -75,7 +75,7 @@ function validateTest(value: unknown): LearningTest {
           throw new Error('Невалидни допустими отговори в пропуск на въпрос ' + id + '.');
         }
       }
-      const placeholders = [...String(raw['text']).matchAll(/\\{\\{([^}]+)\\}\\}/g)].map(match => match[1]);
+      const placeholders = [...String(raw['text']).matchAll(/\{\{([^}]+)\}\}/g)].map(match => match[1]);
       if (placeholders.length !== blankIds.length || blankIds.some(blankId => !placeholders.includes(blankId))) {
         throw new Error('Пропуските в текста и blanks не съвпадат във въпрос ' + id + '.');
       }
