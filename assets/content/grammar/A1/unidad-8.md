@@ -28,12 +28,10 @@ Los nombres contables se pueden contar por unidades y tienen singular y plural: 
 
 При броимите съществителни в единствено число използваме un/una, algún/alguna или ningún/ninguna. В множествено число Unidad 8 използва varios/varias, както и poco, bastante, mucho и demasiado. Количествената дума се съгласува със съществителното по род и число: pocos parques, pocas plazas, demasiados coches, demasiadas tiendas.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Con los nombres contables usamos un/una, algún/alguna y ningún/ninguna en singular. En plural podemos usar varios/varias, pocos/pocas, bastantes, muchos/muchas y demasiados/demasiadas. Los cuantificadores concuerdan con el nombre en género y número, excepto bastante, que solo concuerda en número.
 
-</details>
 
 | Форма | Мъжки род | Женски род |
 | --- | --- | --- |
@@ -56,12 +54,10 @@ Con los nombres contables usamos un/una, algún/alguna y ningún/ninguna en sing
 
 Изборът зависи от това дали съществителното назовава отделни единици, които можем да преброим, или количество/маса/общо явление. При БРОИМИ съществителни можем да посочим единичен предмет: un parque (един парк), algún parque (някакъв парк), ningún parque (нито един парк). В множествено число използваме varios parques (няколко парка), pocos parques (малко паркове), muchos parques (много паркове), demasiados parques (прекалено много паркове). При НЕБРОИМИ съществителни не броим отделни единици, затова в този смисъл не казваме un tráfico, algún tráfico, ningún tráfico или varios tráficos. Вместо това говорим за количество: poco tráfico, bastante tráfico, mucho tráfico, demasiado tráfico. За липса казваме No hay tráfico или No hay nada de tráfico. Важно: това не означава, че неброимите съществителни не могат да имат количествена характеристика. Могат — просто използваме количествени думи за количество, а не за отделни единици. Същото разграничение важи за gente: mucha gente / poca gente, но не много/малко хора като *muchas gentes* в този смисъл.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 La elección depende de si el nombre se refiere a unidades que podemos contar o a una cantidad, una masa o un fenómeno general. Con nombres CONTABLES podemos señalar una unidad: un parque, algún parque, ningún parque. En plural usamos varios parques, pocos parques, muchos parques o demasiados parques. Con nombres NO CONTABLES no contamos unidades individuales; por eso, en este sentido, no decimos un tráfico, algún tráfico, ningún tráfico ni varios tráficos. Expresamos una cantidad: poco tráfico, bastante tráfico, mucho tráfico, demasiado tráfico. Para indicar ausencia decimos No hay tráfico o No hay nada de tráfico. Los nombres no contables también admiten cuantificadores; lo que cambia es el tipo de cuantificador y la forma gramatical.
 
-</details>
 
 | Функция | Броими · contables | Неброими · no contables |
 | --- | --- | --- |
@@ -86,12 +82,10 @@ La elección depende de si el nombre se refiere a unidades que podemos contar o 
 
 Количествената дума се съгласува със съществителното. При броими съществителни в множествено число използваме форми за множествено число: pocos parques, muchas plazas, demasiados coches. При неброими съществителни в този урок съществителното остава в единствено число и количествената дума също е в единствено число: poco tráfico, mucha gente, demasiada contaminación. POCO, MUCHO и DEMASIADO се променят по род и число: poco/poca/pocos/pocas; mucho/mucha/muchos/muchas; demasiado/demasiada/demasiados/demasiadas. BASTANTE се променя само по число: bastante/bastantes, но не и по род. Затова казваме bastante tráfico и bastante gente, но bastantes parques и bastantes plazas. NINGÚN/NINGUNA и ALGÚN/ALGUNA в тази тема се използват с броими съществителни в единствено число, защото посочват или отричат една отделна единица. Не ги използваме с неброими съществителни като tráfico или gente в същия смисъл.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El cuantificador concuerda con el nombre. Con nombres contables en plural usamos formas plurales: pocos parques, muchas plazas, demasiados coches. Con nombres no contables, el nombre aparece en singular y el cuantificador también: poco tráfico, mucha gente, demasiada contaminación. POCO, MUCHO y DEMASIADO cambian en género y número. BASTANTE cambia solo en número: bastante tráfico / bastante gente, pero bastantes parques / bastantes plazas. ALGÚN/ALGUNA y NINGÚN/NINGUNA se usan aquí con nombres contables singulares porque señalan o niegan una unidad individual; no se usan con nombres no contables como tráfico o gente con ese mismo significado.
 
-</details>
 
 | Съществително | Малко | Доста | Много | Прекалено много |
 | --- | --- | --- | --- | --- |
@@ -110,12 +104,10 @@ El cuantificador concuerda con el nombre. Con nombres contables en plural usamos
 
 Тук има две употреби, които не бива да се смесват. Когато думата стои ПРЕД съществително от мъжки род в единствено число, използваме съкратените форми UN, ALGÚN и NINGÚN: un parque (един парк), algún parque (някакъв парк), ningún parque (нито един парк). Формите UN/ALGÚN/NINGÚN не се използват самостоятелно. Когато съществителното се пропуска, използваме UNO, ALGUNO и NINGUNO: ¿Hay algún parque? — Sí, hay uno. / No, no hay ninguno. При женски род формите са UNA, ALGUNA и NINGUNA: una plaza, alguna plaza, ninguna plaza; ако съществителното се пропусне, остават una, alguna и ninguna: ¿Hay alguna plaza? — Sí, hay una. / No, no hay ninguna. В отрицателно изречение NINGÚN/NINGUNA обикновено се използват с NO: No hay ningún parque. Това е нормалното испанско двойно отрицание: NO + глагол + NINGÚN/NINGUNA или NINGUNO/NINGUNA.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Hay que distinguir dos usos. DELANTE de un nombre masculino singular usamos UN, ALGÚN y NINGÚN: un parque, algún parque, ningún parque. Estas formas no se usan solas. Cuando omitimos el nombre, usamos UNO, ALGUNO y NINGUNO: ¿Hay algún parque? — Sí, hay uno. / No, no hay ninguno. Con nombres femeninos usamos UNA, ALGUNA y NINGUNA: una plaza, alguna plaza, ninguna plaza. Si omitimos el nombre, mantenemos las formas femeninas: ¿Hay alguna plaza? — Sí, hay una. / No, no hay ninguna. En las frases negativas, NINGÚN/NINGUNA suelen aparecer con NO: No hay ningún parque.
 
-</details>
 
 | Преди съществително | Когато съществителното се пропуска |
 | --- | --- |
@@ -137,12 +129,10 @@ Hay que distinguir dos usos. DELANTE de un nombre masculino singular usamos UN, 
 
 MUCHO се използва с много съществителни и се съгласува с тях: muchos parques, mucha gente, mucho tráfico. MUY стои пред прилагателно или наречие и не се съгласува: muy tranquilo, muy cerca. Сравни: Hay mucho tráfico (има много движение) и El barrio es muy tranquilo (кварталът е много спокоен). След глагол MUCHO също може да означава „много“: Me gusta mucho este barrio.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 MUCHO acompaña a nombres y concuerda con ellos: muchos parques, mucha gente, mucho tráfico. MUY va delante de adjetivos o adverbios y no cambia: muy tranquilo, muy cerca. MUCHO también puede aparecer después del verbo: Me gusta mucho este barrio.
 
-</details>
 
 **Примери**
 
@@ -154,12 +144,10 @@ MUCHO acompaña a nombres y concuerda con ellos: muchos parques, mucha gente, mu
 
 За да попитаме дали нещо съществува или има наблизо, използваме ¿Hay…? При броими съществителни в единствено число можем да използваме un/una или algún/alguna: ¿Hay una farmacia? / ¿Hay alguna farmacia por aquí cerca? За конкретно място използваме ESTAR: ¿Dónde está la farmacia? HAY отговаря на въпроса „има ли?“, а ESTAR — „къде се намира?“.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para preguntar por la existencia usamos ¿Hay…? Con nombres contables en singular podemos usar un/una o algún/alguna: ¿Hay una farmacia? ¿Hay alguna farmacia por aquí cerca? Para preguntar por la ubicación de un lugar concreto usamos ESTAR: ¿Dónde está la farmacia?
 
-</details>
 
 **Примери**
 
@@ -171,12 +159,10 @@ Para preguntar por la existencia usamos ¿Hay…? Con nombres contables en singu
 
 За да подчертаем какво най-много или най-малко ни харесва, използваме LO QUE MÁS / MENOS ME GUSTA… ES/SON + съществително или LO QUE MÁS / MENOS ME GUSTA… ES QUE + изречение. Формата ES или SON зависи от това какво следва в израза.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para destacar una preferencia usamos LO QUE MÁS / MENOS ME GUSTA… ES/SON + nombre, o LO QUE MÁS / MENOS ME GUSTA… ES QUE + frase.
 
-</details>
 
 **Примери**
 
@@ -187,12 +173,10 @@ Para destacar una preferencia usamos LO QUE MÁS / MENOS ME GUSTA… ES/SON + no
 
 За местоположение и ориентиране използваме: a la derecha (вдясно), a la izquierda (вляво), al lado de (до), al final de (в края на), en la esquina (на ъгъла), sigue todo recto (продължи направо), gira (завий). За разстояние: está a unos 200 metros / a unos 20 minutos; está muy cerca, bastante lejos, un poco lejos.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para dar indicaciones usamos A LA DERECHA, A LA IZQUIERDA, AL LADO DE, AL FINAL DE, EN LA ESQUINA, SIGUE TODO RECTO y GIRA. Para indicar distancia: está a unos 200 metros, a unos 20 minutos, muy cerca o bastante lejos.
 
-</details>
 
 **Примери**
 
