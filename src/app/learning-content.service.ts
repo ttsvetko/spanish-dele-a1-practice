@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { LearningLevel, LearningTest } from './learning-content.models';
+import { LearningTest } from './learning-content.models';
 
 const CONTENT_ROOT = 'assets/content/tests/';
 const QUESTION_TYPES = new Set(['single-choice', 'multiple-choice', 'short-answer', 'fill-in-the-blanks', 'matching', 'ordering', 'true-false', 'dropdown', 'categorization']);
