@@ -5,3 +5,15 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{overflow-x:hidden
 @media(max-width:780px){.shell{padding:12px}.layout{display:flex;flex-direction:column;gap:14px;margin-top:16px}.side{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;gap:5px;padding:8px;border-radius:14px;scrollbar-width:thin}.side small{display:none}#unitNav{display:contents}.navbtn{flex:0 0 auto;width:auto;min-height:42px;padding:9px 11px;font-size:13px}.navbtn .n{width:auto;margin-right:5px}.main{width:100%}.hero{border-radius:18px;padding:22px 18px}.hero:after{right:-15px;top:-30px;font-size:170px}.panel{padding:17px}.unitgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.twocol{grid-template-columns:1fr}.sectionhead{align-items:flex-start;flex-wrap:wrap}}
 @media(max-width:520px){body{font-size:15px}.shell{padding:10px}.top{flex-direction:row;align-items:center;flex-wrap:wrap;padding-bottom:14px}.brand{font-size:18px}.tag{font-size:11px}.hero{padding:20px 16px}.hero h1{font-size:clamp(29px,9vw,40px)}.hero p{font-size:14px}.stats{gap:8px 14px;flex-wrap:wrap}.unitgrid{grid-template-columns:1fr}.unitcard{padding:15px}.sectionhead h2{font-size:23px}.panel{padding:14px;border-radius:14px}.lang{padding:14px}.question{font-size:17px}.option{min-height:46px}.action,.secondary{min-height:44px}.flash{min-height:190px;padding:22px 14px}.flash .big{font-size:clamp(22px,7vw,28px);overflow-wrap:anywhere}.footer{font-size:11px}}
 @media(min-width:781px) and (max-width:1050px){.layout{grid-template-columns:205px minmax(0,1fr);gap:16px}.unitgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Animated, accessible 3D flashcards */
+.flash-scene{perspective:1100px;margin:12px 0}
+.flash{padding:0;min-height:220px;perspective:1100px;outline:none}
+.flash:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.flash-inner{position:relative;min-height:220px;width:100%;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.75,.25,1)}
+.flash-inner.is-flipped{transform:rotateY(180deg)}
+.flash-face{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:8px;padding:26px 20px;border-radius:17px;background:#243746;color:white;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flash-face small{color:#cbd7df}
+.flash-face .big{font-size:clamp(25px,4vw,34px);font-weight:850;overflow-wrap:anywhere}
+.flash-back{transform:rotateY(180deg);background:#36566a}
