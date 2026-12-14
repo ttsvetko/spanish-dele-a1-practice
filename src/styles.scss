@@ -1385,20 +1385,32 @@ footer {
 }
 
 
-/* Keep the dictionary alphabet index pinned below the sticky app toolbar. */
+/* Sticky alphabet index: the page scrolls inside Angular Material's
+   mat-sidenav-content, which already starts below the fixed toolbar. */
 .dictionary-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px;
+  align-items: start;
   overflow: visible;
+}
+.dictionary-list {
+  min-width: 0;
 }
 .alphabet-rail {
   position: sticky;
-  top: 88px;
+  top: 16px;
   align-self: start;
+  height: fit-content;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
   z-index: 5;
-  max-height: calc(100dvh - 108px);
 }
 @media (max-width: 600px) {
+  .dictionary-layout {
+    grid-template-columns: minmax(0, 1fr) 26px;
+  }
   .alphabet-rail {
-    top: 68px;
-    max-height: calc(100dvh - 84px);
+    top: 8px;
+    max-height: calc(100vh - 16px);
   }
 }
