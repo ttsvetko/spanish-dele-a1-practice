@@ -9,6 +9,12 @@
       "units": 9,
       "grammar": [
         {
+          "id": "a1-unidad-0",
+          "title": "En el aula",
+          "unitId": "unidad-0",
+          "path": "assets/content/grammar/A1/unidad-0.md"
+        },
+        {
           "id": "a1-ser-identidad",
           "title": "SER: идентичност, произход, националност и професия",
           "unitId": "unidad-1",
@@ -19,6 +25,48 @@
           "title": "Лична информация · TENER, LLAMARSE и лични данни",
           "unitId": "unidad-1",
           "path": "assets/content/grammar/A1/informacion-personal.md"
+        },
+        {
+          "id": "a1-unidad-2",
+          "title": "Quiero aprender español",
+          "unitId": "unidad-2",
+          "path": "assets/content/grammar/A1/unidad-2.md"
+        },
+        {
+          "id": "a1-unidad-3",
+          "title": "¿Dónde está Santiago?",
+          "unitId": "unidad-3",
+          "path": "assets/content/grammar/A1/unidad-3.md"
+        },
+        {
+          "id": "a1-unidad-4",
+          "title": "¿Cuál prefieres?",
+          "unitId": "unidad-4",
+          "path": "assets/content/grammar/A1/unidad-4.md"
+        },
+        {
+          "id": "a1-unidad-5",
+          "title": "Tus amigos son mis amigos",
+          "unitId": "unidad-5",
+          "path": "assets/content/grammar/A1/unidad-5.md"
+        },
+        {
+          "id": "a1-unidad-6",
+          "title": "Día a día",
+          "unitId": "unidad-6",
+          "path": "assets/content/grammar/A1/unidad-6.md"
+        },
+        {
+          "id": "a1-unidad-7",
+          "title": "¡A comer!",
+          "unitId": "unidad-7",
+          "path": "assets/content/grammar/A1/unidad-7.md"
+        },
+        {
+          "id": "a1-unidad-8",
+          "title": "El barrio ideal",
+          "unitId": "unidad-8",
+          "path": "assets/content/grammar/A1/unidad-8.md"
         }
       ],
       "tests": [
