@@ -1217,3 +1217,83 @@ v1216,yogur,кисело мляко,noun,,common,,yogur,,,,,,7,general,A1,,,,gen
 v1217,zapato,обувка,noun,,common,,zapato,,,,,,4,general,A1,,,,general,true,1
 v1218,zona,зона; район,noun,,common,,zona,,,,,,7,general,A1,,,,general,true,1
 v1219,zona verde,зелена площ,noun,,common,,zona verde,,,,,,8,general,A1,,,,general,true,1
+v1220,a partir de,считано от,expression,,,,a partir de,,,,,,4,general,A1,,,,general,true,1
+v1221,a pie,пеша,expression,,,,a pie,,,,,,8,general,A1,,,,general,true,1
+v1222,a primera vista,от пръв поглед,expression,,,,a primera vista,,,,,,9,general,A1,,,,general,true,1
+v1223,a ver,да видим,expression,,,,a ver,,,,,,7,general,A1,,,,general,true,1
+v1224,abandonado/-a,изоставен / изоставена,adjective,,,,abandonado/-a,,,,,,9,general,A1,,,,general,true,1
+v1225,acabado/-a,завършен / завършена,adjective,,,,acabado/-a,,,,,,2,general,A1,,,,general,true,1
+v1226,aceitunas,маслини,noun,,common,,aceitunas,,,,,,7,general,A1,,,,general,true,1
+v1227,acompañamiento,гарнитура,noun,,common,,acompañamiento,,,,,,7,general,A1,,,,general,true,1
+v1228,aconsejar,съветвам,verb,,,,aconsejar,,,,,,7,general,A1,,,,general,true,1
+v1229,actor / actriz,актьор / актриса,noun,,common,,actor / actriz,,,,,,1,general,A1,,,,general,true,1
+v1230,actuación,изпълнение,noun,,common,,actuación,,,,,,5,general,A1,,,,general,true,1
+v1231,actualidad,настояще; актуалност,noun,,common,,actualidad,,,,,,8,general,A1,,,,general,true,1
+v1232,actuar,действам; играя (на сцена),verb,,,,actuar,,,,,,5,general,A1,,,,general,true,1
+v1233,adverbio,наречие,noun,,common,,adverbio,,,,,,8,general,A1,,,,general,true,1
+v1234,afeitarse,бръсна се,verb,,,,afeitarse,,,,,,6,general,A1,,,,general,true,1
+v1235,afirmativo/-a,утвърдителен / утвърдителна,adjective,,,,afirmativo/-a,,,,,,9,general,A1,,,,general,true,1
+v1236,agosto,август,noun,,common,,agosto,,,,,,8,general,A1,,,,general,true,1
+v1237,agricultor/a,земеделец / земеделка,noun,,common,,agricultor/a,,,,,,9,general,A1,,,,general,true,1
+v1238,agua con gas,газирана вода,noun,,common,,agua con gas,,,,,,7,general,A1,,,,general,true,1
+v1239,aguacate,авокадо,noun,,common,,aguacate,,,,,,7,general,A1,,,,general,true,1
+v1240,ahora mismo,точно сега,expression,,,,ahora mismo,,,,,,7,general,A1,,,,general,true,1
+v1241,al final,накрая,expression,,,,al final,,,,,,4,general,A1,,,,general,true,1
+v1242,al lado de,до; до самия,preposition,,,,al lado de,,,,,,8,general,A1,,,,general,true,1
+v1243,al menos,поне,expression,,,,al menos,,,,,,6,general,A1,,,,general,true,1
+v1244,alguna vez,някога,expression,,,,alguna vez,,,,,,9,general,A1,,,,general,true,1
+v1245,alimentación,хранене; хранителен режим,noun,,common,,alimentación,,,,,,6,general,A1,,,,general,true,1
+v1246,almuerzo,обяд,noun,,common,,almuerzo,,,,,,7,general,A1,,,,general,true,1
+v1247,alojamiento,настаняване,noun,,common,,alojamiento,,,,,,9,general,A1,,,,general,true,1
+v1248,alquilar,наемам,verb,,,,alquilar,,,,,,4,general,A1,,,,general,true,1
+v1249,alquiler,наем,noun,,common,,alquiler,,,,,,8,general,A1,,,,general,true,1
+v1250,amistad,приятелство,noun,,common,,amistad,,,,,,2,general,A1,,,,general,true,1
+v1251,amor,любов,noun,,common,,amor,,,,,,1,general,A1,,,,general,true,1
+v1252,anchoa,аншоа,noun,,common,,anchoa,,,,,,7,general,A1,,,,general,true,1
+v1253,antes de,преди,preposition,,,,antes de,,,,,,6,general,A1,,,,general,true,1
+v1254,antiguo/-a,стар / стара; древен / древна,adjective,,,,antiguo/-a,,,,,,3,general,A1,,,,general,true,1
+v1255,apasionado/-a,страстен / страстна,adjective,,,,apasionado/-a,,,,,,9,general,A1,,,,general,true,1
+v1256,aproximadamente,приблизително,adverb,,,,aproximadamente,,,,,,5,general,A1,,,,general,true,1
+v1257,arena,пясък,noun,,common,,arena,,,,,,3,general,A1,,,,general,true,1
+v1258,artesanal,занаятчийски,adjective,,,,artesanal,,,,,,7,general,A1,,,,general,true,1
+v1259,artículo determinado,определителен член,noun,,common,,artículo determinado,,,,,,2,general,A1,,,,general,true,1
+v1260,artículo indeterminado,неопределителен член,noun,,common,,artículo indeterminado,,,,,,3,general,A1,,,,general,true,1
+v1261,artístico/-a,артистичен / артистична,adjective,,,,artístico/-a,,,,,,6,general,A1,,,,general,true,1
+v1262,asado/-a,печен / печена,adjective,,,,asado/-a,,,,,,7,general,A1,,,,general,true,1
+v1263,atención,внимание,noun,,common,,atención,,,,,,4,general,A1,,,,general,true,1
+v1264,aunque,въпреки че,conjunction,,,,aunque,,,,,,7,general,A1,,,,general,true,1
+v1265,autobús,автобус,noun,,common,,autobús,,,,,,3,general,A1,,,,general,true,1
+v1266,avión,самолет,noun,,common,,avión,,,,,,6,general,A1,,,,general,true,1
+v1267,azúcar,захар,noun,,common,,azúcar,,,,,,7,general,A1,,,,general,true,1
+v1268,bacalao,треска,noun,,common,,bacalao,,,,,,7,general,A1,,,,general,true,1
+v1269,bajo/-a,нисък / ниска,adjective,,,,bajo/-a,,,,,,5,general,A1,,,,general,true,1
+v1270,ballet,балет,noun,,common,,ballet,,,,,,6,general,A1,,,,general,true,1
+v1271,baloncesto,баскетбол,noun,,common,,baloncesto,,,,,,5,general,A1,,,,general,true,1
+v1272,bastante bien,доста добре,expression,,,,bastante bien,,,,,,2,general,A1,,,,general,true,1
+v1273,batería,барабани,noun,,common,,batería,,,,,,9,general,A1,,,,general,true,1
+v1274,beso,целувка,noun,,common,,beso,,,,,,9,general,A1,,,,general,true,1
+v1275,bien comunicado/-a,с добра транспортна връзка,adjective,,,,bien comunicado/-a,,,,,,8,general,A1,,,,general,true,1
+v1276,bocadillo,сандвич,noun,,common,,bocadillo,,,,,,7,general,A1,,,,general,true,1
+v1277,bolso,дамска чанта,noun,,common,,bolso,,,,,,4,general,A1,,,,general,true,1
+v1278,buen precio,добра цена,expression,,,,buen precio,,,,,,4,general,A1,,,,general,true,1
+v1279,buen tiempo,хубаво време,expression,,,,buen tiempo,,,,,,5,general,A1,,,,general,true,1
+v1280,caballo,кон,noun,,common,,caballo,,,,,,3,general,A1,,,,general,true,1
+v1281,cada año,всяка година,expression,,,,cada año,,,,,,2,general,A1,,,,general,true,1
+v1282,cada uno/-a,всеки / всяка,determiner,,,,cada uno/-a,,,,,,4,general,A1,,,,general,true,1
+v1283,calidad,качество,noun,,common,,calidad,,,,,,4,general,A1,,,,general,true,1
+v1284,calor,жега,noun,,common,,calor,,,,,,3,general,A1,,,,general,true,1
+v1285,camino,път,noun,,common,,camino,,,,,,3,general,A1,,,,general,true,1
+v1286,candidato/-a,кандидат / кандидатка,noun,,common,,candidato/-a,,,,,,9,general,A1,,,,general,true,1
+v1287,carne,месо,noun,,common,,carne,,,,,,2,general,A1,,,,general,true,1
+v1288,carne picada,кайма,noun,,common,,carne picada,,,,,,7,general,A1,,,,general,true,1
+v1289,casi todo,почти всичко,expression,,,,casi todo,,,,,,2,general,A1,,,,general,true,1
+v1290,casco antiguo,старият град,noun,,common,,casco antiguo,,,,,,8,general,A1,,,,general,true,1
+v1291,casero/-a,домашен / домашна,adjective,,,,casero/-a,,,,,,6,general,A1,,,,general,true,1
+v1292,céntrico/-a,централен / централна,adjective,,,,céntrico/-a,,,,,,8,general,A1,,,,general,true,1
+v1293,centro comercial,търговски център,noun,,common,,centro comercial,,,,,,8,general,A1,,,,general,true,1
+v1294,cerca de,близо до,preposition,,,,cerca de,,,,,,3,general,A1,,,,general,true,1
+v1295,champú,шампоан,noun,,common,,champú,,,,,,4,general,A1,,,,general,true,1
+v1296,chaqueta,яке,noun,,common,,chaqueta,,,,,,4,general,A1,,,,general,true,1
+v1297,chatear,чатя,verb,,,,chatear,,,,,,2,general,A1,,,,general,true,1
+v1298,ciudadano/-a,гражданин / гражданка,noun,,common,,ciudadano/-a,,,,,,8,general,A1,,,,general,true,1
+v1299,clases particulares,частни уроци,noun,,common,,clases particulares,,,,,,2,general,A1,,,,general,true,1
