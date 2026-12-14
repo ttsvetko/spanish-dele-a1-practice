@@ -8,12 +8,10 @@ _Градове и места_
 
 HAY (форма на безличния глагол HABER) казва, че някой или нещо съществува/се намира някъде: En mi ciudad hay un museo. След HAY можем да използваме неопределен член, количествена дума или съществително без член. ESTAR посочва къде се намира конкретен, вече идентифициран човек или предмет: El museo está en el centro. Сравни: En mi barrio hay una farmacia. La farmacia está al lado del banco.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 HAY expresa existencia: En mi ciudad hay un museo. Puede aparecer con un artículo indefinido, un cuantificador o un nombre sin artículo. ESTAR indica la ubicación de una persona o cosa concreta y conocida: El museo está en el centro.
 
-</details>
 
 **Примери**
 
