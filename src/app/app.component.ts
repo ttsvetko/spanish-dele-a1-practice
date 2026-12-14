@@ -111,6 +111,8 @@ get dictionaryEntries(){
  get questions(){if(this.selectedTest)return this.selectedTest.questions||[];return this.quiz.filter(q=>this.quizUnit===null||q.unit===this.quizUnit)}
  get activeQuestion(){return this.questions[this.qIndex]}
  get score(){return this.questions.filter((q:any,i:number)=>this.answers[i]===q.c).length}
+ get learningLevelStats(){return (['A1','A2','B1','B2'] as const).map(level=>{const results=this.learningTestResults.filter((r:any)=>r.level===level);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);const average=results.length?Math.round(results.reduce((sum:number,r:any)=>sum+(Number(r.percentage)||0),0)/results.length):0;return {level,attempts:results.length,best,average,available:level==='A1'};});}
+ get learningUnitStats(){return this.units.map((unit:any,index:number)=>{const unitId='unidad-'+index;const results=this.learningTestResults.filter((r:any)=>r.level==='A1'&&r.unitId===unitId);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);return {unitId,title:unit.title,reviewed:this.completed.includes(index),attempts:results.length,best};});}
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
@@ -154,6 +156,6 @@ jumpToLetter(letter:string){
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
  openManifestTest(test:{path:string}){this.activeLearningTestPath=test.path;this.view='new-test';this.mobileOpen=false;this.route('new-test');}
- onLearningTestCompleted(result:{testId:string;level:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults.unshift({...result,id:result.testId+':'+Date.now()});this.learningTestResults=this.learningTestResults.slice(0,100);this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
+ onLearningTestCompleted(result:{testId:string;level:string;unitId?:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults.unshift({...result,id:result.testId+':'+Date.now()});this.learningTestResults=this.learningTestResults.slice(0,100);this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
  resetProgress(){if(confirm('Сигурен ли си, че искаш да изтриеш напредъка в този браузър?')){this.completed=[];this.learned=[];this.quizResults=[];this.learningTestResults=[];this.save();this.snack.open('Локалният напредък е нулиран','OK',{duration:2000})}}
 }
