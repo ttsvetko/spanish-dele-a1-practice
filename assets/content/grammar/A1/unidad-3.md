@@ -23,12 +23,10 @@ HAY expresa existencia: En mi ciudad hay un museo. Puede aparecer con un artícu
 
 Когато въвеждаме нещо ново или говорим за съществуване, често използваме HAY + un/una или съществително без член: Hay un coche; Hay agua; Hay gente. Когато говорим за вече известен или конкретен предмет, използваме ESTAR + определителен член: El coche está aquí. Не казваме обичайно *Hay el coche* в този смисъл. При HAY може да използваме и algún/alguna, ningún/ninguna, varios/varias.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para presentar algo nuevo o expresar existencia usamos HAY + un/una o un nombre sin artículo: Hay un coche, hay agua, hay gente. Para hablar de la ubicación de algo conocido usamos ESTAR + artículo definido: El coche está aquí. También podemos usar algún/alguna, ningún/ninguna o varios/varias con HAY.
 
-</details>
 
 **Примери**
 
@@ -40,12 +38,10 @@ Para presentar algo nuevo o expresar existencia usamos HAY + un/una o un nombre 
 
 MUY стои пред прилагателно или наречие и не се съгласува: muy bonito, muy interesante, muy lejos. MUCHO има различни употреби. Пред съществително се съгласува по род и число: mucho tráfico, mucha gente, muchos parques, muchas tiendas. След глагол може да означава „много“ и остава неизменно: llueve mucho, me gusta mucho. Сравни: Es muy bonito (много е красиво) и Hay muchos parques (има много паркове).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 MUY va delante de un adjetivo o un adverbio y no cambia: muy bonito, muy lejos. MUCHO acompaña a un nombre y concuerda en género y número: mucho tráfico, mucha gente, muchos parques, muchas tiendas. Después de un verbo puede significar 'mucho' y no cambia: llueve mucho, me gusta mucho.
 
-</details>
 
 | Употреба | Форма | Пример |
 | --- | --- | --- |
@@ -66,12 +62,10 @@ MUY va delante de un adjetivo o un adverbio y no cambia: muy bonito, muy lejos. 
 
 За да кажем „най-…“, използваме определителен член + MÁS + прилагателно. Членът се съгласува със съществителното: el país más grande, la ciudad más antigua, los edificios más altos, las playas más bonitas. Прилагателното също се съгласува по род и число със съществителното.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para expresar el grado máximo usamos el/la/los/las + MÁS + adjetivo. El artículo y el adjetivo concuerdan con el sustantivo: el país más grande, la ciudad más antigua, los edificios más altos, las playas más bonitas.
 
-</details>
 
 **Примери**
 
@@ -82,12 +76,10 @@ Para expresar el grado máximo usamos el/la/los/las + MÁS + adjetivo. El artíc
 
 Избирай въпросителната дума според информацията, която търсиш. QUÉ — какво/какъв вид; QUIÉN/QUIÉNES — кой/кои хора; DÓNDE — къде; CUÁNDO — кога; CÓMO — как/какъв е; POR QUÉ — защо; CUÁNTO/A/OS/AS — колко (съгласува се със съществителното); CUÁL/CUÁLES — кой конкретен елемент/кой от няколко. Всички носят ударение, когато са въпросителни. Не избирай само по българския превод — гледай какво следва в испанското изречение.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Elegimos el interrogativo según la información que queremos obtener. Las formas interrogativas llevan tilde.
 
-</details>
 
 | Дума | Питаме за… | Пример |
 | --- | --- | --- |
@@ -113,12 +105,10 @@ Elegimos el interrogativo según la información que queremos obtener. Las forma
 
 Сравнявай дали назоваваме категорията, или търсим конкретен елемент от вече ясна категория. ¿Qué libro lees? — питам за книга; ¿Cuál lees? — вече говорим за книги и питам коя от тях. ¿Qué es tu padre? може да пита за професията му (Es médico); ¿Quién es tu padre? пита кой човек е баща ти; ¿Cuál es tu padre? пита кой от няколко мъже е баща ти. ¿Qué hora es? е устойчивият въпрос за часа и се учи като готов израз.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Compara si nombramos la categoría o si elegimos un elemento dentro de una categoría conocida.
 
-</details>
 
 | Въпрос | Какво търсим? | Примерен отговор |
 | --- | --- | --- |
@@ -141,12 +131,10 @@ Compara si nombramos la categoría o si elegimos un elemento dentro de una categ
 
 Правило 1: QUÉ + съществително: ¿Qué ciudad prefieres?; ¿Qué libro lees? В този модел не използваме *cuál + съществително. Правило 2: CUÁL/CUÁLES, когато съществителното е пропуснато, защото категорията е ясна: ¿Cuál prefieres? — La azul. ¿Cuáles quieres? — Estos. Правило 3: CUÁL + SER идентифицира конкретна информация: ¿Cuál es la capital?; ¿Cuál es tu número? Правило 4: QUÉ + SER пита за определение/вид: ¿Qué es el mate? — Una bebida. На български преводът често звучи еднакво („кой/какъв“), затова гледай испанската структура.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 QUÉ + sustantivo: ¿Qué ciudad prefieres? CUÁL/CUÁLES sin repetir el nombre: ¿Cuál prefieres? CUÁL + SER identifica una opción concreta; QUÉ + SER pregunta por una definición o un tipo.
 
-</details>
 
 | Конструкция | Кога? | Пример |
 | --- | --- | --- |
