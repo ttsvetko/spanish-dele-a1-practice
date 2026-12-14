@@ -44,3 +44,42 @@ window.VOCAB = [[0,"cero","нула"],[0,"uno","едно"],[0,"dos","две"],[0
 [7,"el agua","водата"],[7,"la cebolla","лукът"],[7,"el tomate","доматът"],[7,"las patatas","картофите"],[7,"el pollo","пилешкото"],[7,"la ternera","телешкото"],[7,"el cerdo","свинското"],[7,"el arroz","оризът"],[7,"el jamón","шунката"],[7,"las salchichas","наденичките"],[7,"los garbanzos","нахутът"],[7,"las lentejas","лещата"],[7,"el pan","хлябът"],[7,"la leche","млякото"],[7,"el yogur","киселото мляко"],[7,"el queso","сиренето"],[7,"la manzana","ябълката"],[7,"el plátano","бананът"],[7,"el limón","лимонът"],[7,"la naranja","портокалът"],[7,"el aceite de oliva","зехтинът"],[7,"la sal","солта"],[7,"los huevos","яйцата"],[7,"crudo/a","суров"],[7,"frito/a","пържен"],[7,"cocido/a","сварен"],[7,"a la plancha","на плоча"],[7,"al horno","на фурна"],[7,"al vapor","на пара"],[7,"la taza","чашата (за кафе/чай)"],[7,"el vaso","чашата"],[7,"el tenedor","вилицата"],[7,"el plato","чинията"],[7,"el cuchillo","ножът"],[7,"la cuchara","лъжицата"],[7,"la servilleta","салфетката"],
 [8,"ruidoso/a","шумен"],[8,"tranquilo/a","спокоен"],[8,"moderno/a","модерен"],[8,"histórico/a","исторически"],[8,"antiguo/a","старинен"],[8,"bonito/a","красив"],[8,"sucio/a","мръсен"],[8,"limpio/a","чист"],[8,"caro/a","скъп"],[8,"barato/a","евтин"],[8,"con mucho encanto","с много чар"],[8,"las zonas verdes","зелените площи"],[8,"las calles peatonales","пешеходните улици"],[8,"los servicios","услугите"],[8,"la oferta cultural","културният живот / предлагане"],[8,"bien comunicado","с добри транспортни връзки"],[8,"la estación de tren","жп гарата"],[8,"la farmacia","аптеката"],[8,"el supermercado","супермаркетът"],[8,"la biblioteca","библиотеката"],[8,"el banco","банката"],[8,"la plaza","площадът"],[8,"la calle","улицата"],[8,"la esquina","ъгълът"],[8,"seguir todo recto","продължавам направо"],[8,"girar a la derecha","завивам надясно"],[8,"girar a la izquierda","завивам наляво"]
 ];
+
+window.GENERAL_TESTS = [
+{id:"easy",title:"Старт на A1",level:"Лесно",peppers:"🌶️",desc:"Основни думи, представяне, числа и най-важните конструкции.",questions:[
+{q:"¿Cómo te llamas?",a:["Me llamo Elena.","Soy de Elena.","Tengo Elena."],c:0,why:"ME LLAMO + име се използва, когато казваме как се казваме."},
+{q:"Soy ___ Bulgaria.",a:["de","en","a"],c:0,why:"SOY DE + държава/град изразява произход."},
+{q:"¿Cuántos años tienes? — ___  двадесет años.",a:["Soy","Tengo","Estoy"],c:1,why:"Възрастта се изразява с TENER: TENGO VEINTE AÑOS."},
+{q:"Nosotros ___ español.",a:["estudio","estudiamos","estudian"],c:1,why:"При NOSOTROS глаголите на -AR получават окончание -AMOS."},
+{q:"¿Qué significa «la mochila»?",a:["дъската","раницата","тетрадката"],c:1,why:"LA MOCHILA означава раница."},
+{q:"En mi ciudad ___ un museo.",a:["hay","está","son"],c:0,why:"HAY се използва, за да кажем, че нещо съществува или се намира някъде."},
+{q:"Me ___ la música.",a:["gustan","gusta","gusto"],c:1,why:"GUSTA се използва с харесвано съществително в единствено число."},
+{q:"¿Qué hora es? — ___ las dos.",a:["Es","Son","Está"],c:1,why:"За часовете, различни от един, използваме SON LAS."},
+{q:"Un café ___ leche, por favor.",a:["con","de","para"],c:0,why:"CON LECHE означава кафе с мляко."},
+{q:"La farmacia está ___ del banco.",a:["al lado","mucho","porque"],c:0,why:"AL LADO DE означава „до“."}
+]},
+{id:"medium",title:"Вече говориш",level:"Средно",peppers:"🌶️🌶️",desc:"Съгласуване, местоимения, навици и избор според контекста.",questions:[
+{q:"Mi hermana y yo ___ estudiantes.",a:["somos","son","estáis"],c:0,why:"MI HERMANA Y YO = NOSOTROS; формата на SER е SOMOS."},
+{q:"En esta ciudad ___ muchos restaurantes.",a:["están","hay","es"],c:1,why:"HAY изразява наличие; след него може да има съществително в множествено число."},
+{q:"¿Tienes las llaves? Sí, ___ tengo.",a:["las","los","la"],c:0,why:"LAS LLAVES е женски род, множествено число; прякото местоимение е LAS."},
+{q:"A Juan ___ gustan los deportes.",a:["le","lo","la"],c:0,why:"При GUSTAR на Juan е косвено допълнение, което се представя с LE."},
+{q:"Normalmente ___ a las siete y después desayuno.",a:["me levanto","levanto me","me levantar"],c:0,why:"Възвратното местоимение стои пред спрегнатия глагол: ME LEVANTO."},
+{q:"Los sábados ___ al mercado.",a:["voy","va","vas"],c:0,why:"Подлогът е подразбиращото се YO; IR в първо лице е VOY."},
+{q:"¿Qué camisa prefieres? — ___ blanca.",a:["El","La","Lo"],c:1,why:"LA BLANCA замества CAMISA, която е от женски род, единствено число."},
+{q:"No tengo ___ hermano.",a:["ningún","ninguna","ningunos"],c:0,why:"NINGÚN се използва пред съществително от мъжки род, единствено число."},
+{q:"Estudio español ___ trabajar en Madrid.",a:["por","para","porque"],c:1,why:"PARA + инфинитив изразява цел."},
+{q:"Primero vamos al banco y ___ a la farmacia.",a:["después","tampoco","muy"],c:0,why:"DESPUÉS подрежда действията във времето."}
+]},
+{id:"hot",title:"Пиперлив A1",level:"Предизвикателно",peppers:"🌶️🌶️🌶️",desc:"Смесени теми, близки граматични форми и по-дълги ситуации.",questions:[
+{q:"¿Dónde está la estación? — ___ al lado del museo.",a:["Hay","Está","Es"],c:1,why:"ESTAR посочва местоположението на конкретно, вече идентифицирано място."},
+{q:"En mi barrio ___ una farmacia, pero no ___ bancos.",a:["hay / hay","está / están","es / son"],c:0,why:"HAY се използва и в двете части, защото се говори за наличие на обекти."},
+{q:"A mis padres ___ gusta mucho cocinar.",a:["les","los","las"],c:0,why:"A MIS PADRES е множествено число; косвеното местоимение е LES."},
+{q:"¿Tienes el periódico? — Sí, ___ tengo en la mesa.",a:["lo","le","la"],c:0,why:"EL PERIÓDICO е мъжки род, единствено число; прякото местоимение е LO."},
+{q:"Mi amigo es ___ alto que yo.",a:["más","muy","mucho"],c:0,why:"В сравнението MÁS + прилагателно + QUE се сравняват две характеристики."},
+{q:"No me gusta el café. — A mí ___ .",a:["también","tampoco","sí"],c:1,why:"TAMPOCO изразява съгласие с отрицателно твърдение."},
+{q:"¿Hay ___ supermercado cerca? — Sí, hay ___ en esta calle.",a:["algún / uno","alguna / una","ningún / ninguno"],c:0,why:"SUPERMERCADO е мъжки род; ALGÚN стои пред съществително, а UNO го замества."},
+{q:"Mi madre ___ muy temprano, pero yo ___ más tarde.",a:["se levanta / me levanto","me levanto / se levanta","se levanta / se levanta"],c:0,why:"Възвратната форма се съгласува с подлога: MI MADRE → SE; YO → ME."},
+{q:"¿Qué haces los domingos? — Normalmente ___ con mis amigos.",a:["salgo","sale","sales"],c:0,why:"SALIR е неправилен в първо лице, единствено число: YO SALGO."},
+{q:"La ciudad es ___ de las tres y tiene ___ zonas verdes.",a:["la más tranquila / muchas","muy tranquila / mucho","más tranquila / mucha"],c:0,why:"Суперлативът е LA MÁS + прилагателно; ZONAS е женски род, множествено число → MUCHAS."}
+]}
+];
