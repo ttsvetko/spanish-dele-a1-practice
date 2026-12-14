@@ -57,6 +57,11 @@ export class LearningTestPlayerComponent implements OnInit {
     return question?.type === 'matching' ? question.pairs.map(pair => pair.right).reverse() : [];
   }
 
+  matchingTaken(questionId: string, right: string, currentPairId: string): boolean {
+    const selected = this.answers[questionId] || {};
+    return Object.entries(selected).some(([pairId, value]) => pairId !== currentPairId && value === right);
+  }
+
   setMatching(questionId: string, pairId: string, right: string): void {
     this.answers[questionId] = { ...(this.answers[questionId] || {}), [pairId]: right };
   }
