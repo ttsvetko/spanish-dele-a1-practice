@@ -25,9 +25,9 @@ export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[];
  view='home'; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
- completed:number[]=[]; learned:string[]=[]; mobileOpen=false;
+ completed:number[]=[]; learned:string[]=[]; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar){}
- ngOnInit(){this.completed=this.read('a1done');this.learned=this.read('a1words');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());}
+ ngOnInit(){this.completed=this.read('a1done');this.learned=this.read('a1words');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});}
  private read(key:string):any[]{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}
  private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned))}
  private applyLocation(){const p=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}else if(p[0]==='flashcards'){this.cardUnit=p[1]===undefined?null:+p[1];this.view='cards';this.shuffle()}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
@@ -39,8 +39,9 @@ export class AppComponent implements OnInit {
  get score(){return this.questions.filter((q:any,i:number)=>this.answers[i]===q.c).length}
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
+ toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
  open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.route('flashcards')}}
- openUnit(i:number){this.current=i;this.view='unit';this.route('unit/'+i)}
+ openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.route(unit===null?'flashcards':'flashcards/'+unit)}
  private shuffle(){this.deck=this.vocab.filter(v=>this.cardUnit===null||v[0]===this.cardUnit).slice().sort(()=>Math.random()-.5)}

@@ -5,8 +5,8 @@ html {
   @include mat.theme((
     color: (
       theme-type: light,
-      primary: mat.$azure-palette,
-      tertiary: mat.$blue-palette
+      primary: mat.$violet-palette,
+      tertiary: mat.$orange-palette
     ),
     typography: (
       plain-family: Roboto,
@@ -18,7 +18,47 @@ html {
 
 body {
   margin: 0;
+  background: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
 }
+
+.topbar {
+  background: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+}
+
+.topbar .mat-mdc-icon-button { color: inherit; }
+
+.sidebar {
+  background: var(--mat-sys-surface-container-low);
+  border-inline-end: 1px solid var(--mat-sys-outline-variant);
+}
+
+.sidebar a.active {
+  background: var(--mat-sys-secondary-container);
+  color: var(--mat-sys-on-secondary-container);
+  border-radius: 0 24px 24px 0;
+}
+
+.nav-caption { color: var(--mat-sys-primary); }
+
+.hero {
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+}
+
+.hero .mat-mdc-progress-bar { --mdc-linear-progress-active-indicator-color: var(--mat-sys-primary); }
+
+.unit-card { transition: transform 160ms ease, box-shadow 160ms ease; }
+.unit-card:hover { transform: translateY(-2px); }
+
+.example { border-inline-start-color: var(--mat-sys-primary); background: var(--mat-sys-surface-container-low); }
+
+.lang.bg { border-inline-start: 3px solid var(--mat-sys-tertiary); }
+.lang.es { border-inline-start: 3px solid var(--mat-sys-primary); }
+
+.flash-front { background: var(--mat-sys-primary-container); color: var(--mat-sys-on-primary-container); }
+.flash-back { background: var(--mat-sys-tertiary-container); color: var(--mat-sys-on-tertiary-container); }
 
 .topbar {
   position: sticky;
