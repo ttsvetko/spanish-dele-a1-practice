@@ -1383,3 +1383,22 @@ footer {
   .dictionary-entry { padding-inline: 9px; }
   .dictionary-meta { font-size: .66rem; }
 }
+
+
+/* Keep the dictionary alphabet index pinned below the sticky app toolbar. */
+.dictionary-layout {
+  overflow: visible;
+}
+.alphabet-rail {
+  position: sticky;
+  top: 88px;
+  align-self: start;
+  z-index: 5;
+  max-height: calc(100dvh - 108px);
+}
+@media (max-width: 600px) {
+  .alphabet-rail {
+    top: 68px;
+    max-height: calc(100dvh - 84px);
+  }
+}
