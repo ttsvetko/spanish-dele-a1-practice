@@ -204,7 +204,7 @@ v0205,rizado/a,къдрав,adjective,,,,rizado/a,,rizado,rizada,,,5,general,A1,
 v0206,el bigote,мустаците,noun,,masculine,el,bigote,bigotes,,,,,5,general,A1,,,,general,true,
 v0207,los ojos,очите,noun,,masculine,los,ojo,ojos,,,Лексикалната единица е представена в множествено число.,,5,general,A1,,,,general,true,
 v0208,divertido/a,забавен,adjective,,,,divertido/a,,divertido,divertida,,,5,general,A1,,,,general,true,
-v0209,aburrido/a,скучен,adjective,,,,aburrido/a,,aburrido,aburrida,,,5,general,A1,,,,general,true,
+v0209,aburrido/a,скучен,adjective,,,,aburrido/a,,aburrido,aburrida,,Може да се употребява със estar за състояние: estar aburrido/a = скучно ми е / отегчен/а съм. Вж. и estar + прилагателно.,5,general,A1,Estoy aburrido/a.,Скучно ми е. / Отегчен/а съм.,,general,true,
 v0210,simpático/a,симпатичен,adjective,,,,simpático/a,,simpático,simpática,,,5,general,A1,,,,general,true,
 v0211,tímido/a,срамежлив,adjective,,,,tímido/a,,tímido,tímida,,,5,general,A1,,,,general,true,
 v0212,inteligente,интелигентен,adjective,,,,inteligente,,inteligente,inteligente,,,5,general,A1,,,,general,true,
@@ -413,7 +413,7 @@ v0423,afirmativo/-a,утвърдителен / утвърдителна,adjectiv
 v0424,ajedrez,шах,noun,,masculine,el,ajedrez,ajedrezs,,,,,9,general,A1,,,,general,true,15
 v0425,a primera vista,на пръв поглед; от пръв поглед,expression,,,,a primera vista,,,,,,9,general,A1,,,,general,true,15
 v0426,abandonado/-a,изоставен / изоставена,adjective,,,,abandonado,,,,,,9,general,A1,,,,general,true,15
-v0427,aburrido/-a,скучен / скучна,adjective,,,,aburrido,,,,,,9,general,A1,,,,general,true,15
+v0427,aburrido/-a,скучен / скучна,adjective,,,,aburrido,,,,,Може да се употребява със estar за състояние: estar aburrido/a = скучно ми е / отегчен/а съм. Вж. и estar + прилагателно.,9,general,A1,Estoy aburrido/a.,Скучно ми е. / Отегчен/а съм.,,general,true,15
 v0428,alguna vez,някога,expression,,,,alguna vez,,,,,,9,general,A1,,,,general,true,15
 v0429,alojamiento,настаняване,noun,,masculine,el,alojamiento,,,,,,9,general,A1,,,,general,true,15
 v0430,amado/-a,обичан / обичана,adjective,,,,amado,,,,,,9,general,A1,,,,general,true,15
@@ -436,7 +436,7 @@ v0446,cambiar,променям,verb,,,,cambiar,,,,,"Инфинитив. В ре�
 v0447,cerca de,около,expression,,,,cerca de,,,,,,9,general,A1,,,,general,true,15
 v0448,campo,селска местност; провинция,noun,,masculine,el,campo,campos,,,,,9,general,A1,,,,general,true,15
 v0449,candidato/-a,кандидат,adjective,,,,candidato,,,,,,9,general,A1,,,,general,true,15
-v0450,cansado/-a,уморен / уморена,adjective,,,,cansado,,,,,,9,general,A1,,,,general,true,15
+v0450,cansado/-a,уморен / уморена,adjective,,,,cansado,,,,,Често се употребява със estar за физическо или психическо състояние: estar cansado/a = уморен/а съм.,9,general,A1,Estoy cansado/a.,Уморен/а съм.,,general,true,15
 v0451,conducir,шофирам,verb,,,,conducir,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: conduzco.,9,general,A1,,,,general,true,15
 v0452,confuso/-a,объркан / объркана,adjective,,,,confuso,,,,,,9,general,A1,,,,general,true,15
 v0453,conservatorio,консерватория,noun,,masculine,el,conservatorio,conservatorios,,,,,9,general,A1,,,,general,true,15
@@ -983,7 +983,7 @@ v1088,semana,седмица,noun,,common,,semana,,,,,,2,general,A1,,,,general,tr
 v1089,señor/a,господин / госпожа,noun,,common,,señor/a,,,,,,1,general,A1,,,,general,true,1
 v1091,sentirse bien,чувствам се добре,expression,,,,sentirse bien,,,,,,9,general,A1,,,,general,true,1
 v1092,septiembre,септември,noun,,common,,septiembre,,,,,,5,general,A1,,,,general,true,1
-v1093,ser,съм,verb,,,,ser,,,,,"Изцяло неправилен глагол в сегашно време: soy, eres, es, somos, sois, son. В Gramática básica del estudiante de español A1-B1 се използва за дефиниране и класифициране, идентичност и характеристики (напр. професия, произход, материал, форма, цвят, характер и отношения). За възраст се използва tener, не ser.",1,general,A1,Zaragoza está muy bien situada. Una de las cosas que más me gustan de Zaragoza es que hay tres ríos.,"Сарагоса е много добре разположена. Едно от нещата, които най-много харесвам в Сарагоса, е, че има три реки.",,general,true,1
+v1093,ser,съм,verb,,,,ser,,,,,"Изцяло неправилен глагол в сегашно време: soy, eres, es, somos, sois, son. Използва се за дефиниране/класифициране, идентичност и характеристики (напр. характер, професия, произход, материал, форма и цвят). При прилагателни описва характеристика: Es listo = умен е (пример от Gramática básica del estudiante de español A1-B1, раздел 37). За възраст използваме tener, не ser.",1,general,A1,Zaragoza está muy bien situada. Una de las cosas que más me gustan de Zaragoza es que hay tres ríos.,"Сарагоса е много добре разположена. Едно от нещата, които най-много харесвам в Сарагоса, е, че има три реки.",,general,true,1
 v1094,serio/-a,сериозен / сериозна,adjective,,,,serio/-a,,,,,,5,general,A1,,,,general,true,1
 v1095,sí,да,adverb,,,,sí,,,,,,0,general,A1,,,,general,true,1
 v1096,siempre,винаги,adverb,,,,siempre,,,,,,2,general,A1,,,,general,true,1
@@ -1235,7 +1235,7 @@ v1382,es,е,verb,,,,es,,,,,,1,general,A1,,,,general,true,1
 v1383,escuchar,слушам,verb,,,,escuchar,,,,,,1,general,A1,,,,general,true,1
 v1384,español/-a,испански; испанец / испанка,adjective,,,,español/-a,,,,,,1,general,A1,,,,general,true,1
 v1385,España,Испания,proper noun,,,,España,,,,,,1,general,A1,,,,general,true,1
-v1386,estar,съм; намирам се,verb,,,,estar,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: estoy. Използва се за местоположението и състоянието на обект/човек. Сравни с hay: hay въвежда съществуването на нещо; estar посочва къде се намира вече конкретно/идентифицирано нещо.,1,general,A1,Zaragoza está entre Barcelona y Madrid.,Сарагоса се намира между Барселона и Мадрид.,,general,true,1
+v1386,estar,съм; намирам се,verb,,,,estar,,,,,"Неправилна форма в 1 л. ед. ч. на сегашно време: estoy. Използва се за местоположение и състояние. При прилагателни може да описва състояние: Está cansado, está solo, está aburrido (примери от Gramática básica del estudiante de español A1-B1, раздел 37). Сравни: hay въвежда съществуване, estar посочва местоположение/състояние.",1,general,A1,Zaragoza está entre Barcelona y Madrid.,Сарагоса се намира между Барселона и Мадрид.,,general,true,1
 v1387,este/-a,този / тази,determiner,,,,este/-a,,,,,,1,general,A1,,,,general,true,1
 v1388,estudiar,уча,verb,,,,estudiar,,,,,,1,general,A1,,,,general,true,1
 v1389,estudio,учене; студио,noun,,common,,estudio,,,,,,1,general,A1,,,,general,true,1
