@@ -34,7 +34,7 @@ window.QUIZ = [
 {unit:null,q:"___ libros son interesantes.",a:["Esta","Estos","Esto"],c:1,why:"LIBROS е в мъжки род, множествено число → ESTOS."}
 ,
 {id:"easy2",title:"Основи без колебание",level:"Лесно",peppers:"🌶️",desc:"Още практика с род, число, сегашно време и ежедневни изрази.",questions:[
-{q:"Mi padre es ___ médico.",a:["un","el","Ø (без член)"],c:2,why:"Професиите след SER обикновено се употребяват без неопределителен член: ES MÉDICO."},
+{q:"Mi padre es ___ .",a:["médico","médica","médicos"],c:0,why:"MI PADRE е мъжки род, единствено число; професията се съгласува: ES MÉDICO."},
 {q:"Las ciudades ___ grandes.",a:["son","están","hay"],c:0,why:"SER се използва за обща характеристика: LAS CIUDADES SON GRANDES."},
 {q:"¿___ está el baño?",a:["Quién","Dónde","Cuándo"],c:1,why:"DÓNDE пита за местоположение."},
 {q:"Nosotras ___ en Barcelona.",a:["vivimos","vive","vivís"],c:0,why:"При NOSOTRAS глаголът VIVIR завършва на -IMOS."},
