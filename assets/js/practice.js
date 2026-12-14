@@ -32,43 +32,7 @@ window.QUIZ = [
 {unit:null,q:"Me ___ los libros.",a:["gusta","gustan","gusto"],c:1,why:"GUSTAN се използва с харесвано съществително в множествено число."},
 {unit:null,q:"¿Qué hora es? ___ una.",a:["Son las","Es la","Está la"],c:1,why:"За един час казваме ES LA UNA."},
 {unit:null,q:"___ libros son interesantes.",a:["Esta","Estos","Esto"],c:1,why:"LIBROS е в мъжки род, множествено число → ESTOS."}
-,
-{id:"easy2",title:"Основи без колебание",level:"Лесно",peppers:"🌶️",desc:"Още практика с род, число, сегашно време и ежедневни изрази.",questions:[
-{q:"Mi padre es ___ .",a:["médico","médica","médicos"],c:0,why:"MI PADRE е мъжки род, единствено число; професията се съгласува: ES MÉDICO."},
-{q:"Las ciudades ___ grandes.",a:["son","están","hay"],c:0,why:"SER се използва за обща характеристика: LAS CIUDADES SON GRANDES."},
-{q:"¿___ está el baño?",a:["Quién","Dónde","Cuándo"],c:1,why:"DÓNDE пита за местоположение."},
-{q:"Nosotras ___ en Barcelona.",a:["vivimos","vive","vivís"],c:0,why:"При NOSOTRAS глаголът VIVIR завършва на -IMOS."},
-{q:"Единственото число на «las ciudades» е…",a:["la ciudad","el ciudad","la ciudades"],c:0,why:"CIUDAD е от женски род; множественото число се образува с -ES."},
-{q:"Hoy ___ martes.",a:["está","es","hay"],c:1,why:"За деня от седмицата използваме SER: HOY ES MARTES."},
-{q:"¿De dónde ___ tus amigos?",a:["son","están","hay"],c:0,why:"SER DE + място изразява произход; TUS AMIGOS изисква SON."},
-{q:"«Son las ocho y media» означава…",a:["осем без половина","осем и половина","осем и четвърт"],c:1,why:"Y MEDIA означава „и половина“."},
-{q:"___ libro es interesante; ___ mochila es nueva.",a:["Este / esta","Esta / este","Esto / esta"],c:0,why:"LIBRO е мъжки род → ESTE; MOCHILA е женски род → ESTA."},
-{q:"¿Cómo se escribe el número 16?",a:["dieciséis","diez y seis","diezseis"],c:0,why:"Числата от 16 до 19 се пишат слято; 16 е DIECISÉIS."}
-]},
-{id:"medium2",title:"Граматика в действие",level:"Средно",peppers:"🌶️🌶️",desc:"Използвай граматиката в кратки ситуации и изречения.",questions:[
-{q:"Mi casa ___ cerca del centro.",a:["es","está","hay"],c:1,why:"ESTAR се използва за местоположение: MI CASA ESTÁ CERCA DEL CENTRO."},
-{q:"En la nevera hay ___ agua.",a:["mucho","mucha","muchas"],c:1,why:"AGUA е от женски род; количественото M mucho се съгласува в женски род: MUCHA AGUA."},
-{q:"Esta tarde quiero ___ al cine.",a:["voy","ir","voy a"],c:1,why:"След QUERER следва инфинитив: QUIERO IR."},
-{q:"¿Prefieres té ___ café?",a:["pero","o","porque"],c:1,why:"O свързва две алтернативи: ¿TÉ O CAFÉ?"},
-{q:"No hay ___ silla libre.",a:["ningún","ninguna","ningunos"],c:1,why:"SILLA е в женски род, единствено число → NINGUNA."},
-{q:"Yo ___ a las siete y luego ___ los dientes.",a:["me levanto / me lavo","levanto / lavo me","me levantar / me lavar"],c:0,why:"Възвратните местоимения ME стоят пред спрегнатите глаголи: ME LEVANTO, ME LAVO."},
-{q:"¿___ es tu apellido?",a:["Qué","Cuál","Cuáles"],c:1,why:"CUÁL пита за конкретна информация или идентификация: ¿CUÁL ES TU APELLIDO?"},
-{q:"Voy ___ supermercado después del trabajo.",a:["a el","al","del"],c:1,why:"A + EL се сливат в AL: VOY AL SUPERMERCADO."},
-{q:"Mi hermano trabaja mucho y ___ estudia por la noche.",a:["también","tampoco","nunca"],c:0,why:"TAMBIÉN добавя съвпадаща информация в утвърдително изречение."},
-{q:"Tengo que ___ la compra hoy.",a:["hacer","hago","haciendo"],c:0,why:"TENER QUE се последва от инфинитив: TENGO QUE HACER."}
-]},
-{id:"hot2",title:"A1 с внимание към детайла",level:"Предизвикателно",peppers:"🌶️🌶️🌶️",desc:"По-фини разлики между близки форми, местоимения и предлози — само граматика A1.",questions:[
-{q:"¿Tienes las llaves? No, no ___ encuentro.",a:["los","las","lo"],c:1,why:"LAS LLAVES е женски род, множествено число; прякото местоимение е LAS."},
-{q:"¿Qué ___ hacer este fin de semana?",a:["quieres","quieres a","quieres de"],c:0,why:"QUERER + инфинитив изразява желание: ¿QUÉ QUIERES HACER?"},
-{q:"Me gusta ___ música, pero no me gustan ___ canciones.",a:["la / las","el / los","la / los"],c:0,why:"При общо харесване се използва член; MÚSICA е женски род, а CANCIONES е женски род, множествено число."},
-{q:"¿Por qué estudias español? — ___ mi trabajo.",a:["Para","Por","Porque"],c:1,why:"POR + съществително посочва причина: POR MI TRABAJO. PARA + инфинитив изразява цел."},
-{q:"Estudio español ___ trabajar en España.",a:["por","para","porque"],c:1,why:"PARA + инфинитив изразява цел: PARA TRABAJAR."},
-{q:"El libro está encima ___ la mesa.",a:["a","de","en"],c:1,why:"Изразът за местоположение е ENCIMA DE + съществително."},
-{q:"¿___ zapatos prefieres: los negros o los marrones?",a:["Qué","Cuál","Cuáles"],c:0,why:"QUÉ + съществително се използва, когато питаме за вид или избор между предмети: QUÉ ZAPATOS."},
-{q:"Mi hermana es ___ persona más alta de la familia.",a:["el","la","una"],c:1,why:"Суперлативът се образува с определителен член + MÁS + прилагателно; PERSONA е от женски род."},
-{q:"Quiero comprar el pan. Voy a comprar___ ahora.",a:["lo","la","le"],c:0,why:"EL PAN е мъжки род, единствено число; прякото местоимение е LO и се прикрепя към инфинитива: COMPRARLO."},
-{q:"¿Vienes conmigo al mercado? — Sí, voy ___.",a:["contigo","con ti","con tú"],c:0,why:"След CON използваме специалната форма CONTIGO, а не CON TI или CON TÚ."}
-]}
+
 
 ];
 window.VOCAB = [[0,"cero","нула"],[0,"uno","едно"],[0,"dos","две"],[0,"tres","три"],[0,"cuatro","четири"],[0,"cinco","пет"],[0,"seis","шест"],[0,"siete","седем"],[0,"ocho","осем"],[0,"nueve","девет"],[0,"diez","десет"],[1,"italiano/a","италианец / италианка"],[1,"brasileño/a","бразилец / бразилка"],[1,"argentino/a","аржентинец / аржентинка"],[1,"alemán / alemana","германец / германка"],[1,"inglés / inglesa","англичанин / англичанка"],[1,"francés / francesa","французин / французойка"],[1,"portugués / portuguesa","португалец / португалка"],[1,"español / española","испанец / испанка"],[1,"canadiense","канадец / канадка"],[1,"estadounidense","американец / американка"],
@@ -119,5 +83,41 @@ window.GENERAL_TESTS = [
 {q:"Mi madre ___ muy temprano, pero yo ___ más tarde.",a:["se levanta / me levanto","me levanto / se levanta","se levanta / se levanta"],c:0,why:"Възвратната форма се съгласува с подлога: MI MADRE → SE; YO → ME."},
 {q:"¿Qué haces los domingos? — Normalmente ___ con mis amigos.",a:["salgo","sale","sales"],c:0,why:"SALIR е неправилен в първо лице, единствено число: YO SALGO."},
 {q:"La ciudad es ___ de las tres y tiene ___ zonas verdes.",a:["la más tranquila / muchas","muy tranquila / mucho","más tranquila / mucha"],c:0,why:"Суперлативът е LA MÁS + прилагателно; ZONAS е женски род, множествено число → MUCHAS."}
+]},
+{id:"easy2",title:"Основи без колебание",level:"Лесно",peppers:"🌶️",desc:"Още практика с род, число, сегашно време и ежедневни изрази.",questions:[
+{q:"Mi padre es ___ .",a:["médico","médica","médicos"],c:0,why:"MI PADRE е мъжки род, единствено число; професията се съгласува: ES MÉDICO."},
+{q:"Las ciudades ___ grandes.",a:["son","están","hay"],c:0,why:"SER се използва за обща характеристика: LAS CIUDADES SON GRANDES."},
+{q:"¿___ está el baño?",a:["Quién","Dónde","Cuándo"],c:1,why:"DÓNDE пита за местоположение."},
+{q:"Nosotras ___ en Barcelona.",a:["vivimos","vive","vivís"],c:0,why:"При NOSOTRAS глаголът VIVIR завършва на -IMOS."},
+{q:"Единственото число на «las ciudades» е…",a:["la ciudad","el ciudad","la ciudades"],c:0,why:"CIUDAD е от женски род; множественото число се образува с -ES."},
+{q:"Hoy ___ martes.",a:["está","es","hay"],c:1,why:"За деня от седмицата използваме SER: HOY ES MARTES."},
+{q:"¿De dónde ___ tus amigos?",a:["son","están","hay"],c:0,why:"SER DE + място изразява произход; TUS AMIGOS изисква SON."},
+{q:"«Son las ocho y media» означава…",a:["осем без половина","осем и половина","осем и четвърт"],c:1,why:"Y MEDIA означава „и половина“."},
+{q:"___ libro es interesante; ___ mochila es nueva.",a:["Este / esta","Esta / este","Esto / esta"],c:0,why:"LIBRO е мъжки род → ESTE; MOCHILA е женски род → ESTA."},
+{q:"¿Cómo se escribe el número 16?",a:["dieciséis","diez y seis","diezseis"],c:0,why:"Числата от 16 до 19 се пишат слято; 16 е DIECISÉIS."}
+]},
+{id:"medium2",title:"Граматика в действие",level:"Средно",peppers:"🌶️🌶️",desc:"Използвай граматиката в кратки ситуации и изречения.",questions:[
+{q:"Mi casa ___ cerca del centro.",a:["es","está","hay"],c:1,why:"ESTAR се използва за местоположение: MI CASA ESTÁ CERCA DEL CENTRO."},
+{q:"En la nevera hay ___ agua.",a:["mucho","mucha","muchas"],c:1,why:"AGUA е от женски род; количественото M mucho се съгласува в женски род: MUCHA AGUA."},
+{q:"Esta tarde quiero ___ al cine.",a:["voy","ir","voy a"],c:1,why:"След QUERER следва инфинитив: QUIERO IR."},
+{q:"¿Prefieres té ___ café?",a:["pero","o","porque"],c:1,why:"O свързва две алтернативи: ¿TÉ O CAFÉ?"},
+{q:"No hay ___ silla libre.",a:["ningún","ninguna","ningunos"],c:1,why:"SILLA е в женски род, единствено число → NINGUNA."},
+{q:"Yo ___ a las siete y luego ___ los dientes.",a:["me levanto / me lavo","levanto / lavo me","me levantar / me lavar"],c:0,why:"Възвратните местоимения ME стоят пред спрегнатите глаголи: ME LEVANTO, ME LAVO."},
+{q:"¿___ es tu apellido?",a:["Qué","Cuál","Cuáles"],c:1,why:"CUÁL пита за конкретна информация или идентификация: ¿CUÁL ES TU APELLIDO?"},
+{q:"Voy ___ supermercado después del trabajo.",a:["a el","al","del"],c:1,why:"A + EL се сливат в AL: VOY AL SUPERMERCADO."},
+{q:"Mi hermano trabaja mucho y ___ estudia por la noche.",a:["también","tampoco","nunca"],c:0,why:"TAMBIÉN добавя съвпадаща информация в утвърдително изречение."},
+{q:"Tengo que ___ la compra hoy.",a:["hacer","hago","haciendo"],c:0,why:"TENER QUE се последва от инфинитив: TENGO QUE HACER."}
+]},
+{id:"hot2",title:"A1 с внимание към детайла",level:"Предизвикателно",peppers:"🌶️🌶️🌶️",desc:"По-фини разлики между близки форми, местоимения и предлози — само граматика A1.",questions:[
+{q:"¿Tienes las llaves? No, no ___ encuentro.",a:["los","las","lo"],c:1,why:"LAS LLAVES е женски род, множествено число; прякото местоимение е LAS."},
+{q:"¿Qué ___ hacer este fin de semana?",a:["quieres","quieres a","quieres de"],c:0,why:"QUERER + инфинитив изразява желание: ¿QUÉ QUIERES HACER?"},
+{q:"Me gusta ___ música, pero no me gustan ___ canciones.",a:["la / las","el / los","la / los"],c:0,why:"При общо харесване се използва член; MÚSICA е женски род, а CANCIONES е женски род, множествено число."},
+{q:"¿Por qué estudias español? — ___ mi trabajo.",a:["Para","Por","Porque"],c:1,why:"POR + съществително посочва причина: POR MI TRABAJO. PARA + инфинитив изразява цел."},
+{q:"Estudio español ___ trabajar en España.",a:["por","para","porque"],c:1,why:"PARA + инфинитив изразява цел: PARA TRABAJAR."},
+{q:"El libro está encima ___ la mesa.",a:["a","de","en"],c:1,why:"Изразът за местоположение е ENCIMA DE + съществително."},
+{q:"¿___ zapatos prefieres: los negros o los marrones?",a:["Qué","Cuál","Cuáles"],c:0,why:"QUÉ + съществително се използва, когато питаме за вид или избор между предмети: QUÉ ZAPATOS."},
+{q:"Mi hermana es ___ persona más alta de la familia.",a:["el","la","una"],c:1,why:"Суперлативът се образува с определителен член + MÁS + прилагателно; PERSONA е от женски род."},
+{q:"Quiero comprar el pan. Voy a comprar___ ahora.",a:["lo","la","le"],c:0,why:"EL PAN е мъжки род, единствено число; прякото местоимение е LO и се прикрепя към инфинитива: COMPRARLO."},
+{q:"¿Vienes conmigo al mercado? — Sí, voy ___.",a:["contigo","con ti","con tú"],c:0,why:"След CON използваме специалната форма CONTIGO, а не CON TI или CON TÚ."}
 ]}
 ];
