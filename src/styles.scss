@@ -1144,3 +1144,48 @@ footer {
 @media (max-width: 700px) {
   .topbar .account-action { font-size: .72rem; padding-inline: 8px; }
 }
+
+
+/* Compact mobile toolbar: keep navigation and account access visible. */
+@media (max-width: 600px) {
+  .topbar {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    min-height: 60px;
+    padding-inline: 8px;
+  }
+  .topbar .mat-mdc-icon-button {
+    flex: 0 0 40px;
+    width: 40px;
+    margin-inline-end: 0;
+  }
+  .topbar .brand {
+    flex: 0 0 auto;
+    min-height: 36px;
+    padding-inline: 8px;
+    font-size: 1.08rem;
+  }
+  .topbar .account-action {
+    flex: 0 0 40px;
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    padding: 0;
+    margin-inline-start: auto;
+  }
+  .topbar .account-action .account-label {
+    display: none;
+  }
+  .topbar .account-action .mat-icon {
+    margin: 0;
+  }
+  .topbar > mat-chip,
+  .topbar .toolbar-sub {
+    display: none !important;
+  }
+  .topbar .spacer {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
