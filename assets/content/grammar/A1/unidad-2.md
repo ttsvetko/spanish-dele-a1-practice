@@ -8,12 +8,10 @@ _Езици и учене_
 
 Сегашното време се използва за настоящи факти, навици и действия, както и за прости инструкции. Испанските глаголи имат три групи според инфинитива: -AR, -ER и -IR. За спрежение премахваме окончанието на инфинитива и добавяме окончание според лицето. Формата за YO завършва на -o и в трите групи.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El presente de indicativo se usa para hablar de hechos actuales, hábitos y acciones habituales, y también para dar instrucciones sencillas. Hay tres conjugaciones: -AR, -ER e -IR. Quitamos la terminación del infinitivo y añadimos la correspondiente a cada persona. La forma YO termina en -o en las tres conjugaciones.
 
-</details>
 
 | Лице | HABLAR (-AR) | COMER (-ER) | VIVIR (-IR) |
 | --- | --- | --- | --- |
