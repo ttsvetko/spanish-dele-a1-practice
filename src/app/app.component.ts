@@ -17,15 +17,16 @@ import {MatSelectModule} from '@angular/material/select';
 import {MatFormFieldModule} from '@angular/material/form-field';
 import {ProgressSyncService} from './progress-sync.service';
 import {LearningTestPlayerComponent} from './learning-test-player.component';
+import {LearningLibraryComponent} from './learning-library.component';
 
 declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENERAL_TESTS:any[]; VERBS:any[]; VERB_CONJUGATIONS:any[]; } }
 @Component({
- selector:'app-root',standalone:true,imports:[CommonModule,LearningTestPlayerComponent,MatToolbarModule,MatSidenavModule,MatListModule,MatButtonModule,MatCardModule,MatChipsModule,MatTabsModule,MatProgressBarModule,MatRadioModule,MatIconModule,MatDividerModule,MatExpansionModule,MatSnackBarModule,MatSelectModule,MatFormFieldModule],
+ selector:'app-root',standalone:true,imports:[CommonModule,LearningTestPlayerComponent,LearningLibraryComponent,MatToolbarModule,MatSidenavModule,MatListModule,MatButtonModule,MatCardModule,MatChipsModule,MatTabsModule,MatProgressBarModule,MatRadioModule,MatIconModule,MatDividerModule,MatExpansionModule,MatSnackBarModule,MatSelectModule,MatFormFieldModule],
  templateUrl:'./app.component.html'
 })
 export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[]; verbs=window.VERBS||[]; verbConjugations=window.VERB_CONJUGATIONS||[];
- view='home'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
+ view='home'; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; learningTestResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone){}
@@ -49,7 +50,7 @@ export class AppComponent implements OnInit {
     this.view='cards';this.shuffle();
     const id=p[2];
     if(id){const target=this.vocab.find((w:any)=>w[3]===id);if(target){if(!this.deck.some((w:any)=>w[3]===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>w[3]===id)}}
-  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
+  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
  private route(path:string){
   const query=path==='dictionary'&&this.dictionaryQuery.trim()?'?q='+encodeURIComponent(this.dictionaryQuery.trim()):'';
   const targetHash='#/'+path;
@@ -113,7 +114,7 @@ get dictionaryEntries(){
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
- open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='new-test')this.route('new-test');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.syncCardRoute()}}
+ open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='new-test')this.route('new-test');if(view==='levels')this.route('levels');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.syncCardRoute()}}
  openWord(word:any){
   if(!word)return;this.selectedWord=word;this.view='word';this.mobileOpen=false;
   this.route('word/'+word[3]);
@@ -152,6 +153,7 @@ jumpToLetter(letter:string){
  nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults.unshift({id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
+ openManifestTest(test:{path:string}){this.activeLearningTestPath=test.path;this.view='new-test';this.mobileOpen=false;this.route('new-test');}
  onLearningTestCompleted(result:{testId:string;level:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults.unshift({...result,id:result.testId+':'+Date.now()});this.learningTestResults=this.learningTestResults.slice(0,100);this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
  resetProgress(){if(confirm('Сигурен ли си, че искаш да изтриеш напредъка в този браузър?')){this.completed=[];this.learned=[];this.quizResults=[];this.learningTestResults=[];this.save();this.snack.open('Локалният напредък е нулиран','OK',{duration:2000})}}
 }
