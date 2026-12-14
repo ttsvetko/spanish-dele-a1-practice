@@ -1,4 +1,4 @@
-import {Component,OnInit} from '@angular/core';
+import {Component,OnInit,NgZone} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {MatToolbarModule} from '@angular/material/toolbar';
 import {MatSidenavModule} from '@angular/material/sidenav';
@@ -27,8 +27,8 @@ export class AppComponent implements OnInit {
  view='home'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
- constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService){}
- ngOnInit(){this.firebaseConfigured=this.progressSync.configured;this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
+ constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone){}
+ ngOnInit(){this.firebaseConfigured=this.progressSync.configured;this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
  private read(key:string):any[]{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}
  private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults};}
  private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned));localStorage.setItem('a1quiz',JSON.stringify(this.quizResults));void this.progressSync.saveProgress(this.progressPayload());}
