@@ -1241,3 +1241,19 @@ footer {
     margin-inline-start: 0;
   }
 }
+
+
+/* Flashcard navigation controls */
+.flashcard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.flashcard-actions button { min-width: 128px; }
+@media (max-width: 520px) {
+  .flashcard-actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .flashcard-actions button { min-width: 0; }
+  .flashcard-actions button:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+}

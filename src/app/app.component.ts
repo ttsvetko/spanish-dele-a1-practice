@@ -52,6 +52,7 @@ export class AppComponent implements OnInit {
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.route(unit===null?'flashcards':'flashcards/'+unit)}
  private shuffle(){this.deck=this.vocab.filter(v=>this.cardUnit===null||v[0]===this.cardUnit).slice().sort(()=>Math.random()-.5)}
  flip(){this.revealed=!this.revealed}
+ previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false}
  nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false}
  known(){const word=this.card?.[1];if(word&&!this.learned.includes(word)){this.learned.push(word);this.save()}this.nextCard()}
  get card(){return this.deck[this.cardIndex]}
