@@ -110,6 +110,7 @@ export class LearningTestPlayerComponent implements OnInit {
     this.completed.emit({
       testId: this.test.id,
       level: this.test.level,
+      unitId: this.test.unitId,
       title: this.test.title,
       score: this.score,
       maxScore: this.maxScore,
