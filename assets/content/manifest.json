@@ -13,6 +13,12 @@
           "title": "SER: идентичност, произход, националност и професия",
           "unitId": "unidad-1",
           "path": "assets/content/grammar/A1/ser-identidad.md"
+        },
+        {
+          "id": "a1-informacion-personal",
+          "title": "Лична информация · TENER, LLAMARSE и лични данни",
+          "unitId": "unidad-1",
+          "path": "assets/content/grammar/A1/informacion-personal.md"
         }
       ],
       "tests": [
