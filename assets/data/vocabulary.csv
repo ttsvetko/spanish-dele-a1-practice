@@ -605,7 +605,7 @@ v0609,¿a qué te dedicas?,С какво се занимаваш?,phrase,,,,¿a 
 v0610,abierto/-a,отворен / отворена,adjective,,,,abierto/-a,,,,,,8,general,A1,,,,general,true,1
 v0611,abrazo,прегръдка,noun,,common,,abrazo,,,,,,5,general,A1,,,,general,true,1
 v0612,abrir,отварям,verb,,,,abrir,,,,,,6,general,A1,,,,general,true,1
-v0613,abuelo/-a,дядо / баба,noun,,common,,abuelo/-a,,,,,,2,general,A1,,,,general,true,1
+v0613,abuelo/-a,дядо / баба,noun,,common,,abuelo/-a,,,,,,2,familia,A1,,,,familia,true,1
 v0614,aburrido/-a,скучен / скучна,adjective,,,,aburrido/-a,,,,,,9,general,A1,,,,general,true,1
 v0615,accesorio,аксесоар,noun,,common,,accesorio,,,,,,4,general,A1,,,,general,true,1
 v0616,acción,действие,noun,,common,,acción,,,,,,5,general,A1,,,,general,true,1
@@ -684,7 +684,7 @@ v0688,claro,разбира се,expression,,,,claro,,,,,,5,general,A1,,,,general
 v0689,cliente,клиент / клиентка,noun,,common,,cliente,,,,,,4,general,A1,,,,general,true,1
 v0690,clima,климат,noun,,common,,clima,,,,,,3,general,A1,,,,general,true,1
 v0691,club social,социален клуб,noun,,common,,club social,,,,,,2,general,A1,,,,general,true,1
-v0692,familia,семейство,noun,,common,,familia,,,,,,2,general,A1,,,,general,true,1
+v0692,familia,семейство,noun,,common,,familia,,,,,,2,familia,A1,,,,familia,true,1
 v0693,familiar,семеен / семейна,adjective,,,,familiar,,,,,,6,general,A1,,,,general,true,1
 v0694,famoso/-a,известен / известна,adjective,,,,famoso/-a,,,,,,3,general,A1,,,,general,true,1
 v0695,fantástico/-a,фантастичен / фантастична,adjective,,,,fantástico/-a,,,,,,9,general,A1,,,,general,true,1
@@ -744,9 +744,9 @@ v0748,hasta luego,до скоро,expression,,,,hasta luego,,,,,,0,general,A1,,,
 v0749,hasta pronto,до скоро,expression,,,,hasta pronto,,,,,,0,general,A1,,,,general,true,1
 v0750,hay,има,verb,,,,hay,,,,,,3,general,A1,,,,general,true,1
 v0751,helado,сладолед,noun,,common,,helado,,,,,,7,general,A1,,,,general,true,1
-v0752,hermano/-a,брат / сестра,noun,,common,,hermano/-a,,,,,,2,general,A1,,,,general,true,1
+v0752,hermano/-a,брат / сестра,noun,,common,,hermano/-a,,,,,,2,familia,A1,,,,familia,true,1
 v0753,hielo,лед,noun,,common,,hielo,,,,,,7,general,A1,,,,general,true,1
-v0754,hijo/-a,син / дъщеря,noun,,common,,hijo/-a,,,,,,5,general,A1,,,,general,true,1
+v0754,hijo/-a,син / дъщеря,noun,,common,,hijo/-a,,,,,,5,familia,A1,,,,familia,true,1
 v0755,historia,история,noun,,common,,historia,,,,,,1,general,A1,,,,general,true,1
 v0756,hogar,дом; огнище,noun,,common,,hogar,,,,,,4,general,A1,,,,general,true,1
 v0757,hombre,мъж,noun,,common,,hombre,,,,,,4,general,A1,,,,general,true,1
@@ -800,7 +800,7 @@ v0804,lo siento,съжалявам,expression,,,,lo siento,,,,,,0,general,A1,,,,
 v0805,luego,после,adverb,,,,luego,,,,,,4,general,A1,,,,general,true,1
 v0806,lugar,място,noun,,common,,lugar,,,,,,3,general,A1,,,,general,true,1
 v0807,lunes,понеделник,noun,,common,,lunes,,,,,,3,general,A1,,,,general,true,1
-v0808,madre,майка,noun,,common,,madre,,,,,,1,general,A1,,,,general,true,1
+v0808,madre,майка,noun,,common,,madre,,,,,,1,familia,A1,,,,familia,true,1
 v0809,Madrid,Мадрид,proper noun,,,,Madrid,,,,,,2,general,A1,,,,general,true,1
 v0810,maestro/-a,учител / учителка,noun,,common,,maestro/-a,,,,,,9,general,A1,,,,general,true,1
 v0811,mañana,утре,adverb,,,,mañana,,,,,,3,general,A1,,,,general,true,1
@@ -808,7 +808,7 @@ v0812,mano,ръка,noun,,common,,mano,,,,,,7,general,A1,,,,general,true,1
 v0813,mar,море,noun,,common,,mar,,,,,,5,general,A1,,,,general,true,1
 v0814,maravilloso/-a,чудесен / чудесна,adjective,,,,maravilloso/-a,,,,,,3,general,A1,,,,general,true,1
 v0815,marca,марка,noun,,common,,marca,,,,,,4,general,A1,,,,general,true,1
-v0816,marido,съпруг,noun,,common,,marido,,,,,,5,general,A1,,,,general,true,1
+v0816,marido,съпруг,noun,,common,,marido,,,,,,5,familia,A1,,,,familia,true,1
 v0817,martes,вторник,noun,,common,,martes,,,,,,6,general,A1,,,,general,true,1
 v0818,más,повече,adverb,,,,más,,,,,,3,general,A1,,,,general,true,1
 v0819,más o menos,горе-долу,expression,,,,más o menos,,,,,,5,general,A1,,,,general,true,1
@@ -861,7 +861,7 @@ v0865,moto,мотоциклет,noun,,common,,moto,,,,,,2,general,A1,,,,general,
 v0866,móvil,мобилен телефон,noun,,common,,móvil,,,,,,1,general,A1,,,,general,true,1
 v0867,mucho,много,adverb,,,,mucho,,,,,,2,general,A1,,,,general,true,1
 v0868,muchos/-as,много; мнозина,determiner,,,,muchos/-as,,,,,,2,general,A1,,,,general,true,1
-v0869,mujer,жена,noun,,common,,mujer,,,,,,4,general,A1,,,,general,true,1
+v0869,mujer,жена,noun,,common,,mujer,,,,,,4,familia,A1,,,,familia,true,1
 v0870,mundo,свят,noun,,common,,mundo,,,,,,2,general,A1,,,,general,true,1
 v0871,museo,музей,noun,,common,,museo,,,,,,1,general,A1,,,,general,true,1
 v0872,música,музика,noun,,common,,música,,,,,,2,general,A1,,,,general,true,1
@@ -879,7 +879,7 @@ v0883,negocio,бизнес; търговия,noun,,common,,negocio,,,,,,4,genera
 v0884,negro/-a,черен / черна,adjective,,,,negro/-a,,,,,,3,general,A1,,,,general,true,1
 v0885,nevar,вали сняг,verb,,,,nevar,,,,,,3,general,A1,,,,general,true,1
 v0886,ni,нито,conjunction,,,,ni,,,,,,2,general,A1,,,,general,true,1
-v0887,nieto/-a,внук / внучка,noun,,common,,nieto/-a,,,,,,5,general,A1,,,,general,true,1
+v0887,nieto/-a,внук / внучка,noun,,common,,nieto/-a,,,,,,5,familia,A1,,,,familia,true,1
 v0888,ningún / ninguno/-a,никакъв / никой,determiner,,,,ningún / ninguno/-a,,,,,,3,general,A1,,,,general,true,1
 v0889,niño/-a,дете; момче / момиче,noun,,common,,niño/-a,,,,,,6,general,A1,,,,general,true,1
 v0890,no,не,adverb,,,,no,,,,,,0,general,A1,,,,general,true,1
@@ -916,7 +916,7 @@ v0920,organizar,организирам,verb,,,,organizar,,,,,,9,general,A1,,,,ge
 v0921,otoño,есен,noun,,common,,otoño,,,,,,3,general,A1,,,,general,true,1
 v0922,otro/-a,друг / друга,determiner,,,,otro/-a,,,,,,0,general,A1,,,,general,true,1
 v0923,paciente,търпелив / търпелива,adjective,,,,paciente,,,,,,9,general,A1,,,,general,true,1
-v0924,padre,баща,noun,,common,,padre,,,,,,2,general,A1,,,,general,true,1
+v0924,padre,баща,noun,,common,,padre,,,,,,2,familia,A1,,,,familia,true,1
 v0925,paella,паеля,noun,,common,,paella,,,,,,2,general,A1,,,,general,true,1
 v0926,pagar,плащам,verb,,,,pagar,,,,,,7,general,A1,,,,general,true,1
 v0927,página web,уебстраница,noun,,common,,página web,,,,,,6,general,A1,,,,general,true,1
@@ -928,7 +928,7 @@ v0932,pantalón,панталон,noun,,common,,pantalón,,,,,,4,general,A1,,,,ge
 v0933,papelera,кошче за хартия,noun,,common,,papelera,,,,,,1,general,A1,,,,general,true,1
 v0934,para,за,preposition,,,,para,,,,,,1,general,A1,,,,general,true,1
 v0935,parada de autobús,автобусна спирка,noun,,common,,parada de autobús,,,,,,8,general,A1,,,,general,true,1
-v0936,pareja,партньор / партньорка; двойка,noun,,common,,pareja,,,,,,1,general,A1,,,,general,true,1
+v0936,pareja,партньор / партньорка; двойка,noun,,common,,pareja,,,,,,1,familia,A1,,,,familia,true,1
 v0937,París,Париж,proper noun,,,,París,,,,,,4,general,A1,,,,general,true,1
 v0938,parque,парк,noun,,common,,parque,,,,,,8,general,A1,,,,general,true,1
 v0939,partido,мач,noun,,common,,partido,,,,,,2,general,A1,,,,general,true,1
@@ -997,7 +997,7 @@ v1001,preguntar,питам,verb,,,,preguntar,,,,,,1,general,A1,,,,general,true,1
 v1002,preparar,приготвям,verb,,,,preparar,,,,,,6,general,A1,,,,general,true,1
 v1003,primavera,пролет,noun,,common,,primavera,,,,,,4,general,A1,,,,general,true,1
 v1004,primero/-a,първи / първа,adjective,,,,primero/-a,,,,,,4,general,A1,,,,general,true,1
-v1005,primo/-a,братовчед / братовчедка,noun,,common,,primo/-a,,,,,,5,general,A1,,,,general,true,1
+v1005,primo/-a,братовчед / братовчедка,noun,,common,,primo/-a,,,,,,5,familia,A1,,,,familia,true,1
 v1006,principio,начало,noun,,common,,principio,,,,,,5,general,A1,,,,general,true,1
 v1007,problema,проблем,noun,,common,,problema,,,,,,9,general,A1,,,,general,true,1
 v1008,producir,произвеждам,verb,,,,producir,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: produzco.,7,general,A1,,,,general,true,1
@@ -1101,7 +1101,7 @@ v1105,sitio,място,noun,,common,,sitio,,,,,,8,general,A1,,,,general,true,1
 v1106,situación,ситуация,noun,,common,,situación,,,,,,6,general,A1,,,,general,true,1
 v1107,sobre,за; върху,preposition,,,,sobre,,,,,,1,general,A1,,,,general,true,1
 v1108,sobre todo,преди всичко,expression,,,,sobre todo,,,,,,5,general,A1,,,,general,true,1
-v1109,sobrino/-a,племенник / племенница,noun,,common,,sobrino/-a,,,,,,5,general,A1,,,,general,true,1
+v1109,sobrino/-a,племенник / племенница,noun,,common,,sobrino/-a,,,,,,5,familia,A1,,,,familia,true,1
 v1110,sofá,диван,noun,,common,,sofá,,,,,,2,general,A1,,,,general,true,1
 v1111,sol,слънце,noun,,common,,sol,,,,,,1,general,A1,,,,general,true,1
 v1112,soler,обикновено правя,verb,,,,soler,,,,,,7,general,A1,,,,general,true,1
@@ -1139,7 +1139,7 @@ v1143,ti,теб,pronoun,,,,ti,,,,,,1,general,A1,,,,general,true,1
 v1144,tiempo,време,noun,,common,,tiempo,,,,,,6,general,A1,,,,general,true,1
 v1145,tienda,магазин,noun,,common,,tienda,,,,,,4,general,A1,,,,general,true,1
 v1146,tímido/-a,срамежлив / срамежлива,adjective,,,,tímido/-a,,,,,,5,general,A1,,,,general,true,1
-v1147,tío/-a,чичо / леля,noun,,common,,tío/-a,,,,,,5,general,A1,,,,general,true,1
+v1147,tío/-a,чичо / леля,noun,,common,,tío/-a,,,,,,5,familia,A1,,,,familia,true,1
 v1148,típico/-a,типичен / типична,adjective,,,,típico/-a,,,,,,2,general,A1,,,,general,true,1
 v1149,tipo,вид; тип,noun,,common,,tipo,,,,,,4,general,A1,,,,general,true,1
 v1150,título,заглавие,noun,,common,,título,,,,,,5,general,A1,,,,general,true,1
@@ -2099,3 +2099,12 @@ v2103,tepuy,тепуй (платовидна планина),noun,,common,,tepuy
 v2104,tequila,текила,noun,,common,,tequila,,,,,,3,general,A1,,,,general,false,1
 v2105,a,към; на (предлог за посока/допълнение),preposition,,,,a,,,,,,0,general,A1,,,,general,false,1
 v2106,al,към; на (съчетание на a + el),contraction,,,,al,,,,,,4,general,A1,,,,general,false,1
+v2107,la hermana,сестрата,noun,,common,,hermana,hermanas,hermano,hermana,,,5,familia,A1,,,,familia,true,
+v2108,el tío / la tía,чичото / лелята,noun,,common,,tío / tía,tíos / tías,tío,tía,,,5,familia,A1,,,,familia,true,
+v2109,el suegro / la suegra,свекърът / тъстът; свекървата / тъщата,noun,,common,,suegro / suegra,suegros / suegras,suegro,suegra,,,5,familia,A1,,,,familia,true,
+v2110,el cuñado / la cuñada,зетят / снаха; деверът / зълвата,noun,,common,,cuñado / cuñada,cuñados / cuñadas,cuñado,cuñada,,,5,familia,A2,,,,familia,false,
+v2111,el yerno / la nuera,зетят / снахата,noun,,common,,yerno / nuera,yernos / nueras,yerno,nuera,,,5,familia,A2,,,,familia,false,
+v2112,el padrastro / la madrastra,доведеният баща / доведената майка,noun,,common,,padrastro / madrastra,padrastros / madrastras,padrastro,madrastra,,,5,familia,A2,,,,familia,false,
+v2113,el hermanastro / la hermanastra,доведеният брат / доведената сестра,noun,,common,,hermanastro / hermanastra,hermanastros / hermanastras,hermanastro,hermanastra,,,5,familia,A2,,,,familia,false,
+v2114,el hijastro / la hijastra,доведеният син / доведената дъщеря,noun,,common,,hijastro / hijastra,hijastros / hijastras,hijastro,hijastra,,,5,familia,A2,,,,familia,false,
+v2115,el bisabuelo / la bisabuela,прадядото / прабабата,noun,,common,,bisabuelo / bisabuela,bisabuelos / bisabuelas,bisabuelo,bisabuela,,,5,familia,A2,,,,familia,false,
