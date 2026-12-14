@@ -1541,9 +1541,9 @@ footer {
 }
 .vocab-panel .vocab-meta-chip {
   display: flex;
-  align-self: flex-start;
+  align-self: stretch;
   justify-content: flex-start;
-  width: fit-content;
+  width: 100%;
   max-width: 100%;
   min-height: 0;
   margin: 0;
@@ -1554,23 +1554,28 @@ footer {
   width: 100%;
 }
 .vocab-panel .vocab-meta-chip .mat-mdc-chip {
+  display: flex;
   justify-content: flex-start;
-  margin: 0;
-}
-
-.vocab-panel .vocab-meta-chip .mat-mdc-chip {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: 26px;
   height: auto;
-  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
   padding-inline: 8px;
   --mdc-chip-elevated-container-color: #f3eee5;
   --mdc-chip-label-text-color: #75685b;
-  border-radius: 999px;
+  border-radius: 12px;
   font-size: .7rem;
-  line-height: 1.25;
+  line-height: 1.35;
 }
 .vocab-panel .vocab-meta-chip .mdc-evolution-chip__text-label {
-  overflow-wrap: anywhere;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: normal;
   white-space: normal;
   text-align: left;
 }
