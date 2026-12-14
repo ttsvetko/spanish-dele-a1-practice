@@ -1,0 +1,41 @@
+:host { display: block; }
+.test-shell { max-width: 900px; margin: 0 auto; }
+.state { padding: 28px; border-radius: 16px; background: var(--mat-sys-surface-container, #f3f1ec); }
+.error { color: var(--mat-sys-error, #a12622); }
+.test-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px; margin-bottom: 20px; border-radius: 20px; background: var(--mat-sys-secondary-container, #e8e4f3); }
+.test-header h1 { margin: 6px 0 10px; font-size: clamp(1.6rem, 4vw, 2.4rem); }
+.test-header p { margin: 0; line-height: 1.55; }
+.eyebrow, .type-label, .points, .question-count { font-size: .75rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+.eyebrow { color: var(--mat-sys-primary, #51408a); }
+.question-count { flex: 0 0 auto; padding: 8px 11px; border-radius: 999px; background: var(--mat-sys-surface, white); }
+.question-card { padding: 22px; margin-block: 14px; border: 1px solid var(--mat-sys-outline-variant, #d6d1df); border-radius: 18px; background: var(--mat-sys-surface, white); }
+.question-card h2 { margin: 14px 0 18px; font-size: 1.15rem; line-height: 1.5; }
+.question-top { display: flex; align-items: center; gap: 10px; }
+.number { display: grid; width: 30px; height: 30px; place-items: center; border-radius: 50%; color: var(--mat-sys-on-primary, white); background: var(--mat-sys-primary, #51408a); font-weight: 750; }
+.type-label { color: var(--mat-sys-on-surface-variant, #625e68); }
+.points { margin-left: auto; color: var(--mat-sys-on-surface-variant, #625e68); }
+.choice-list, .blank-list, .matching-list { display: grid; gap: 10px; }
+.choice { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 10px 13px; border: 1px solid var(--mat-sys-outline-variant, #d6d1df); border-radius: 12px; cursor: pointer; }
+.choice:has(input:checked) { border-color: var(--mat-sys-primary, #51408a); background: var(--mat-sys-primary-container, #eee9ff); }
+.choice input { width: 18px; height: 18px; accent-color: var(--mat-sys-primary, #51408a); }
+.instruction { color: var(--mat-sys-on-surface-variant, #625e68); font-size: .9rem; }
+.field-label { display: grid; gap: 7px; margin-block: 8px; font-size: .9rem; font-weight: 650; }
+.text-answer, .match-row select { width: 100%; min-height: 44px; padding: 9px 12px; border: 1px solid var(--mat-sys-outline, #888); border-radius: 10px; color: inherit; background: var(--mat-sys-surface, white); font: inherit; }
+.sentence { padding: 14px; border-radius: 12px; background: var(--mat-sys-surface-container-low, #f6f4f1); font-family: ui-monospace, monospace; }
+.match-row { display: grid; grid-template-columns: minmax(100px, 1fr) 20px minmax(150px, 1.3fr); align-items: center; gap: 10px; }
+.ordering-list { display: grid; gap: 8px; padding-left: 26px; }
+.ordering-list li { padding: 8px 10px; border: 1px solid var(--mat-sys-outline-variant, #d6d1df); border-radius: 10px; }
+.move-actions { float: right; display: inline-flex; gap: 6px; }
+.move-actions button { width: 32px; height: 30px; border: 1px solid var(--mat-sys-outline-variant, #d6d1df); border-radius: 8px; background: transparent; cursor: pointer; }
+.move-actions button:disabled { opacity: .35; cursor: default; }
+.feedback { padding: 13px 15px; margin-top: 16px; border-radius: 12px; background: var(--mat-sys-surface-container, #f3f1ec); }
+.feedback p { margin: 6px 0 0; line-height: 1.5; }
+.feedback-good { border-left: 4px solid #27845b; }
+.feedback-partial { border-left: 4px solid #bd862a; }
+.correct-card { border-color: #27845b; }
+.partial-card { border-color: #bd862a; }
+.test-actions { display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding-block: 20px 36px; }
+.primary-action { min-height: 46px; padding: 0 22px; border: 0; border-radius: 999px; color: white; background: var(--mat-sys-primary, #51408a); font: inherit; font-weight: 700; cursor: pointer; }
+.final-score { display: flex; align-items: baseline; gap: 10px; margin-right: auto; }
+.final-score strong { font-size: 1.8rem; }
+@media (max-width: 600px) { .test-header { display: block; } .question-card { padding: 16px; } .match-row { grid-template-columns: 1fr; gap: 5px; } .match-row > span { display: none; } .test-actions { align-items: stretch; flex-direction: column; } }
