@@ -27,6 +27,12 @@
           "title": "Демонстрация на 9 типа задачи",
           "description": "Технически демонстрационен тест за проверка на формата.",
           "path": "assets/content/tests/A1/question-types-demo.md"
+        },
+        {
+          "id": "a1-core-quiz",
+          "title": "Проверка на знанията A1",
+          "description": "33 въпроса от съществуващата практика за Unidad 0–8.",
+          "path": "assets/content/tests/A1/a1-core-quiz.md"
         }
       ]
     },
