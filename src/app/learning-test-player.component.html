@@ -1,0 +1,69 @@
+<section class="test-shell">
+  @if (loading) { <p class="state">Зареждам теста…</p> }
+  @else if (error) { <div class="state error" role="alert"><h2>Тестът не се зареди</h2><p>{{ error }}</p></div> }
+  @else if (test) {
+    <header class="test-header">
+      <div><p class="eyebrow">{{ test.level }} · ДЕМОНСТРАЦИЯ</p><h1>{{ test.title }}</h1><p>{{ test.description }}</p></div>
+      <span class="question-count">{{ test.questions.length }} типа задачи</span>
+    </header>
+    @for (question of test.questions; track question.id; let i = $index) {
+      <article class="question-card" [class.correct-card]="submitted && questionScore(question) === question.points" [class.partial-card]="submitted && questionScore(question) > 0 && questionScore(question) < question.points">
+        <div class="question-top"><span class="number">{{ i + 1 }}</span><span class="type-label">{{ question.type }}</span><span class="points">{{ question.points }} т.</span></div>
+        <h2>{{ question.prompt }}</h2>
+        @switch (question.type) {
+          @case ('single-choice') {
+            <div class="choice-list">@for (option of question.options; track option.id) {
+              <label class="choice"><input type="radio" [name]="question.id" [value]="option.id" [(ngModel)]="answers[question.id]" [disabled]="submitted"><span>{{ option.text }}</span></label>
+            }</div>
+          }
+          @case ('multiple-choice') {
+            <p class="instruction">Можеш да избереш повече от един отговор.</p>
+            <div class="choice-list">@for (option of question.options; track option.id) {
+              <label class="choice"><input type="checkbox" [checked]="(answers[question.id] || []).includes(option.id)" (change)="toggleMultiple(question.id, option.id, $any($event.target).checked)" [disabled]="submitted"><span>{{ option.text }}</span></label>
+            }</div>
+          }
+          @case ('short-answer') {
+            <label class="field-label">Твоят отговор<input class="text-answer" type="text" [(ngModel)]="answers[question.id]" [disabled]="submitted" placeholder="Напиши отговора си…"></label>
+          }
+          @case ('fill-in-the-blanks') {
+            <p class="sentence">{{ question.text }}</p>
+            <div class="blank-list">@for (blank of question.blanks; track blank.id; let blankIndex = $index) {
+              <label class="field-label">Пропуск {{ blankIndex + 1 }}<input class="text-answer" type="text" [(ngModel)]="answers[question.id][blank.id]" [disabled]="submitted" (ngModelChange)="answers[question.id] = answers[question.id] || {};" placeholder="Дума или форма"></label>
+            }</div>
+          }
+          @case ('matching') {
+            <div class="matching-list">@for (pair of question.pairs; track pair.id) {
+              <label class="match-row"><strong>{{ pair.left }}</strong><span>→</span><select [ngModel]="answers[question.id]?.[pair.id] || ''" (ngModelChange)="setMatching(question.id, pair.id, $event)" [disabled]="submitted"><option value="">Избери съответствие</option>@for (candidate of question.pairs; track candidate.id) {<option [value]="candidate.right">{{ candidate.right }}</option>}</select></label>
+            }</div>
+          }
+          @case ('ordering') {
+            <p class="instruction">Използвай стрелките, за да подредиш елементите.</p>
+            <ol class="ordering-list">@for (itemId of orderedItems(question.id); track itemId; let position = $index) {
+              <li><span>{{ $any(question).items.find((item: any) => item.id === itemId)?.text }}</span><span class="move-actions"><button type="button" (click)="moveItem(question.id, itemId, -1)" [disabled]="submitted || position === 0" aria-label="Премести нагоре">↑</button><button type="button" (click)="moveItem(question.id, itemId, 1)" [disabled]="submitted || position === orderedItems(question.id).length - 1" aria-label="Премести надолу">↓</button></span></li>
+            }</ol>
+          }
+          @case ('true-false') {
+            <div class="choice-list"><label class="choice"><input type="radio" [name]="question.id" [value]="true" [(ngModel)]="answers[question.id]" [disabled]="submitted"><span>Вярно</span></label><label class="choice"><input type="radio" [name]="question.id" [value]="false" [(ngModel)]="answers[question.id]" [disabled]="submitted"><span>Невярно</span></label></div>
+          }
+          @case ('dropdown') {
+            <label class="field-label">Избери правилната форма<select class="text-answer" [(ngModel)]="answers[question.id]" [disabled]="submitted"><option value="">Избери…</option>@for (option of question.options; track option.id) {<option [value]="option.id">{{ option.text }}</option>}</select></label>
+          }
+          @case ('categorization') {
+            <div class="matching-list">@for (item of question.items; track item.id) {
+              <label class="match-row"><strong>{{ item.text }}</strong><span>→</span><select [ngModel]="answers[question.id]?.[item.id] || ''" (ngModelChange)="setCategory(question.id, item.id, $event)" [disabled]="submitted"><option value="">Избери категория</option>@for (category of question.categories; track category.id) {<option [value]="category.id">{{ category.label }}</option>}</select></label>
+            }</div>
+          }
+        }
+        @if (submitted) {
+          <div class="feedback" [class.feedback-good]="questionScore(question) === question.points" [class.feedback-partial]="questionScore(question) > 0 && questionScore(question) < question.points">
+            <strong>{{ questionScore(question) }} / {{ question.points }} точки</strong><p>{{ question.feedback }}</p>
+          </div>
+        }
+      </article>
+    }
+    <footer class="test-actions">
+      @if (!submitted) { <button type="button" class="primary-action" (click)="grade()">Провери отговорите</button> }
+      @else { <div class="final-score"><span>Резултат</span><strong>{{ score }} / {{ maxScore }}</strong><span>{{ maxScore ? (score / maxScore * 100 | number:'1.0-0') : 0 }}%</span></div><button type="button" class="primary-action" (click)="restart()">Опитай отново</button> }
+    </footer>
+  }
+</section>
