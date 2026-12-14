@@ -12,7 +12,7 @@ import { LearningQuestion, LearningTest } from './learning-content.models';
   styleUrl: './learning-test-player.component.scss'
 })
 export class LearningTestPlayerComponent implements OnInit {
-  @Output() completed = new EventEmitter<{ testId: string; level: string; title: string; score: number; maxScore: number; percentage: number; date: string }>();
+  @Output() completed = new EventEmitter<{ testId: string; level: string; unitId?: string; title: string; score: number; maxScore: number; percentage: number; date: string }>();
   @Input() testPath = 'assets/content/tests/A1/question-types-demo.md';
   test: LearningTest | null = null;
   loading = true;
