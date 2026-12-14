@@ -81,6 +81,42 @@
           "title": "Проверка на знанията A1",
           "description": "33 въпроса от съществуващата практика за Unidad 0–8.",
           "path": "assets/content/tests/A1/a1-core-quiz.md"
+        },
+        {
+          "id": "a1-general-easy",
+          "title": "Старт на A1",
+          "description": "Лесно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-easy.md"
+        },
+        {
+          "id": "a1-general-medium",
+          "title": "Вече говориш",
+          "description": "Средно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-medium.md"
+        },
+        {
+          "id": "a1-general-hot",
+          "title": "Пиперлив A1",
+          "description": "Предизвикателно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-hot.md"
+        },
+        {
+          "id": "a1-general-easy2",
+          "title": "Основи без колебание",
+          "description": "Лесно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-easy2.md"
+        },
+        {
+          "id": "a1-general-medium2",
+          "title": "Граматика в действие",
+          "description": "Средно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-medium2.md"
+        },
+        {
+          "id": "a1-general-hot2",
+          "title": "A1 с внимание към детайла",
+          "description": "Предизвикателно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-hot2.md"
         }
       ]
     },
