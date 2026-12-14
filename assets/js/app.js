@@ -9,7 +9,7 @@ function save(){localStorage.setItem("a1done",JSON.stringify(completed));localSt
 function updateStats(){$("#heroProgress").style.width=(completed.length/9*100)+"%";$("#progressText").textContent=completed.length+" от 9 урока преговорени";$("#wordText").textContent=learned.length+" думи отбелязани"}
 function nav(){let h=units.map((u,i)=>'<button class="navbtn '+(view==="unit"&&current===i?"active":"")+'" data-unit="'+i+'"><span class="n">'+String(i).padStart(2,"0")+"</span>"+u.title+"</button>").join("");$("#unitNav").innerHTML=h;document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===view));document.querySelectorAll("[data-unit]").forEach(b=>b.onclick=()=>openUnit(+b.dataset.unit));document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;if(view==="quiz"){quizUnit=null;selectedTest=null;qIndex=0;answers={}}if(view==="cards"){cardUnit=null;cardIndex=0;revealed=false}render()})}
 function openUnit(i){current=i;view="unit";render()}
-function render(){nav();if(view==="home")home();if(view==="unit")unit();if(view==="quiz")quizView();if(view==="cards")cardsView();if(view==="progress")progressView();updateStats()}
+function render(){nav();if(view==="home")home();if(view==="unit")unit();if(view==="quiz")quizView();if(view==="cards")cardsView();if(view==="progress")progressView();updateStats();if(window.syncAppRoute)window.syncAppRoute()}
 function home(){$("#main").innerHTML='<div class="sectionhead"><div><h2>Твоята учебна програма</h2><p>Избери урок и продължи оттам, докъдето си стигнал.</p></div></div><div class="notice">Граматиката е представена на два езика. Първо прочети българското обяснение, после испанското. Опитай да разбереш испанския текст, преди да погледнеш превода на примерите.</div><div class="unitgrid" style="margin-top:15px">'+units.map((u,i)=>'<button class="unitcard" data-open="'+i+'"><span class="unitnum">UNIDAD '+i+'</span><b>'+u.title+'</b><small>'+u.sub+'</small><div style="margin-top:9px"><span class="chip">'+(completed.includes(i)?"Преговорен ✓":"Започни урока")+'</span></div></button>').join("")+'</div><div class="panel" style="margin-top:16px"><h3>Как да учиш с платформата</h3><div class="twocol"><div><b>1. Разбери</b><p class="muted">Прочети обясненията на български и испански.</p></div><div><b>2. Приложи</b><p class="muted">Прегледай примерите и таблиците.</p></div><div><b>3. Запомни</b><p class="muted">Учи речника на всеки урок с отделни флашкарти.</p></div><div><b>4. Провери</b><p class="muted">Решавай теста на урока и следи напредъка.</p></div></div></div>';document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openUnit(+b.dataset.open))}
 function unit(){let u=units[current];$("#main").innerHTML='<div class="sectionhead"><div><div class="unitnum">UNIDAD '+u.n+'</div><h2>'+u.title+'</h2><p>'+u.sub+'</p></div><button class="secondary" id="done">'+(completed.includes(current)?"Преговорен ✓":"Отбележи като преговорен")+'</button></div><div class="panel"><h3>Какво ще научиш</h3>'+u.topics.map(x=>'<span class="chip">'+x+'</span>').join("")+'</div><div class="sectionhead"><div><h2>Граматика · Gramática</h2><p>Всяка тема е обяснена на български и на испански.</p></div></div>'+u.grammar.map((g,i)=>'<article class="panel"><h3>'+(i+1)+'. '+g.t+'</h3><div class="twocol"><div class="lang bg"><h3>🇧🇬 На български</h3><p>'+g.bg+'</p></div><div class="lang es"><h3>🇪🇸 En español</h3><p>'+g.es+'</p></div></div>'+(g.table?'<h4>Форми · Formas</h4><table><thead><tr>'+((g.headers||["Лице","-AR","-ER","-IR"]).map(x=>"<th>"+x+"</th>").join(""))+'</tr></thead><tbody>'+g.table.map(r=>"<tr>"+r.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>":"")+(g.ex?'<h4>Примери · Ejemplos</h4>'+g.ex.map(e=>'<div class="example"><strong>'+e[0]+'</strong><span class="muted">'+e[1]+'</span></div>').join(""):"")+"</article>").join("")+'<div class="panel"><h3>Практика за Unidad '+current+'</h3><p class="muted">Преговори речника на урока и реши краткия тест само върху темите от тази unidad.</p><div class="tabs"><button class="tab" id="unitCards">Флашкарти на урока ('+unitCardsCount(current)+')</button><button class="tab" id="unitQuiz">Тест на урока ('+quiz.filter(q=>q.unit===current).length+' въпроса)</button></div></div>';$("#done").onclick=()=>{if(!completed.includes(current))completed.push(current);else completed=completed.filter(x=>x!==current);save();unit();nav()};$("#unitCards").onclick=()=>{cardUnit=current;cardIndex=0;revealed=false;view="cards";render()};$("#unitQuiz").onclick=()=>{selectedTest=null;quizUnit=current;qIndex=0;answers={};view="quiz";render()}}
 function unitCardsCount(n){return vocab.filter(v=>v[0]===n).length}
@@ -45,3 +45,63 @@ $("#backResult").onclick=()=>{selectedTest=null;quizUnit=null;qIndex=0;answers={
 function cardsView(){let deck=unitCards();if(!deck.length){$("#main").innerHTML='<div class="panel">Няма думи за този урок.</div>';return}if(cardIndex>=deck.length)cardIndex=0;let v=deck[cardIndex];$("#main").innerHTML='<div class="sectionhead"><div><h2>Флашкарти · Tarjetas</h2><p>'+(cardUnit===null?"Речник от всички уроци":"Unidad "+cardUnit+" · "+units[cardUnit].sub)+'</p></div><span class="tag">'+(cardIndex+1)+" / "+deck.length+'</span></div><div class="tabs"><button class="tab '+(cardUnit===null?"active":"")+'" id="allCards">Всички думи</button>'+units.map((u,i)=>'<button class="tab '+(cardUnit===i?"active":"")+'" data-card-unit="'+i+'">Unidad '+i+'</button>').join("")+'</div><div class="flash" id="flip"><small>Натисни, за да видиш превода</small><div class="big">'+(revealed?v[2]:v[1])+'</div><small>'+(revealed?"Български":"Español")+'</small></div><div style="display:flex;justify-content:space-between;gap:8px;margin:13px 0"><button class="secondary" id="known">✓ Знам думата</button><button class="action" id="nextCard">Следваща →</button></div><div class="panel"><b>Прогрес на речника</b><p class="muted">'+learned.length+" от "+vocab.length+' думи отбелязани като научени.</p><div class="progress" style="background:#eee"><i style="width:'+(learned.length/vocab.length*100)+'%;background:var(--green)"></i></div></div>';$("#allCards").onclick=()=>{cardUnit=null;cardIndex=0;revealed=false;cardsView()};document.querySelectorAll("[data-card-unit]").forEach(b=>b.onclick=()=>{cardUnit=+b.dataset.cardUnit;cardIndex=0;revealed=false;cardsView()});$("#flip").onclick=()=>{revealed=!revealed;cardsView()};$("#nextCard").onclick=()=>{cardIndex=(cardIndex+1)%deck.length;revealed=false;cardsView()};$("#known").onclick=()=>{if(!learned.includes(v[1]))learned.push(v[1]);save();cardIndex=(cardIndex+1)%deck.length;revealed=false;cardsView()}}
 function progressView(){$("#main").innerHTML='<div class="sectionhead"><div><h2>Моят напредък</h2><p>Твоят напредък се пази в този браузър.</p></div></div><div class="unitgrid"><div class="panel"><div class="unitnum">УРОЦИ</div><h2>'+completed.length+'/9</h2><small class="muted">Преговорени уроци</small></div><div class="panel"><div class="unitnum">РЕЧНИК</div><h2>'+learned.length+"/"+vocab.length+'</h2><small class="muted">Научени думи</small></div><div class="panel"><div class="unitnum">НИВО</div><h2>A1</h2><small class="muted">Aula Internacional Plus 1</small></div></div><div class="panel"><h3>Уроци</h3>'+units.map((u,i)=>'<div style="display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)"><span>'+i+" · "+u.title+'</span><span>'+(completed.includes(i)?"✓ Преговорен":"Не е отбелязан")+'</span></div>').join("")+'</div><button class="secondary" id="reset">Нулирай локалния напредък</button>';$("#reset").onclick=()=>{if(confirm("Сигурен ли си, че искаш да изтриеш напредъка в този браузър?")){completed=[];learned=[];save();progressView()}}}
 render();
+
+// URL routing with AngularJS ngRoute. Hash URLs keep the site deployable on GitHub Pages.
+(function(){
+  if(!window.angular) return;
+  var app=angular.module('spanishApp',['ngRoute']);
+  app.config(['$routeProvider',function($routeProvider){
+    $routeProvider
+      .when('/home',{template:'<span></span>'})
+      .when('/unit/:unit',{template:'<span></span>'})
+      .when('/flashcards',{template:'<span></span>'})
+      .when('/flashcards/:unit',{template:'<span></span>'})
+      .when('/tests',{template:'<span></span>'})
+      .when('/tests/general/:testId',{template:'<span></span>'})
+      .when('/tests/unit/:unit',{template:'<span></span>'})
+      .when('/tests/quick',{template:'<span></span>'})
+      .when('/progress',{template:'<span></span>'})
+      .otherwise({redirectTo:'/home'});
+  }]);
+  app.run(['$rootScope','$location',function($rootScope,$location){
+    var syncing=false;
+    function applyPath(path){
+      var parts=path.split('/').filter(Boolean);
+      selectedTest=null; quizUnit=null;
+      if(parts[0]==='unit' && parts[1]!==undefined){
+        view='unit';current=Math.max(0,Math.min(units.length-1,Number(parts[1])));
+      } else if(parts[0]==='flashcards'){
+        view='cards';cardUnit=parts[1]===undefined?null:Number(parts[1]);cardIndex=0;revealed=false;
+      } else if(parts[0]==='tests'){
+        view='quiz';qIndex=0;answers={};
+        if(parts[1]==='general'){
+          selectedTest=(window.GENERAL_TESTS||[]).find(function(t){return t.id===parts[2]})||null;
+        } else if(parts[1]==='unit'){quizUnit=Number(parts[2]);}
+        else if(parts[1]==='quick'){quizUnit='all';}
+      } else if(parts[0]==='progress'){view='progress';}
+      else {view='home';}
+      render();
+    }
+    $rootScope.$on('$routeChangeSuccess',function(){
+      if(!syncing) applyPath($location.path());
+    });
+    window.syncAppRoute=function(){
+      var path='/home';
+      if(view==='unit') path='/unit/'+current;
+      else if(view==='cards') path=cardUnit===null?'/flashcards':'/flashcards/'+cardUnit;
+      else if(view==='progress') path='/progress';
+      else if(view==='quiz'){
+        if(selectedTest) path='/tests/general/'+selectedTest.id;
+        else if(quizUnit==='all') path='/tests/quick';
+        else if(quizUnit!==null) path='/tests/unit/'+quizUnit;
+        else path='/tests';
+      }
+      if($location.path()!==path){
+        syncing=true;
+        $location.path(path);
+        $rootScope.$evalAsync(function(){syncing=false;});
+      }
+    };
+    if($location.path() && $location.path()!=='/home') applyPath($location.path());
+  }]);
+})();
