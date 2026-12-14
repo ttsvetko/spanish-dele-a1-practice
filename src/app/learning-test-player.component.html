@@ -26,14 +26,14 @@
             <label class="field-label">Твоят отговор<input class="text-answer" type="text" [(ngModel)]="answers[question.id]" [disabled]="submitted" placeholder="Напиши отговора си…"></label>
           }
           @case ('fill-in-the-blanks') {
-            <p class="sentence">{{ question.text }}</p>
+            <p class="sentence">{{ fillPrompt(question.text) }}</p>
             <div class="blank-list">@for (blank of question.blanks; track blank.id; let blankIndex = $index) {
-              <label class="field-label">Пропуск {{ blankIndex + 1 }}<input class="text-answer" type="text" [(ngModel)]="answers[question.id][blank.id]" [disabled]="submitted" (ngModelChange)="answers[question.id] = answers[question.id] || {};" placeholder="Дума или форма"></label>
+              <label class="field-label">Пропуск {{ blankIndex + 1 }}<input class="text-answer" type="text" [ngModel]="answers[question.id]?.[blank.id] || ''" (ngModelChange)="setBlank(question.id, blank.id, $event)" [disabled]="submitted" placeholder="Дума или форма"></label>
             }</div>
           }
           @case ('matching') {
             <div class="matching-list">@for (pair of question.pairs; track pair.id) {
-              <label class="match-row"><strong>{{ pair.left }}</strong><span>→</span><select [ngModel]="answers[question.id]?.[pair.id] || ''" (ngModelChange)="setMatching(question.id, pair.id, $event)" [disabled]="submitted"><option value="">Избери съответствие</option>@for (candidate of question.pairs; track candidate.id) {<option [value]="candidate.right">{{ candidate.right }}</option>}</select></label>
+              <label class="match-row"><strong>{{ pair.left }}</strong><span>→</span><select [ngModel]="answers[question.id]?.[pair.id] || ''" (ngModelChange)="setMatching(question.id, pair.id, $event)" [disabled]="submitted"><option value="">Избери съответствие</option>@for (candidate of matchingOptions(question.id); track candidate) {<option [value]="candidate">{{ candidate }}</option>}</select></label>
             }</div>
           }
           @case ('ordering') {
