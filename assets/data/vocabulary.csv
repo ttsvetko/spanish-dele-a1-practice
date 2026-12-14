@@ -606,3 +606,86 @@ v0605,brasileño/-a,бразилски; бразилец / бразилка,adje
 v0606,argentino/-a,аржентински; аржентинец / аржентинка,adjective,,,,argentino/-a,,,,,,1,general,A1,,,,general,true,1
 v0607,alemán/-ana,немски; германец / германка,adjective,,,,alemán/-ana,,,,,,1,general,A1,,,,general,true,1
 v0608,belga,белгийски; белгиец / белгийка,adjective,,,,belga,,,,,,1,general,A1,,,,general,true,1
+v0609,¿a qué te dedicas?,С какво се занимаваш?,phrase,,,,¿a qué te dedicas?,,,,,,1,general,A1,,,,general,true,1
+v0610,abierto/-a,отворен / отворена,adjective,,,,abierto/-a,,,,,,8,general,A1,,,,general,true,1
+v0611,abrazo,прегръдка,noun,,common,,abrazo,,,,,,5,general,A1,,,,general,true,1
+v0612,abrir,отварям,verb,,,,abrir,,,,,,6,general,A1,,,,general,true,1
+v0613,abuelo/-a,дядо / баба,noun,,common,,abuelo/-a,,,,,,2,general,A1,,,,general,true,1
+v0614,aburrido/-a,скучен / скучна,adjective,,,,aburrido/-a,,,,,,9,general,A1,,,,general,true,1
+v0615,accesorio,аксесоар,noun,,common,,accesorio,,,,,,4,general,A1,,,,general,true,1
+v0616,acción,действие,noun,,common,,acción,,,,,,5,general,A1,,,,general,true,1
+v0617,aceite,зехтин,noun,,common,,aceite,,,,,,7,general,A1,,,,general,true,1
+v0618,actividad cultural,културна дейност,noun,,common,,actividad cultural,,,,,,2,general,A1,,,,general,true,1
+v0619,activo/-a,активен / активна,adjective,,,,activo/-a,,,,,,3,general,A1,,,,general,true,1
+v0620,actualmente,понастоящем,adverb,,,,actualmente,,,,,,4,general,A1,,,,general,true,1
+v0621,además,освен това,adverb,,,,además,,,,,,2,general,A1,,,,general,true,1
+v0622,adolescente,тийнейджър / тийнейджърка,noun,,common,,adolescente,,,,,,4,general,A1,,,,general,true,1
+v0623,adulto/-a,възрастен / възрастна,noun,,common,,adulto/-a,,,,,,9,general,A1,,,,general,true,1
+v0624,afición,хоби,noun,,common,,afición,,,,,,5,general,A1,,,,general,true,1
+v0625,agua,вода,noun,,common,,agua,,,,,,6,general,A1,,,,general,true,1
+v0626,ahora,сега,adverb,,,,ahora,,,,,,7,general,A1,,,,general,true,1
+v0627,ajedrez,шах,noun,,common,,ajedrez,,,,,,9,general,A1,,,,general,true,1
+v0628,ajo,чесън,noun,,common,,ajo,,,,,,7,general,A1,,,,general,true,1
+v0629,alguien,някой,pronoun,,,,alguien,,,,,,2,general,A1,,,,general,true,1
+v0630,allí,там,adverb,,,,allí,,,,,,3,general,A1,,,,general,true,1
+v0631,alto/-a,висок / висока,adjective,,,,alto/-a,,,,,,3,general,A1,,,,general,true,1
+v0632,amable,любезен / любезна,adjective,,,,amable,,,,,,3,general,A1,,,,general,true,1
+v0633,amarillo/-a,жълт / жълта,adjective,,,,amarillo/-a,,,,,,4,general,A1,,,,general,true,1
+v0634,ambiente,атмосфера,noun,,common,,ambiente,,,,,,8,general,A1,,,,general,true,1
+v0635,América Latina,Латинска Америка,proper noun,,,,América Latina,,,,,,2,general,A1,,,,general,true,1
+v0636,animal,животно,noun,,common,,animal,,,,,,9,general,A1,,,,general,true,1
+v0637,antes (de),преди,adverb,,,,antes (de),,,,,,6,general,A1,,,,general,true,1
+v0638,antipático/-a,неприятен / неприятна,adjective,,,,antipático/-a,,,,,,9,general,A1,,,,general,true,1
+v0639,apartamento,апартамент,noun,,common,,apartamento,,,,,,4,general,A1,,,,general,true,1
+v0640,aprender,уча; научавам,verb,,,,aprender,,,,,,2,general,A1,,,,general,true,1
+v0641,aquí,тук,adverb,,,,aquí,,,,,,3,general,A1,,,,general,true,1
+v0642,Argentina,Аржентина,proper noun,,,,Argentina,,,,,,3,general,A1,,,,general,true,1
+v0643,arroz,ориз,noun,,common,,arroz,,,,,,7,general,A1,,,,general,true,1
+v0644,artista,артист / артистка,noun,,common,,artista,,,,,,5,general,A1,,,,general,true,1
+v0645,baile,танц,noun,,common,,baile,,,,,,2,general,A1,,,,general,true,1
+v0646,balcón,балкон,noun,,common,,balcón,,,,,,6,general,A1,,,,general,true,1
+v0647,banco,банка,noun,,common,,banco,,,,,,4,general,A1,,,,general,true,1
+v0648,baño,баня,noun,,common,,baño,,,,,,6,general,A1,,,,general,true,1
+v0649,bar,бар,noun,,common,,bar,,,,,,2,general,A1,,,,general,true,1
+v0650,barato/-a,евтин / евтина,adjective,,,,barato/-a,,,,,,4,general,A1,,,,general,true,1
+v0651,barrio,квартал,noun,,common,,barrio,,,,,,8,general,A1,,,,general,true,1
+v0652,bastante,доста,adverb,,,,bastante,,,,,,2,general,A1,,,,general,true,1
+v0653,beber,пия,verb,,,,beber,,,,,,3,general,A1,,,,general,true,1
+v0654,bebida,напитка,noun,,common,,bebida,,,,,,3,general,A1,,,,general,true,1
+v0655,bien,добре,adverb,,,,bien,,,,,,2,general,A1,,,,general,true,1
+v0656,biblioteca,библиотека,noun,,common,,biblioteca,,,,,,8,general,A1,,,,general,true,1
+v0657,bicicleta,велосипед,noun,,common,,bicicleta,,,,,,8,general,A1,,,,general,true,1
+v0658,blanco/-a,бял / бяла,adjective,,,,blanco/-a,,,,,,4,general,A1,,,,general,true,1
+v0659,bonito/-a,красив / красива,adjective,,,,bonito/-a,,,,,,3,general,A1,,,,general,true,1
+v0660,botella,бутилка,noun,,common,,botella,,,,,,7,general,A1,,,,general,true,1
+v0661,bueno/-a,добър / добра,adjective,,,,bueno/-a,,,,,,2,general,A1,,,,general,true,1
+v0662,buscar,търся,verb,,,,buscar,,,,,,2,general,A1,,,,general,true,1
+v0663,café,кафе,noun,,common,,café,,,,,,3,general,A1,,,,general,true,1
+v0664,cafetería,кафене,noun,,common,,cafetería,,,,,,7,general,A1,,,,general,true,1
+v0665,cajero automático,банкомат,noun,,common,,cajero automático,,,,,,8,general,A1,,,,general,true,1
+v0666,caliente,горещ / гореща,adjective,,,,caliente,,,,,,7,general,A1,,,,general,true,1
+v0667,cama,легло,noun,,common,,cama,,,,,,6,general,A1,,,,general,true,1
+v0668,cambiar,променям,verb,,,,cambiar,,,,,,9,general,A1,,,,general,true,1
+v0669,camisa,риза,noun,,common,,camisa,,,,,,4,general,A1,,,,general,true,1
+v0670,camiseta,тениска,noun,,common,,camiseta,,,,,,4,general,A1,,,,general,true,1
+v0671,canción,песен,noun,,common,,canción,,,,,,2,general,A1,,,,general,true,1
+v0672,cansado/-a,уморен / уморена,adjective,,,,cansado/-a,,,,,,9,general,A1,,,,general,true,1
+v0673,capital,столица,noun,,common,,capital,,,,,,3,general,A1,,,,general,true,1
+v0674,cara,лице,noun,,common,,cara,,,,,,6,general,A1,,,,general,true,1
+v0675,carácter,характер,noun,,common,,carácter,,,,,,5,general,A1,,,,general,true,1
+v0676,caro/-a,скъп / скъпа,adjective,,,,caro/-a,,,,,,4,general,A1,,,,general,true,1
+v0677,carretera,шосе,noun,,common,,carretera,,,,,,3,general,A1,,,,general,true,1
+v0678,casarse,омъжвам се / женя се,verb,,,,casarse,,,,,,6,general,A1,,,,general,true,1
+v0679,casi,почти,adverb,,,,casi,,,,,,2,general,A1,,,,general,true,1
+v0680,cena,вечеря,noun,,common,,cena,,,,,,6,general,A1,,,,general,true,1
+v0681,centro,център,noun,,common,,centro,,,,,,3,general,A1,,,,general,true,1
+v0682,cerca (de),близо (до),adverb,,,,cerca (de),,,,,,8,general,A1,,,,general,true,1
+v0683,cerrado/-a,затворен / затворена,adjective,,,,cerrado/-a,,,,,,5,general,A1,,,,general,true,1
+v0684,cerveza,бира,noun,,common,,cerveza,,,,,,7,general,A1,,,,general,true,1
+v0685,chico/-a,момче / момиче,noun,,common,,chico/-a,,,,,,2,general,A1,,,,general,true,1
+v0686,Chile,Чили,proper noun,,,,Chile,,,,,,3,general,A1,,,,general,true,1
+v0687,ciudad,град,noun,,common,,ciudad,,,,,,2,general,A1,,,,general,true,1
+v0688,claro,разбира се,expression,,,,claro,,,,,,5,general,A1,,,,general,true,1
+v0689,cliente,клиент / клиентка,noun,,common,,cliente,,,,,,4,general,A1,,,,general,true,1
+v0690,clima,климат,noun,,common,,clima,,,,,,3,general,A1,,,,general,true,1
+v0691,club social,социален клуб,noun,,common,,club social,,,,,,2,general,A1,,,,general,true,1
