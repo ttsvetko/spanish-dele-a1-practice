@@ -17,7 +17,7 @@ import {MatSelectModule} from '@angular/material/select';
 import {MatFormFieldModule} from '@angular/material/form-field';
 import {ProgressSyncService} from './progress-sync.service';
 
-declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENERAL_TESTS:any[]; } }
+declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENERAL_TESTS:any[]; VERBS:any[]; VERB_CONJUGATIONS:any[]; } }
 @Component({
  selector:'app-root',standalone:true,imports:[CommonModule,MatToolbarModule,MatSidenavModule,MatListModule,MatButtonModule,MatCardModule,MatChipsModule,MatTabsModule,MatProgressBarModule,MatRadioModule,MatIconModule,MatDividerModule,MatExpansionModule,MatSnackBarModule,MatSelectModule,MatFormFieldModule],
  templateUrl:'./app.component.html'
@@ -99,15 +99,13 @@ studySelectedWord(){
 }
 private syncCardRoute(){
   const id=this.card?.[3];const unit=this.cardUnit===null?'all':String(this.cardUnit);
-  if(id)this.route('flashcards/'+unit+'/'+id);
+  this.route(id?'flashcards/'+unit+'/'+id:'flashcards/'+unit);
 }
 jumpToLetter(letter:string){
   this.activeLetter=letter;
   document.getElementById('dict-letter-'+letter)?.scrollIntoView({behavior:'smooth',block:'start'});
  }
- openDictionaryWord(word:any){
-  this.cardUnit=null;this.cardIndex=0;this.revealed=false;this.deck=[word];this.view='cards';this.mobileOpen=false;this.route('flashcards');
- }
+ openDictionaryWord(word:any){this.openWord(word)}
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
