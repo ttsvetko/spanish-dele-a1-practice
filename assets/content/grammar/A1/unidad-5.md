@@ -153,7 +153,7 @@ El vocabulario de la familia incluye padres, hijos, hermanos y abuelos. Para un 
 
 ## 6. GUSTAR: обърни логиката на изречението
 
-> **Бележка:** Проверка: подчертай нещото, което харесваш. Ед. число или инфинитив → GUSTA; мн. число → GUSTAN. После избери ME/TE/LE/NOS/OS/LES според човека.
+**Бележка:** Проверка: подчертай нещото, което харесваш. Ед. число или инфинитив → GUSTA; мн. число → GUSTAN. После избери ME/TE/LE/NOS/OS/LES според човека.
 
 GUSTAR не работи като българското „харесвам“. Човекът, който харесва, е непряко допълнение (ME/TE/LE/NOS/OS/LES), а нещото/дейността, която предизвиква харесването, е граматичният подлог. Буквалната логика е „На мен ми харесва киното“: A MÍ (по желание) + ME + GUSTA + EL CINE. Местоимението ME/TE/LE/NOS/OS/LES е задължително. Формата на глагола зависи от нещото, което харесваме, а НЕ от човека: GUSTA с ед. число или инфинитив; GUSTAN с мн. число. Не казваме *yo gusto el cine* или *me gustan el cine*.
 
@@ -206,7 +206,7 @@ GUSTA aparece con un sujeto singular o un infinitivo; GUSTAN, con un sujeto plur
 
 ## 8. GUSTAR, ENCANTAR и местоименията за уточнение
 
-> **Бележка:** Грешно: *A mí gusta el cine. Правилно: A mí me gusta el cine. Грешно: *Me gustan bailar. Правилно: Me gusta bailar.
+**Бележка:** Грешно: *A mí gusta el cine. Правилно: A mí me gusta el cine. Грешно: *Me gustan bailar. Правилно: Me gusta bailar.
 
 ENCANTAR се строи като GUSTAR: me encanta el teatro / me encantan las películas. Глаголът се съгласува с нещото, което предизвиква чувството. За уточнение или противопоставяне използваме A + местоимение: A mí me gusta…, A ti te encanta…, A él le gusta…. Важно: A mí не заменя ME; двете форми се използват заедно. Можем да изпуснем A mí, но не и задължителното ME/TE/LE…. В модела на този урок MUCHО може да усили GUSTAR (me gusta mucho), но не добавяме mucho след ENCANTAR.
 
@@ -233,7 +233,7 @@ ENCANTAR funciona como GUSTAR. A + pronombre tónico (a mí, a ti…) sirve para
 
 ## 8A. GUSTAR: защо ME, TE, LE… и как да изберем?
 
-> **Бележка:** Алгоритъм: 1) Кой изпитва харесването? → me/te/le/nos/os/les. 2) Какво харесва? → gusta (ед.ч./инфинитив) или gustan (мн.ч.).
+**Бележка:** Алгоритъм: 1) Кой изпитва харесването? → me/te/le/nos/os/les. 2) Какво харесва? → gusta (ед.ч./инфинитив) или gustan (мн.ч.).
 
 Изборът на местоимение зависи от човека, който изпитва харесването: ME = на мен; TE = на теб; LE = на него/нея/Вие; NOS = на нас; OS = на вас (vosotros); LES = на тях/Вие (ustedes). Изборът на GUSTA/GUSTAN е отделно решение и зависи от нещото, което харесваме. Затова Me gusta el libro, Te gusta el libro, Les gusta el libro — глаголът остава GUSTA, защото EL LIBRO е ед. число. Но Me gustan los libros, Te gustan los libros, Les gustan los libros — GUSTAN, защото LOS LIBROS е мн. число.
 
