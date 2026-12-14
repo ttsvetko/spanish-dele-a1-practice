@@ -39,7 +39,7 @@
           @case ('ordering') {
             <p class="instruction">Използвай стрелките, за да подредиш елементите.</p>
             <ol class="ordering-list">@for (itemId of orderedItems(question.id); track itemId; let position = $index) {
-              <li><span>{{ $any(question).items.find((item: any) => item.id === itemId)?.text }}</span><span class="move-actions"><button type="button" (click)="moveItem(question.id, itemId, -1)" [disabled]="submitted || position === 0" aria-label="Премести нагоре">↑</button><button type="button" (click)="moveItem(question.id, itemId, 1)" [disabled]="submitted || position === orderedItems(question.id).length - 1" aria-label="Премести надолу">↓</button></span></li>
+              <li><span>{{ orderingText(question.id, itemId) }}</span><span class="move-actions"><button type="button" (click)="moveItem(question.id, itemId, -1)" [disabled]="submitted || position === 0" aria-label="Премести нагоре">↑</button><button type="button" (click)="moveItem(question.id, itemId, 1)" [disabled]="submitted || position === orderedItems(question.id).length - 1" aria-label="Премести надолу">↓</button></span></li>
             }</ol>
           }
           @case ('true-false') {
