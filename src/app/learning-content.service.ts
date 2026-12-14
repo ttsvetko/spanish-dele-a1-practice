@@ -35,6 +35,87 @@ function validateTest(value: unknown): LearningTest {
     if (typeof raw['points'] !== 'number' || !Number.isFinite(raw['points']) || raw['points'] <= 0) {
       throw new Error('Въпросът "' + id + '" трябва да има points > 0.');
     }
+    const requireArray = (field: string): unknown[] => {
+      const result = raw[field];
+      if (!Array.isArray(result) || result.length === 0) throw new Error('Въпросът "' + id + '" изисква непразно поле ' + field + '.');
+      return result;
+    };
+    const requireUniqueIds = (items: unknown[], field: string): string[] => {
+      const ids = items.map((item, itemIndex) => {
+        if (!isRecord(item)) throw new Error('Невалиден елемент в ' + field + ' на въпрос ' + id + '.');
+        return requireString(item['id'], field + '[' + itemIndex + '].id');
+      });
+      if (new Set(ids).size !== ids.length) throw new Error('Дублирани ID-та в ' + field + ' на въпрос ' + id + '.');
+      return ids;
+    };
+    if (type === 'single-choice' || type === 'dropdown' || type === 'multiple-choice') {
+      const options = requireArray('options');
+      const optionIds = requireUniqueIds(options, 'options');
+      for (const [optionIndex, option] of options.entries()) {
+        if (!isRecord(option)) throw new Error('Невалидна опция във въпрос ' + id + '.');
+        requireString(option['text'], 'options[' + optionIndex + '].text');
+      }
+      if (type === 'multiple-choice') {
+        const correct = raw['correctOptionIds'];
+        if (!Array.isArray(correct) || correct.length === 0 || !correct.every(item => typeof item === 'string' && optionIds.includes(item))) {
+          throw new Error('Невалидно correctOptionIds във въпрос ' + id + '.');
+        }
+      } else if (typeof raw['correctOptionId'] !== 'string' || !optionIds.includes(raw['correctOptionId'])) {
+        throw new Error('Невалидно correctOptionId във въпрос ' + id + '.');
+      }
+    } else if (type === 'short-answer') {
+      const accepted = requireArray('acceptedAnswers');
+      if (!accepted.every(item => typeof item === 'string' && item.trim())) throw new Error('Невалидни acceptedAnswers във въпрос ' + id + '.');
+    } else if (type === 'fill-in-the-blanks') {
+      requireString(raw['text'], 'text');
+      const blanks = requireArray('blanks');
+      const blankIds = requireUniqueIds(blanks, 'blanks');
+      for (const blank of blanks) {
+        if (!isRecord(blank) || !Array.isArray(blank['acceptedAnswers']) || !blank['acceptedAnswers'].length || !blank['acceptedAnswers'].every(item => typeof item === 'string' && item.trim())) {
+          throw new Error('Невалидни допустими отговори в пропуск на въпрос ' + id + '.');
+        }
+      }
+      const placeholders = [...String(raw['text']).matchAll(/\\{\\{([^}]+)\\}\\}/g)].map(match => match[1]);
+      if (placeholders.length !== blankIds.length || blankIds.some(blankId => !placeholders.includes(blankId))) {
+        throw new Error('Пропуските в текста и blanks не съвпадат във въпрос ' + id + '.');
+      }
+    } else if (type === 'matching') {
+      const pairs = requireArray('pairs');
+      requireUniqueIds(pairs, 'pairs');
+      for (const pair of pairs) {
+        if (!isRecord(pair)) throw new Error('Невалидна двойка във въпрос ' + id + '.');
+        requireString(pair['left'], 'pairs.left');
+        requireString(pair['right'], 'pairs.right');
+      }
+    } else if (type === 'ordering') {
+      const items = requireArray('items');
+      const itemIds = requireUniqueIds(items, 'items');
+      const order = raw['correctOrder'];
+      if (!Array.isArray(order) || order.length !== itemIds.length || !order.every(item => typeof item === 'string' && itemIds.includes(item)) || new Set(order).size !== itemIds.length) {
+        throw new Error('correctOrder трябва да съдържа всички ID-та точно веднъж във въпрос ' + id + '.');
+      }
+      for (const item of items) {
+        if (!isRecord(item)) throw new Error('Невалиден елемент във въпрос ' + id + '.');
+        requireString(item['text'], 'items.text');
+      }
+    } else if (type === 'true-false') {
+      if (typeof raw['correctValue'] !== 'boolean') throw new Error('correctValue трябва да е boolean във въпрос ' + id + '.');
+    } else if (type === 'categorization') {
+      const categories = requireArray('categories');
+      const categoryIds = requireUniqueIds(categories, 'categories');
+      for (const category of categories) {
+        if (!isRecord(category)) throw new Error('Невалидна категория във въпрос ' + id + '.');
+        requireString(category['label'], 'categories.label');
+      }
+      const items = requireArray('items');
+      requireUniqueIds(items, 'items');
+      for (const item of items) {
+        if (!isRecord(item) || typeof item['correctCategoryId'] !== 'string' || !categoryIds.includes(item['correctCategoryId'])) {
+          throw new Error('Невалидна категория за елемент във въпрос ' + id + '.');
+        }
+        requireString(item['text'], 'items.text');
+      }
+    }
   }
   return value as unknown as LearningTest;
 }
