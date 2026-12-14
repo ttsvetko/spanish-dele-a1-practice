@@ -1001,3 +1001,219 @@ v1000,pregunta,въпрос,noun,,common,,pregunta,,,,,,1,general,A1,,,,general,
 v1001,preguntar,питам,verb,,,,preguntar,,,,,,1,general,A1,,,,general,true,1
 v1002,preparar,приготвям,verb,,,,preparar,,,,,,6,general,A1,,,,general,true,1
 v1003,primavera,пролет,noun,,common,,primavera,,,,,,4,general,A1,,,,general,true,1
+v1004,primero/-a,първи / първа,adjective,,,,primero/-a,,,,,,4,general,A1,,,,general,true,1
+v1005,primo/-a,братовчед / братовчедка,noun,,common,,primo/-a,,,,,,5,general,A1,,,,general,true,1
+v1006,principio,начало,noun,,common,,principio,,,,,,5,general,A1,,,,general,true,1
+v1007,problema,проблем,noun,,common,,problema,,,,,,9,general,A1,,,,general,true,1
+v1008,producir,произвеждам,verb,,,,producir,,,,,,7,general,A1,,,,general,true,1
+v1009,producto,продукт,noun,,common,,producto,,,,,,3,general,A1,,,,general,true,1
+v1010,profesión,професия,noun,,common,,profesión,,,,,,1,general,A1,,,,general,true,1
+v1011,profesional,професионален / професионална,adjective,,,,profesional,,,,,,6,general,A1,,,,general,true,1
+v1012,programa,програма,noun,,common,,programa,,,,,,5,general,A1,,,,general,true,1
+v1013,pronombre,местоимение,noun,,common,,pronombre,,,,,,2,general,A1,,,,general,true,1
+v1014,pronunciación,произношение,noun,,common,,pronunciación,,,,,,2,general,A1,,,,general,true,1
+v1015,pronunciar,произнасям,verb,,,,pronunciar,,,,,,1,general,A1,,,,general,true,1
+v1016,provincia,провинция,noun,,common,,provincia,,,,,,5,general,A1,,,,general,true,1
+v1017,proyecto,проект,noun,,common,,proyecto,,,,,,9,general,A1,,,,general,true,1
+v1018,público,публика,noun,,common,,público,,,,,,4,general,A1,,,,general,true,1
+v1019,pueblo,село,noun,,common,,pueblo,,,,,,2,general,A1,,,,general,true,1
+v1020,puede ser,може би,expression,,,,puede ser,,,,,,9,general,A1,,,,general,true,1
+v1021,pues,ами; значи,expression,,,,pues,,,,,,2,general,A1,,,,general,true,1
+v1022,puesto,щанд,noun,,common,,puesto,,,,,,7,general,A1,,,,general,true,1
+v1023,puntual,точен / точна,adjective,,,,puntual,,,,,,9,general,A1,,,,general,true,1
+v1024,que,че,conjunction,,,,que,,,,,,0,general,A1,,,,general,true,1
+v1025,qué bien,колко хубаво,expression,,,,qué bien,,,,,,5,general,A1,,,,general,true,1
+v1026,¿qué?,какво?,pronoun,,,,¿qué?,,,,,,0,general,A1,,,,general,true,1
+v1027,quedarse,оставам,verb,,,,quedarse,,,,,,5,general,A1,,,,general,true,1
+v1028,querer,искам,verb,,,,querer,,,,,,1,general,A1,,,,general,true,1
+v1029,queso,сирене,noun,,common,,queso,,,,,,7,general,A1,,,,general,true,1
+v1030,quién,кой,pronoun,,,,quién,,,,,,5,general,A1,,,,general,true,1
+v1031,¿quién es?,кой е?,expression,,,,¿quién es?,,,,,,1,general,A1,,,,general,true,1
+v1032,quilo,килограм,noun,,common,,quilo,,,,,,1,general,A1,,,,general,true,1
+v1033,radio,радио,noun,,common,,radio,,,,,,5,general,A1,,,,general,true,1
+v1034,raro/-a,странен / странна,adjective,,,,raro/-a,,,,,,6,general,A1,,,,general,true,1
+v1035,rato,малко време,noun,,common,,rato,,,,,,6,general,A1,,,,general,true,1
+v1036,realizar,извършвам,verb,,,,realizar,,,,,,9,general,A1,,,,general,true,1
+v1037,recomendable,препоръчителен / препоръчителна,adjective,,,,recomendable,,,,,,7,general,A1,,,,general,true,1
+v1038,recomendar,препоръчвам,verb,,,,recomendar,,,,,,5,general,A1,,,,general,true,1
+v1039,recordar,помня,verb,,,,recordar,,,,,,9,general,A1,,,,general,true,1
+v1040,recto,направо,adverb,,,,recto,,,,,,8,general,A1,,,,general,true,1
+v1041,refresco,безалкохолна напитка,noun,,common,,refresco,,,,,,7,general,A1,,,,general,true,1
+v1042,regalo,подарък,noun,,common,,regalo,,,,,,4,general,A1,,,,general,true,1
+v1043,región,регион,noun,,common,,región,,,,,,3,general,A1,,,,general,true,1
+v1044,relación,връзка; отношение,noun,,common,,relación,,,,,,5,general,A1,,,,general,true,1
+v1045,relajado/-a,спокоен / спокойна,adjective,,,,relajado/-a,,,,,,9,general,A1,,,,general,true,1
+v1046,rellenar,попълвам,verb,,,,rellenar,,,,,,7,general,A1,,,,general,true,1
+v1047,responder,отговарям,verb,,,,responder,,,,,,3,general,A1,,,,general,true,1
+v1048,responsable,отговорен / отговорна,adjective,,,,responsable,,,,,,9,general,A1,,,,general,true,1
+v1049,respuesta,отговор,noun,,common,,respuesta,,,,,,3,general,A1,,,,general,true,1
+v1050,restaurante,ресторант,noun,,common,,restaurante,,,,,,7,general,A1,,,,general,true,1
+v1051,resultado,резултат,noun,,common,,resultado,,,,,,6,general,A1,,,,general,true,1
+v1052,revista,списание,noun,,common,,revista,,,,,,2,general,A1,,,,general,true,1
+v1053,rey,крал,noun,,common,,rey,,,,,,6,general,A1,,,,general,true,1
+v1054,rico/-a,вкусен / вкусна; богат / богата,adjective,,,,rico/-a,,,,,,3,general,A1,,,,general,true,1
+v1055,río,река,noun,,common,,río,,,,,,7,general,A1,,,,general,true,1
+v1056,riquísimo/-a,изключително вкусен / вкусна,adjective,,,,riquísimo/-a,,,,,,7,general,A1,,,,general,true,1
+v1057,rojo/-a,червен / червена,adjective,,,,rojo/-a,,,,,,4,general,A1,,,,general,true,1
+v1058,Roma,Рим,proper noun,,,,Roma,,,,,,7,general,A1,,,,general,true,1
+v1059,romántico/-a,романтичен / романтична,adjective,,,,romántico/-a,,,,,,9,general,A1,,,,general,true,1
+v1060,ropa,дрехи,noun,,common,,ropa,,,,,,1,general,A1,,,,general,true,1
+v1061,ropa interior,бельо,noun,,common,,ropa interior,,,,,,4,general,A1,,,,general,true,1
+v1062,roto/-a,счупен / счупена,adjective,,,,roto/-a,,,,,,9,general,A1,,,,general,true,1
+v1063,rubio/-a,рус / руса,adjective,,,,rubio/-a,,,,,,5,general,A1,,,,general,true,1
+v1064,ruido,шум,noun,,common,,ruido,,,,,,8,general,A1,,,,general,true,1
+v1065,ruidoso/-a,шумен / шумна,adjective,,,,ruidoso/-a,,,,,,8,general,A1,,,,general,true,1
+v1066,rural,селски,adjective,,,,rural,,,,,,9,general,A1,,,,general,true,1
+v1067,Rusia,Русия,proper noun,,,,Rusia,,,,,,3,general,A1,,,,general,true,1
+v1068,ruso/-a,руски; руснак / рускиня,adjective,,,,ruso/-a,,,,,,5,general,A1,,,,general,true,1
+v1069,sábado,събота,noun,,common,,sábado,,,,,,6,general,A1,,,,general,true,1
+v1070,saber,зная,verb,,,,saber,,,,,,1,general,A1,,,,general,true,1
+v1071,sal,сол,noun,,common,,sal,,,,,,3,general,A1,,,,general,true,1
+v1072,salado/-a,солен / солена,adjective,,,,salado/-a,,,,,,7,general,A1,,,,general,true,1
+v1073,salchichón,салам,noun,,common,,salchichón,,,,,,7,general,A1,,,,general,true,1
+v1074,salir,излизам,verb,,,,salir,,,,,,2,general,A1,,,,general,true,1
+v1075,salir de noche,излизам вечер,expression,,,,salir de noche,,,,,,2,general,A1,,,,general,true,1
+v1076,saludar,поздравявам,verb,,,,saludar,,,,,,1,general,A1,,,,general,true,1
+v1077,saludo,поздрав,noun,,common,,saludo,,,,,,0,general,A1,,,,general,true,1
+v1078,sandalias,сандали,noun,,common,,sandalias,,,,,,4,general,A1,,,,general,true,1
+v1079,sano/-a,здравословен / здравословна,adjective,,,,sano/-a,,,,,,6,general,A1,,,,general,true,1
+v1080,sardina,сардина,noun,,common,,sardina,,,,,,4,general,A1,,,,general,true,1
+v1081,satisfecho/-a,доволен / доволна,adjective,,,,satisfecho/-a,,,,,,8,general,A1,,,,general,true,1
+v1082,secador de pelo,сешоар,noun,,common,,secador de pelo,,,,,,4,general,A1,,,,general,true,1
+v1083,seco/-a,сух / суха,adjective,,,,seco/-a,,,,,,3,general,A1,,,,general,true,1
+v1084,secreto,тайна,noun,,common,,secreto,,,,,,2,general,A1,,,,general,true,1
+v1085,seguir,продължавам,verb,,,,seguir,,,,,,8,general,A1,,,,general,true,1
+v1086,segundo/-a,втори / втора,adjective,,,,segundo/-a,,,,,,3,general,A1,,,,general,true,1
+v1087,seguramente,със сигурност,adverb,,,,seguramente,,,,,,6,general,A1,,,,general,true,1
+v1088,semana,седмица,noun,,common,,semana,,,,,,2,general,A1,,,,general,true,1
+v1089,señor/a,господин / госпожа,noun,,common,,señor/a,,,,,,1,general,A1,,,,general,true,1
+v1090,sentimiento,чувство,noun,,common,,sentimiento,,,,,,9,general,A1,,,,general,true,1
+v1091,sentirse bien,чувствам се добре,expression,,,,sentirse bien,,,,,,9,general,A1,,,,general,true,1
+v1092,septiembre,септември,noun,,common,,septiembre,,,,,,5,general,A1,,,,general,true,1
+v1093,ser,съм,verb,,,,ser,,,,,,1,general,A1,,,,general,true,1
+v1094,serio/-a,сериозен / сериозна,adjective,,,,serio/-a,,,,,,5,general,A1,,,,general,true,1
+v1095,sí,да,adverb,,,,sí,,,,,,0,general,A1,,,,general,true,1
+v1096,siempre,винаги,adverb,,,,siempre,,,,,,2,general,A1,,,,general,true,1
+v1097,sierra,планинска верига,noun,,common,,sierra,,,,,,9,general,A1,,,,general,true,1
+v1098,siesta,следобедна почивка,noun,,common,,siesta,,,,,,6,general,A1,,,,general,true,1
+v1099,significar,означавам,verb,,,,significar,,,,,,0,general,A1,,,,general,true,1
+v1100,silla,стол,noun,,common,,silla,,,,,,1,general,A1,,,,general,true,1
+v1101,simpático/-a,симпатичен / симпатична,adjective,,,,simpático/-a,,,,,,3,general,A1,,,,general,true,1
+v1102,sin,без,preposition,,,,sin,,,,,,9,general,A1,,,,general,true,1
+v1103,sin duda,без съмнение,expression,,,,sin duda,,,,,,9,general,A1,,,,general,true,1
+v1104,singular,единствено число,noun,,common,,singular,,,,,,2,general,A1,,,,general,true,1
+v1105,sitio,място,noun,,common,,sitio,,,,,,8,general,A1,,,,general,true,1
+v1106,situación,ситуация,noun,,common,,situación,,,,,,6,general,A1,,,,general,true,1
+v1107,sobre,за; върху,preposition,,,,sobre,,,,,,1,general,A1,,,,general,true,1
+v1108,sobre todo,преди всичко,expression,,,,sobre todo,,,,,,5,general,A1,,,,general,true,1
+v1109,sobrino/-a,племенник / племенница,noun,,common,,sobrino/-a,,,,,,5,general,A1,,,,general,true,1
+v1110,sofá,диван,noun,,common,,sofá,,,,,,2,general,A1,,,,general,true,1
+v1111,sol,слънце,noun,,common,,sol,,,,,,1,general,A1,,,,general,true,1
+v1112,soler,обикновено правя,verb,,,,soler,,,,,,7,general,A1,,,,general,true,1
+v1113,solo,само,adverb,,,,solo,,,,,,4,general,A1,,,,general,true,1
+v1114,soñar,сънувам; мечтая,verb,,,,soñar,,,,,,6,general,A1,,,,general,true,1
+v1115,sonrisa,усмивка,noun,,common,,sonrisa,,,,,,9,general,A1,,,,general,true,1
+v1116,sopa,супа,noun,,common,,sopa,,,,,,2,general,A1,,,,general,true,1
+v1117,sorpresa,изненада,noun,,common,,sorpresa,,,,,,9,general,A1,,,,general,true,1
+v1118,sucio/-a,мръсен / мръсна,adjective,,,,sucio/-a,,,,,,8,general,A1,,,,general,true,1
+v1119,Sudamérica,Южна Америка,proper noun,,,,Sudamérica,,,,,,2,general,A1,,,,general,true,1
+v1120,sueco/-a,шведски; швед / шведка,adjective,,,,sueco/-a,,,,,,1,general,A1,,,,general,true,1
+v1121,suerte,късмет,noun,,common,,suerte,,,,,,9,general,A1,,,,general,true,1
+v1122,supermercado,супермаркет,noun,,common,,supermercado,,,,,,6,general,A1,,,,general,true,1
+v1123,sur,юг,noun,,common,,sur,,,,,,3,general,A1,,,,general,true,1
+v1124,surf,сърф,noun,,common,,surf,,,,,,4,general,A1,,,,general,true,1
+v1125,sustantivo,съществително име,noun,,common,,sustantivo,,,,,,4,general,A1,,,,general,true,1
+v1126,talla,размер,noun,,common,,talla,,,,,,4,general,A1,,,,general,true,1
+v1127,también,също,adverb,,,,también,,,,,,2,general,A1,,,,general,true,1
+v1128,tampoco,също не,adverb,,,,tampoco,,,,,,5,general,A1,,,,general,true,1
+v1129,tango,танго,noun,,common,,tango,,,,,,2,general,A1,,,,general,true,1
+v1130,tapa,тапас; малка порция мезе,noun,,common,,tapa,,,,,,1,general,A1,,,,general,true,1
+v1131,tarde,следобед,noun,,common,,tarde,,,,,,0,general,A1,,,,general,true,1
+v1132,tarjeta de crédito,кредитна карта,noun,,common,,tarjeta de crédito,,,,,,4,general,A1,,,,general,true,1
+v1133,taxi,такси,noun,,common,,taxi,,,,,,1,general,A1,,,,general,true,1
+v1134,té,чай,noun,,common,,té,,,,,,7,general,A1,,,,general,true,1
+v1135,teatro,театър,noun,,common,,teatro,,,,,,1,general,A1,,,,general,true,1
+v1136,tele,телевизор,noun,,common,,tele,,,,,,1,general,A1,,,,general,true,1
+v1137,teléfono,телефон,noun,,common,,teléfono,,,,,,1,general,A1,,,,general,true,1
+v1138,televisión,телевизия,noun,,common,,televisión,,,,,,6,general,A1,,,,general,true,1
+v1139,tener,имам,verb,,,,tener,,,,,,1,general,A1,,,,general,true,1
+v1140,tenis,тенис,noun,,common,,tenis,,,,,,1,general,A1,,,,general,true,1
+v1141,terminar,завършвам,verb,,,,terminar,,,,,,9,general,A1,,,,general,true,1
+v1142,terraza,тераса,noun,,common,,terraza,,,,,,8,general,A1,,,,general,true,1
+v1143,ti,теб,pronoun,,,,ti,,,,,,1,general,A1,,,,general,true,1
+v1144,tiempo,време,noun,,common,,tiempo,,,,,,6,general,A1,,,,general,true,1
+v1145,tienda,магазин,noun,,common,,tienda,,,,,,4,general,A1,,,,general,true,1
+v1146,tímido/-a,срамежлив / срамежлива,adjective,,,,tímido/-a,,,,,,5,general,A1,,,,general,true,1
+v1147,tío/-a,чичо / леля,noun,,common,,tío/-a,,,,,,5,general,A1,,,,general,true,1
+v1148,típico/-a,типичен / типична,adjective,,,,típico/-a,,,,,,2,general,A1,,,,general,true,1
+v1149,tipo,вид; тип,noun,,common,,tipo,,,,,,4,general,A1,,,,general,true,1
+v1150,título,заглавие,noun,,common,,título,,,,,,5,general,A1,,,,general,true,1
+v1151,toalla,кърпа,noun,,common,,toalla,,,,,,4,general,A1,,,,general,true,1
+v1152,todo/-a,всичко; цял / цяла,determiner,,,,todo/-a,,,,,,2,general,A1,,,,general,true,1
+v1153,todo el mundo,всички,expression,,,,todo el mundo,,,,,,2,general,A1,,,,general,true,1
+v1154,todos,всички,determiner,,,,todos,,,,,,5,general,A1,,,,general,true,1
+v1155,tomar,вземам; пия,verb,,,,tomar,,,,,,6,general,A1,,,,general,true,1
+v1156,tomate,домат,noun,,common,,tomate,,,,,,7,general,A1,,,,general,true,1
+v1157,totalmente,напълно,adverb,,,,totalmente,,,,,,9,general,A1,,,,general,true,1
+v1158,trabajar,работя,verb,,,,trabajar,,,,,,1,general,A1,,,,general,true,1
+v1159,trabajo,работа; работно място,noun,,common,,trabajo,,,,,,2,general,A1,,,,general,true,1
+v1160,tradicional,традиционен / традиционна,adjective,,,,tradicional,,,,,,7,general,A1,,,,general,true,1
+v1161,traer,нося; донасям,verb,,,,traer,,,,,,7,general,A1,,,,general,true,1
+v1162,tranquilo/-a,спокоен / спокойна,adjective,,,,tranquilo/-a,,,,,,8,general,A1,,,,general,true,1
+v1163,transporte,транспорт,noun,,common,,transporte,,,,,,8,general,A1,,,,general,true,1
+v1164,tren,влак,noun,,common,,tren,,,,,,8,general,A1,,,,general,true,1
+v1165,tu,твой / твоя / твое,determiner,,,,tu,,,,,,1,general,A1,,,,general,true,1
+v1166,tú,ти,pronoun,,,,tú,,,,,,0,general,A1,,,,general,true,1
+v1167,turista,турист / туристка,noun,,common,,turista,,,,,,2,general,A1,,,,general,true,1
+v1168,ubicación,местоположение,noun,,common,,ubicación,,,,,,3,general,A1,,,,general,true,1
+v1169,últimamente,напоследък,adverb,,,,últimamente,,,,,,5,general,A1,,,,general,true,1
+v1170,último/-a,последен / последна,adjective,,,,último/-a,,,,,,9,general,A1,,,,general,true,1
+v1171,un poco,малко,expression,,,,un poco,,,,,,6,general,A1,,,,general,true,1
+v1172,un/a,един / една,determiner,,,,un/a,,,,,,1,general,A1,,,,general,true,1
+v1173,unidad,урок; единица,noun,,common,,unidad,,,,,,1,general,A1,,,,general,true,1
+v1174,uniforme,униформа,noun,,common,,uniforme,,,,,,4,general,A1,,,,general,true,1
+v1175,universidad,университет,noun,,common,,universidad,,,,,,2,general,A1,,,,general,true,1
+v1176,urbano/-a,градски / градска,adjective,,,,urbano/-a,,,,,,8,general,A1,,,,general,true,1
+v1177,Uruguay,Уругвай,proper noun,,,,Uruguay,,,,,,3,general,A1,,,,general,true,1
+v1178,usar,използвам,verb,,,,usar,,,,,,2,general,A1,,,,general,true,1
+v1179,uso,употреба,noun,,common,,uso,,,,,,2,general,A1,,,,general,true,1
+v1180,usted,Вие (учтива форма),pronoun,,,,usted,,,,,,2,general,A1,,,,general,true,1
+v1181,usuario/-a,потребител / потребителка,noun,,common,,usuario/-a,,,,,,8,general,A1,,,,general,true,1
+v1182,vacaciones,ваканция; отпуск,noun,,common,,vacaciones,,,,,,1,general,A1,,,,general,true,1
+v1183,vago/-a,мързелив / мързелива,adjective,,,,vago/-a,,,,,,6,general,A1,,,,general,true,1
+v1184,valor,стойност,noun,,common,,valor,,,,,,9,general,A1,,,,general,true,1
+v1185,varios/-as,няколко,determiner,,,,varios/-as,,,,,,3,general,A1,,,,general,true,1
+v1186,vecino/-a,съсед / съседка,noun,,common,,vecino/-a,,,,,,8,general,A1,,,,general,true,1
+v1187,vender,продавам,verb,,,,vender,,,,,,4,general,A1,,,,general,true,1
+v1188,venezolano/-a,венецуелски; венецуелец / венецуелка,adjective,,,,venezolano/-a,,,,,,5,general,A1,,,,general,true,1
+v1189,Venezuela,Венецуела,proper noun,,,,Venezuela,,,,,,2,general,A1,,,,general,true,1
+v1190,verano,лято,noun,,common,,verano,,,,,,4,general,A1,,,,general,true,1
+v1191,verbo,глагол,noun,,common,,verbo,,,,,,1,general,A1,,,,general,true,1
+v1192,verdad,истина,noun,,common,,verdad,,,,,,3,general,A1,,,,general,true,1
+v1193,verdura,зеленчук,noun,,common,,verdura,,,,,,7,general,A1,,,,general,true,1
+v1194,vestido,рокля,noun,,common,,vestido,,,,,,4,general,A1,,,,general,true,1
+v1195,vez,път; случай,noun,,common,,vez,,,,,,6,general,A1,,,,general,true,1
+v1196,viajar,пътувам,verb,,,,viajar,,,,,,1,general,A1,,,,general,true,1
+v1197,viaje,пътуване,noun,,common,,viaje,,,,,,1,general,A1,,,,general,true,1
+v1198,vida,живот,noun,,common,,vida,,,,,,6,general,A1,,,,general,true,1
+v1199,vídeo,видео,noun,,common,,vídeo,,,,,,6,general,A1,,,,general,true,1
+v1200,videojuego,видеоигра,noun,,common,,videojuego,,,,,,6,general,A1,,,,general,true,1
+v1201,viejo/-a,стар / стара,adjective,,,,viejo/-a,,,,,,8,general,A1,,,,general,true,1
+v1202,viento,вятър,noun,,common,,viento,,,,,,3,general,A1,,,,general,true,1
+v1203,viernes,петък,noun,,common,,viernes,,,,,,6,general,A1,,,,general,true,1
+v1204,vino,вино,noun,,common,,vino,,,,,,2,general,A1,,,,general,true,1
+v1205,visitar,посещавам,verb,,,,visitar,,,,,,2,general,A1,,,,general,true,1
+v1206,vivienda,жилище,noun,,common,,vivienda,,,,,,8,general,A1,,,,general,true,1
+v1207,vivir,живея,verb,,,,vivir,,,,,,2,general,A1,,,,general,true,1
+v1208,volcán,вулкан,noun,,common,,volcán,,,,,,3,general,A1,,,,general,true,1
+v1209,volver,връщам се,verb,,,,volver,,,,,,6,general,A1,,,,general,true,1
+v1210,vosotros/-as,"вие (мн.ч., неофициално)",pronoun,,,,vosotros/-as,,,,,,1,general,A1,,,,general,true,1
+v1211,vuestro/-a,ваш / ваша / ваше,determiner,,,,vuestro/-a,,,,,,5,general,A1,,,,general,true,1
+v1212,y,и,conjunction,,,,y,,,,,,0,general,A1,,,,general,true,1
+v1213,ya,вече,adverb,,,,ya,,,,,,4,general,A1,,,,general,true,1
+v1214,yo,аз,pronoun,,,,yo,,,,,,1,general,A1,,,,general,true,1
+v1215,yoga,йога,noun,,common,,yoga,,,,,,6,general,A1,,,,general,true,1
+v1216,yogur,кисело мляко,noun,,common,,yogur,,,,,,7,general,A1,,,,general,true,1
+v1217,zapato,обувка,noun,,common,,zapato,,,,,,4,general,A1,,,,general,true,1
+v1218,zona,зона; район,noun,,common,,zona,,,,,,7,general,A1,,,,general,true,1
+v1219,zona verde,зелена площ,noun,,common,,zona verde,,,,,,8,general,A1,,,,general,true,1
