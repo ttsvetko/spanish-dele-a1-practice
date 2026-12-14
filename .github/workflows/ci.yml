@@ -16,5 +16,6 @@ jobs:
         with:
           node-version: 24
       - run: npm install
+      - run: npm run test:regression
       - run: npm run validate:content
       - run: npm run build
