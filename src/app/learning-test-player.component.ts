@@ -23,7 +23,9 @@ export class LearningTestPlayerComponent implements OnInit {
 
   constructor(private content: LearningContentService) {}
 
-  async ngOnInit(): Promise<void> {
+  ngOnInit(): void { void this.loadTest(); }
+
+  private async loadTest(): Promise<void> {
     try {
       this.test = await this.content.loadTest(this.demoPath);
       for (const question of this.test.questions) {
@@ -140,6 +142,7 @@ export class LearningTestPlayerComponent implements OnInit {
         return question.items.length ? question.points * correct / question.items.length : 0;
       }
     }
+    return 0;
   }
 
   questionScore(question: LearningQuestion): number {
