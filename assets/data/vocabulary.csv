@@ -479,7 +479,7 @@ v0489,fantástico/-a,фантастичен / фантастична,adjective,,
 v0490,generoso/-a,щедър / щедра,adjective,,,,generoso,,,,,,9,general,A1,,,,general,true,15
 v0491,flor,цвете,noun,,feminine,la,flor,flors,,,,,9,general,A1,,,,general,true,15
 v0492,formar,оформям; създавам; образувам; формирам,verb,,,,formar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
-v0493,haber,имам (спомагателен глагол); има; спомагателен глагол haber,verb,,,,haber,,,,,Изцяло неправилен спомагателен глагол; безличната форма в сегашно време е hay.,9,general,A1,,,,general,true,15
+v0493,haber,имам (спомагателен глагол); има; спомагателен глагол haber,verb,,,,haber,,,,,"Глаголът haber има спомагателна употреба и безлична употреба. В безличната употреба формите hay, había и др. изразяват съществуване. В сегашно време hay не се променя според броя: hay un banco / hay varias playas. Внимавай: в безличната употреба не се използва множествено число от типа *habían coches* или *hubieron cambios*.",9,general,A1,,,,general,true,15
 v0494,habilidad,умение,noun,,feminine,la,habilidad,habilidads,,,,,9,general,A1,,,,general,true,15
 v0495,fuera,навън,expression,,,,fuera,,,,,,9,general,A1,,,,general,true,15
 v0496,iniciativa,инициатива,noun,,feminine,la,iniciativa,iniciativas,,,,,9,general,A1,,,,general,true,15
@@ -707,7 +707,7 @@ v0745,hace sol,слънчево е,expression,,,,hace sol,,,,,,8,general,A1,,,,g
 v0746,hacer,правя,verb,,,,hacer,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: hago.,2,general,A1,,,,general,true,1
 v0747,hacer fotos,снимам,expression,,,,hacer fotos,,,,,,2,general,A1,,,,general,true,1
 v0749,hasta pronto,до скоро,expression,,,,hasta pronto,,,,,,0,general,A1,,,,general,true,1
-v0750,hay,има,verb,,,,hay,,,,,"Безлична форма на haber за изразяване на съществуване: има. Използва се, когато съобщаваме за нещо, което събеседникът не знае или което не е конкретно идентифицирано. Не се съгласува по число: hay un hospital / hay varios hospitales. Разлика: hay varios hospitales, pero el Hospital General está en la esquina.",3,general,A1,En Zaragoza hay tres ríos.,В Сарагоса има три реки.,,general,true,1
+v0750,hay,има,verb,,,,hay,,,,,"Безлична форма на haber за изразяване на съществуване. Използва се за нещо, което не е идентифицирано за събеседника: ¿Hay una farmacia por aquí? / ¿Hay algún médico en la sala? Може да се комбинира със съществително без определител или с неопределителен, числителен или количествен определител: hay un hospital, hay tres informes, hay mucha gente. Не се съгласува по число: hay un hospital / hay varios hospitales. За местоположението на вече идентифициран обект използваме estar: ¿Y dónde está la farmacia?",3,general,A1,¿Hay una farmacia por aquí?,Има ли аптека наблизо?,,general,true,1
 v0752,hermano/-a,брат / сестра,noun,,common,el / la,hermano / hermana,hermanos / hermanas,hermano,hermana,,,2,familia,A1,,,,familia,true,1
 v0753,hielo,лед,noun,,common,,hielo,,,,,,7,general,A1,,,,general,true,1
 v0754,hijo/-a,син / дъщеря,noun,,common,el / la,hijo / hija,hijos / hijas,hijo,hija,,,5,familia,A1,,,,familia,true,1
@@ -1235,7 +1235,7 @@ v1382,es,е,verb,,,,es,,,,,,1,general,A1,,,,general,true,1
 v1383,escuchar,слушам,verb,,,,escuchar,,,,,,1,general,A1,,,,general,true,1
 v1384,español/-a,испански; испанец / испанка,adjective,,,,español/-a,,,,,,1,general,A1,,,,general,true,1
 v1385,España,Испания,proper noun,,,,España,,,,,,1,general,A1,,,,general,true,1
-v1386,estar,съм; намирам се,verb,,,,estar,,,,,"Неправилна форма в 1 л. ед. ч. на сегашно време: estoy. Използва се за местоположение и състояние. При прилагателни може да описва състояние: Está cansado, está solo, está aburrido (примери от Gramática básica del estudiante de español A1-B1, раздел 37). Сравни: hay въвежда съществуване, estar посочва местоположение/състояние.",1,general,A1,Zaragoza está entre Barcelona y Madrid.,Сарагоса се намира между Барселона и Мадрид.,,general,true,1
+v1386,estar,съм; намирам се,verb,,,,estar,,,,,"Неправилна форма в 1 л. ед. ч. на сегашно време: estoy. Използва се за местоположение на вече идентифицирани обекти и за състояние. При местоположение обикновено говорим за нещо конкретно, което вече е идентифицирано: ¿Y dónde está la farmacia? / Aquí están aquellos informes que buscabas. Съществителните се употребяват с определителен, показателен или притежателен определител: el médico, aquellos informes, mi cartera. За да съобщим, че нещо съществува или се намира някъде, без да е идентифицирано, използваме hay.",1,general,A1,¿Dónde está la farmacia?,Къде е аптеката?,,general,true,1
 v1387,este/-a,този / тази,determiner,,,,este/-a,,,,,,1,general,A1,,,,general,true,1
 v1388,estudiar,уча,verb,,,,estudiar,,,,,,1,general,A1,,,,general,true,1
 v1389,estudio,учене; студио,noun,,common,,estudio,,,,,,1,general,A1,,,,general,true,1
