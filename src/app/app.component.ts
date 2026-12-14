@@ -23,8 +23,8 @@ declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENE
  templateUrl:'./app.component.html'
 })
 export class AppComponent implements OnInit {
- units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[];
- view='home'; dictionaryQuery=''; activeLetter='A'; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
+ units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[]; verbs=window.VERBS||[]; verbConjugations=window.VERB_CONJUGATIONS||[];
+ view='home'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService){}
@@ -36,11 +36,37 @@ export class AppComponent implements OnInit {
  private async initializeCloudSync(){if(!this.firebaseConfigured)return;try{this.authUser=await this.progressSync.initialize();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,this.progressPayload());this.save();}catch(error){console.error(error);this.snack.open('Не успяхме да синхронизираме прогреса. Локалните данни са запазени.','OK',{duration:3500});}}
  async logoutGoogle(){this.authBusy=true;try{this.authUser=await this.progressSync.logoutGoogle();await this.progressSync.saveProgress(this.progressPayload());this.snack.open('Излезе от Google профила. Продължаваш като гост.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Не успяхме да излезем от профила. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
  async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;const local=this.progressPayload();try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,local);this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
- private applyLocation(){const p=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}else if(p[0]==='flashcards'){this.cardUnit=p[1]===undefined?null:+p[1];this.view='cards';this.shuffle()}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
+ private applyLocation(){
+  const p=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
+  if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}
+  else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>w[3]===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
+  else if(p[0]==='flashcards'){
+    this.cardUnit=p[1]&&p[1]!=='all'?Number(p[1]):null;
+    this.view='cards';this.shuffle();
+    const id=p[2];
+    if(id){const target=this.vocab.find((w:any)=>w[3]===id);if(target){if(!this.deck.some((w:any)=>w[3]===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>w[3]===id)}}
+  }else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
  private route(path:string){location.hash='/'+path}
  get currentUnit(){return this.units[this.current]||this.units[0]}
  get words(){return this.vocab.filter(v=>v[0]===this.current)}
- get dictionaryEntries(){
+ get selectedWordInfo(){
+  const w=this.selectedWord;if(!w)return null;
+  const id=String(w[3]||'');
+  const verb=this.verbs.find((v:any)=>v.id===id)||null;
+  const conjugations=this.verbConjugations.filter((c:any)=>c.verb_id===id);
+  return {word:w,partOfSpeech:w[6],subcategory:w[7],gender:w[8],article:w[9],singular:w[10],plural:w[11],masculine:w[12],feminine:w[13],pluralNotes:w[14],grammarNotes:w[15],unit:w[0],exampleEs:w[19],exampleBg:w[20],verb,conjugations};
+}
+getWordType(word:any){
+  const labels:any={noun:'Съществително',adjective:'Прилагателно',verb:'Глагол',adverb:'Наречие',numeral:'Числително',interjection:'Междуметие',expression:'Израз'};
+  return labels[word?.[6]]||'Дума';
+}
+getWordShortMeta(word:any){
+  const pos=word?.[6];const gender=word?.[8];const article=word?.[9];
+  if(pos==='noun')return [gender==='masculine'?'м.р.':gender==='feminine'?'ж.р.':gender==='common'?'общ род':null,article].filter(Boolean).join(' · ');
+  if(pos==='verb'){const v=this.verbs.find((x:any)=>x.id===word?.[3]);return v?[v.verb_group,v.stem_change].filter(Boolean).join(' · '):'инфинитив';}
+  return pos==='adjective'?'съгласуване по род и число':'';
+}
+get dictionaryEntries(){
   const q=this.dictionaryQuery.trim().toLocaleLowerCase('bg');
   return this.vocab.filter((w:any)=>!q||String(w[1]).toLocaleLowerCase('bg').includes(q)||String(w[2]).toLocaleLowerCase('bg').includes(q))
     .slice().sort((a:any,b:any)=>String(a[1]).localeCompare(String(b[1]),'es',{sensitivity:'base'}));
@@ -61,8 +87,21 @@ export class AppComponent implements OnInit {
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
- open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.route('flashcards')}}
- jumpToLetter(letter:string){
+ open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.syncCardRoute()}}
+ openWord(word:any){
+  if(!word)return;this.selectedWord=word;this.view='word';this.mobileOpen=false;
+  this.route('word/'+word[3]);
+}
+studySelectedWord(){
+  const word=this.selectedWord;if(!word)return;
+  this.cardUnit=null;this.deck=[word];this.cardIndex=0;this.revealed=false;this.view='cards';
+  this.route('flashcards/all/'+word[3]);
+}
+private syncCardRoute(){
+  const id=this.card?.[3];const unit=this.cardUnit===null?'all':String(this.cardUnit);
+  if(id)this.route('flashcards/'+unit+'/'+id);
+}
+jumpToLetter(letter:string){
   this.activeLetter=letter;
   document.getElementById('dict-letter-'+letter)?.scrollIntoView({behavior:'smooth',block:'start'});
  }
@@ -71,12 +110,12 @@ export class AppComponent implements OnInit {
  }
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
- openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.route(unit===null?'flashcards':'flashcards/'+unit)}
+ openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
  private shuffle(){this.deck=this.vocab.filter(v=>(this.cardUnit===null||v[0]===this.cardUnit)&&!this.learned.includes(v[1])).slice().sort(()=>Math.random()-.5)}
  flip(){this.revealed=!this.revealed}
- previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false}
- nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false}
- known(){const word=this.card?.[1];if(!word)return;if(!this.learned.includes(word)){this.learned.push(word);this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;}
+ previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false;this.syncCardRoute()}
+ nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false;this.syncCardRoute()}
+ known(){const word=this.card?.[1];if(!word)return;if(!this.learned.includes(word)){this.learned.push(word);this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;this.syncCardRoute();}
  get card(){return this.deck[this.cardIndex]}
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
