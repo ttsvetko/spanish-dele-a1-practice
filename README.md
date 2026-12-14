@@ -16,6 +16,18 @@ The lesson sequence follows the unit headings and grammar/communication sections
 
 Vocabulary and exercise coverage is still being built out; the current flashcard deck is a starter set, not yet a complete transcription of every unit's lexicon.
 
+## Repository structure
+- `index.html` — page shell and asset references
+- `assets/css/styles.css` — layout, visual design and responsive breakpoints
+- `assets/js/lessons.js` — lesson content, grouped by unit (0–8)
+- `assets/js/practice.js` — mixed quiz and vocabulary deck
+- `assets/js/app.js` — navigation, rendering, interactions and local progress
+
+The content and interface logic are separated so lessons and exercises can be expanded without editing one large HTML file.
+
+## Responsive layout
+The interface adapts to desktop, tablet and phone widths. On smaller screens, lesson navigation becomes a horizontally scrollable strip, content panels stack vertically, and tables can be scrolled horizontally.
+
 ## Run locally
 Open `index.html` in a modern browser.
 
