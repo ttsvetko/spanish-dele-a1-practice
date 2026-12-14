@@ -8,12 +8,10 @@ _Външен вид, характер, семейство и предпочит
 
 За външния вид използваме най-вече SER + прилагателно за обща характеристика: Es alto, es guapa, es delgado. За косата и очите използваме TENER + определителен член + съществително: Tiene el pelo rubio, tiene los ojos verdes. Не казваме *tiene su pelo rubio* в този модел. За брада и мустаци: tiene barba, tiene bigote. За дължината и формата на косата: el pelo corto/largo, liso/rizado. Прилагателното за цвета или характеристиката се съгласува с думата, която описва: el pelo rubio, la barba rubia.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para describir el aspecto físico usamos SER + adjetivo: es alto, es guapa. Para hablar del pelo y de los ojos usamos TENER + artículo + nombre: tiene el pelo rubio, tiene los ojos verdes. También decimos tener barba y tener bigote.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
