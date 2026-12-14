@@ -11,3 +11,17 @@ export interface OrderingQuestion extends BaseQuestion { type: 'ordering'; items
 export interface TrueFalseQuestion extends BaseQuestion { type: 'true-false'; correctValue: boolean; }
 export interface CategorizationQuestion extends BaseQuestion { type: 'categorization'; categories: Array<{ id: string; label: string }>; items: Array<{ id: string; text: string; correctCategoryId: string }>; }
 export type LearningQuestion = SingleChoiceQuestion | MultipleChoiceQuestion | ShortAnswerQuestion | FillInTheBlanksQuestion | MatchingQuestion | OrderingQuestion | TrueFalseQuestion | CategorizationQuestion;
+
+export interface GrammarTopic { id: string; title: string; unitId?: string; path: string; }
+export interface ContentTestEntry { id: string; title: string; description?: string; path: string; }
+export interface LearningLevelEntry {
+  id: LearningLevel;
+  title: string;
+  subtitle: string;
+  status: 'available' | 'planned';
+  units: number;
+  grammar: GrammarTopic[];
+  tests: ContentTestEntry[];
+}
+export interface LearningContentManifest { schemaVersion: 1; levels: LearningLevelEntry[]; }
+export interface GrammarDocument { title: string; markdown: string; }
