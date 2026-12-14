@@ -537,7 +537,7 @@ v0540,plantar,засаждам,verb,,,,plantar,,,,,"Инфинитив. В ре�
 v0541,problema,проблем,noun,,masculine,el,problema,problemas,,,,,9,general,A1,,,,general,true,15
 v0542,poesía,поезия,noun,,feminine,la,poesía,poesías,,,,,9,general,A1,,,,general,true,15
 v0543,programa educativo,образователна програма,noun,,masculine,el,programa educativo,,,,,,9,general,A1,,,,general,true,15
-v0544,poner la lavadora,пускам пералнята,verb,,,,poner la lavadora,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0544,poner la lavadora,пускам пералнята,verb,,,,poner la lavadora,,,,,"РАЗЛИКА С TRAER: poner = слагам/поставям нещо на определено място или го сервирам/предлагам. В ресторант: ¿Me pone un café, por favor? = Ще ми сервирате ли едно кафе? / ¿Qué le pongo? = Какво да Ви поднеса? За носене към говорещия използвай traer: ¿Me trae la carta? = Ще ми донесете ли менюто? Сегашно време: pongo, pones, pone, ponemos, ponéis, ponen.",9,general,A1,,,,general,true,15
 v0545,proyecto,проект,noun,,masculine,el,proyecto,proyectos,,,,,9,general,A1,,,,general,true,15
 v0546,puede ser,може би; възможно е,expression,,,,puede ser,,,,,,9,general,A1,,,,general,true,15
 v0547,puntual,точен; който спазва часа,adjective,,,,puntual,,,,,,9,general,A1,,,,general,true,15
@@ -977,7 +977,7 @@ v0981,poema,стихотворение,noun,,common,,poema,,,,,,5,general,A1,,,,
 v0982,policía,полицай / полицайка,noun,,common,,policía,,,,,,4,general,A1,,,,general,true,1
 v0983,política,политика,noun,,common,,política,,,,,,6,general,A1,,,,general,true,1
 v0984,pollo,пиле,noun,,common,,pollo,,,,,,7,general,A1,,,,general,true,1
-v0985,poner,слагам,verb,,,,poner,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: pongo.,4,general,A1,,,,general,true,1
+v0985,poner,слагам,verb,,,,poner,,,,,"РАЗЛИКА С TRAER: poner = слагам/поставям нещо на определено място или го сервирам/предлагам. В ресторант: ¿Me pone un café, por favor? = Ще ми сервирате ли едно кафе? / ¿Qué le pongo? = Какво да Ви поднеса? За носене към говорещия използвай traer: ¿Me trae la carta? = Ще ми донесете ли менюто? Сегашно време: pongo, pones, pone, ponemos, ponéis, ponen.",4,general,A1,,,,general,true,1
 v0986,ponerse,обличам; слагам си,verb,,,,ponerse,,,,,"Възвратна форма на poner; използва се съответното възвратно местоимение (me, te, se, nos, os, se). В 1 л. ед. ч.: me pongo.",6,general,A1,,,,general,true,1
 v0987,popular,популярен / популярна,adjective,,,,popular,,,,,,3,general,A1,,,,general,true,1
 v0988,por,за; по; през,preposition,,,,por,,,,,,2,general,A1,,,,general,true,1
@@ -1153,7 +1153,7 @@ v1157,totalmente,напълно,adverb,,,,totalmente,,,,,,9,general,A1,,,,genera
 v1158,trabajar,работя,verb,,,,trabajar,,,,,,1,general,A1,,,,general,true,1
 v1159,trabajo,работа; работно място,noun,,common,,trabajo,,,,,,2,general,A1,,,,general,true,1
 v1160,tradicional,традиционен / традиционна,adjective,,,,tradicional,,,,,,7,general,A1,,,,general,true,1
-v1161,traer,нося; донасям,verb,,,,traer,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: traigo.,7,general,A1,,,,general,true,1
+v1161,traer,нося; донасям,verb,,,,traer,,,,,"РАЗЛИКА С PONER: traer = нося/донасям нещо към говорещия или към мястото, където се намира събеседникът. В ресторант: Ahora mismo le traigo el agua = Веднага Ви нося водата; ¿Me trae un poco de pan? = Ще ми донесете ли малко хляб? Poner означава слагам/поставям или сервирам/предлагам: ¿Qué le pongo? = Какво да Ви поднеса? Сегашно време: traigo, traes, trae, traemos, traéis, traen.",7,general,A1,,,,general,true,1
 v1162,tranquilo/-a,спокоен / спокойна,adjective,,,,tranquilo/-a,,,,,,8,general,A1,,,,general,true,1
 v1163,transporte,транспорт,noun,,common,,transporte,,,,,,8,general,A1,,,,general,true,1
 v1164,tren,влак,noun,,common,,tren,,,,,,8,general,A1,,,,general,true,1
@@ -1748,7 +1748,7 @@ v1752,población,население,noun,,common,,población,,,,,,3,general,A1,,
 v1753,poblado/-a,населен,adjective,,,,poblado/-a,,,,,,3,general,A1,,,,general,false,1
 v1754,poesía,поезия,noun,,common,,poesía,,,,,,9,general,A1,,,,general,false,1
 v1755,politécnico/-a,политехнически / политехническа,adjective,,,,politécnico/-a,,,,,,2,general,A1,,,,general,false,1
-v1756,poner la lavadora,пускам пералнята,expression,,,,poner la lavadora,,,,,,9,general,A1,,,,general,false,1
+v1756,poner la lavadora,пускам пералнята,expression,,,,poner la lavadora,,,,,"РАЗЛИКА С TRAER: poner = слагам/поставям нещо на определено място или го сервирам/предлагам. В ресторант: ¿Me pone un café, por favor? = Ще ми сервирате ли едно кафе? / ¿Qué le pongo? = Какво да Ви поднеса? За носене към говорещия използвай traer: ¿Me trae la carta? = Ще ми донесете ли менюто? Сегашно време: pongo, pones, pone, ponemos, ponéis, ponen.",9,general,A1,,,,general,false,1
 v1757,pop,поп,noun,,common,,pop,,,,,,5,general,A1,,,,general,false,1
 v1758,por aquí,насам; наблизо,expression,,,,por aquí,,,,,,8,general,A1,,,,general,false,1
 v1759,por eso,затова,expression,,,,por eso,,,,,,3,general,A1,,,,general,false,1
