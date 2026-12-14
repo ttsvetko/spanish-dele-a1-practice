@@ -1884,3 +1884,154 @@ v1883,hasta la vista,до скоро,expression,,,,,,,,,,2,general,A1,,,,general
 v1884,hay que,трябва; необходимо е,expression,,,,,,,,,,8,general,A1,,,,general,false,1
 v1885,horno,фурна,noun,,masculine,el,horno,,,,,,7,general,A1,,,,general,false,1
 v1886,hortaliza,зеленчук,noun,,feminine,la,hortaliza,,,,,,7,general,A1,,,,general,false,1
+v1887,adjetivo,прилагателно (част на речта),noun,,masculine,el,adjetivo,,,,,,3,general,A1,,,,general,false,1
+v1888,administración,администрация,noun,,feminine,la,administración,,,,,,8,general,A1,,,,general,false,1
+v1889,adobado/-a,маринован/-а,adjective,,,,,,,,,,7,general,A1,,,,general,false,1
+v1890,¿adónde vas?,накъде отиваш?,expression,,,,,,,,,,5,general,A1,,,,general,false,1
+v1891,aire libre,открито; чист въздух,expression,,,,,,,,,,5,general,A1,,,,general,false,1
+v1892,ají,люта чушка,noun,,masculine,el,ají,,,,,,7,general,A1,,,,general,false,1
+v1893,alcohol,алкохол,noun,,masculine,el,alcohol,,,,,,7,general,A1,,,,general,false,1
+v1894,¿algo más?,нещо друго?,expression,,,,,,,,,,7,general,A1,,,,general,false,1
+v1895,alimentos,храни,noun,,masculine,los,alimentos,,,,,,7,general,A1,,,,general,false,1
+v1896,almendro,бадемово дърво,noun,,masculine,el,almendro,,,,,,1,general,A1,,,,general,false,1
+v1897,amante,любител; любовник,noun,,common,el/la,amante,,,,,,5,general,A1,,,,general,false,1
+v1898,ambicioso/-a,амбициозен/-на,adjective,,,,,,,,,,6,general,A1,,,,general,false,1
+v1899,ambulante,подвижен; пътуващ,adjective,,,,,,,,,,7,general,A1,,,,general,false,1
+v1900,América Central,Централна Америка,proper_noun,,,,,,,,,,7,general,A1,,,,general,false,1
+v1901,americano/-a,американски; американец/-ка,adjective,,,,,,,,,,3,general,A1,,,,general,false,1
+v1902,Andalucía,Андалусия,proper_noun,,,,,,,,,,7,general,A1,,,,general,false,1
+v1903,andino/-a,андски,adjective,,,,,,,,,,7,general,A1,,,,general,false,1
+v1904,anticuchera,сергия за антикýчос,noun,,feminine,la,anticuchera,,,,,,7,general,A1,,,,general,false,1
+v1905,anticucho,антикýчо (шишче на скара),noun,,masculine,el,anticucho,,,,,,7,general,A1,,,,general,false,1
+v1906,arepas,арепас (царевични питки),noun,,feminine,las,arepas,,,,,,7,general,A1,,,,general,false,1
+v1907,arepera,заведение за арепас,noun,,feminine,la,arepera,,,,,,7,general,A1,,,,general,false,1
+v1908,arroz a la cubana,кубински ориз (с пържено яйце и доматен сос),noun,,masculine,el,arroz a la cubana,,,,,,7,general,A1,,,,general,false,1
+v1909,arroz con leche,мляко с ориз,noun,,masculine,el,arroz con leche,,,,,,7,general,A1,,,,general,false,1
+v1910,Asia,Азия,proper_noun,,,,,,,,,,3,general,A1,,,,general,false,1
+v1911,asistencia,грижа; помощ,noun,,feminine,la,asistencia,,,,,,8,general,A1,,,,general,false,1
+v1912,aspecto físico,външен вид,noun,,masculine,el,aspecto físico,,,,,,5,general,A1,,,,general,false,1
+v1913,aspecto,вид; аспект,noun,,masculine,el,aspecto,,,,,,3,general,A1,,,,general,false,1
+v1914,aspirina,аспирин,noun,,feminine,la,aspirina,,,,,,4,general,A1,,,,general,false,1
+v1915,Asturias,Астурия,proper_noun,,,,,,,,,,3,general,A1,,,,general,false,1
+v1916,atún,риба тон,noun,,masculine,el,atún,,,,,,7,general,A1,,,,general,false,1
+v1917,aula,учебна стая; класна стая,noun,,feminine,el,aula,,,,,,2,general,A1,,,,general,false,1
+v1918,aventurero/-a,приключенски; приключенец/-чка,adjective,,,,,,,,,,5,general,A1,,,,general,false,1
+v1919,azul claro,светлосин,adjective,,,,,,,,,,4,general,A1,,,,general,false,1
+v1920,basílica,базилика,noun,,feminine,la,basílica,,,,,,8,general,A1,,,,general,false,1
+v1921,beis,бежов,adjective,,,,,,,,,,4,general,A1,,,,general,false,1
+v1922,béisbol,бейзбол,noun,,masculine,el,béisbol,,,,,,3,general,A1,,,,general,false,1
+v1923,bienal,биенале,noun,,feminine,la,bienal,,,,,,5,general,A1,,,,general,false,1
+v1924,bife,бифтек,noun,,masculine,el,bife,,,,,,3,general,A1,,,,general,false,1
+v1925,biquini,бикини,noun,,masculine,el,biquini,,,,,,4,general,A1,,,,general,false,1
+v1926,bistec,пържола,noun,,masculine,el,bistec,,,,,,7,general,A1,,,,general,false,1
+v1927,bloque de pisos,жилищен блок,noun,,masculine,el,bloque de pisos,,,,,,8,general,A1,,,,general,false,1
+v1928,bocata,сандвич,noun,,masculine,el,bocata,,,,,,7,general,A1,,,,general,false,1
+v1929,bohemio/-a,бохемски; бохем/-ка,adjective,,,,,,,,,,8,general,A1,,,,general,false,1
+v1930,bollería,сладкиши и тестени изделия,noun,,feminine,la,bollería,,,,,,7,general,A1,,,,general,false,1
+v1931,botas,ботуши,noun,,feminine,las,botas,,,,,,4,general,A1,,,,general,false,1
+v1932,brocheta,шишче,noun,,feminine,la,brocheta,,,,,,7,general,A1,,,,general,false,1
+v1933,bruto/-a,груб; брутален,adjective,,,,,,,,,,6,general,A1,,,,general,false,1
+v1934,buen,добър (форма пред съществително в м.р.),adjective,,,,,,,,,,6,general,A1,,,,general,false,1
+v1935,buen aspecto,добър външен вид,expression,,,,,,,,,,6,general,A1,,,,general,false,1
+v1936,buey,вол,noun,,masculine,el,buey,,,,,,7,general,A1,,,,general,false,1
+v1937,cabalgata,шествие,noun,,feminine,la,cabalgata,,,,,,6,general,A1,,,,general,false,1
+v1938,cacao,какао,noun,,masculine,el,cacao,,,,,,3,general,A1,,,,general,false,1
+v1939,cactus,кактус,noun,,masculine,el,cactus,,,,,,4,general,A1,,,,general,false,1
+v1940,cadena de tiendas,верига магазини,noun,,feminine,la,cadena de tiendas,,,,,,4,general,A1,,,,general,false,1
+v1941,calamar,калмар,noun,,masculine,el,calamar,,,,,,7,general,A1,,,,general,false,1
+v1942,calcetín,чорап,noun,,masculine,el,calcetín,,,,,,4,general,A1,,,,general,false,1
+v1943,camello,камила,noun,,masculine,el,camello,,,,,,6,general,A1,,,,general,false,1
+v1944,camote,батат,noun,,masculine,el,camote,,,,,,7,general,A1,,,,general,false,1
+v1945,canasta,кошница,noun,,feminine,la,canasta,,,,,,7,general,A1,,,,general,false,1
+v1946,canelones,канелони,noun,,masculine,los,canelones,,,,,,7,general,A1,,,,general,false,1
+v1947,cantante,певец; певица,noun,,common,el/la,cantante,,,,,,5,general,A1,,,,general,false,1
+v1948,cante,пеене,noun,,masculine,el,cante,,,,,,5,general,A1,,,,general,false,1
+v1949,característica,характеристика,noun,,feminine,la,característica,,,,,,5,general,A1,,,,general,false,1
+v1950,carbón,въглища; дървени въглища,noun,,masculine,el,carbón,,,,,,6,general,A1,,,,general,false,1
+v1951,carnaval,карнавал,noun,,masculine,el,carnaval,,,,,,3,general,A1,,,,general,false,1
+v1952,carné de conducir,шофьорска книжка,noun,,masculine,el,carné de conducir,,,,,,4,general,A1,,,,general,false,1
+v1953,carné de identidad,лична карта,noun,,masculine,el,carné de identidad,,,,,,4,general,A1,,,,general,false,1
+v1954,carta de restaurante,меню,noun,,feminine,la,carta de restaurante,,,,,,7,general,A1,,,,general,false,1
+v1955,castañuela,кастанета,noun,,feminine,la,castañuela,,,,,,3,general,A1,,,,general,false,1
+v1956,cata de vinos,дегустация на вина,noun,,feminine,la,cata de vinos,,,,,,2,general,A1,,,,general,false,1
+v1957,catalán/ana,каталонски; каталонец/-ка,adjective,,,,,,,,,,3,general,A1,,,,general,false,1
+v1958,catedral,катедрала,noun,,feminine,la,catedral,,,,,,8,general,A1,,,,general,false,1
+v1959,cebolla,лук,noun,,feminine,la,cebolla,,,,,,7,general,A1,,,,general,false,1
+v1960,celebración,празненство,noun,,feminine,la,celebración,,,,,,7,general,A1,,,,general,false,1
+v1961,celebrarse,провеждам се; състоя се,verb,,,,,,,,,,5,general,A1,,,,general,false,1
+v1962,céntimo,цент,noun,,masculine,el,céntimo,,,,,,4,general,A1,,,,general,false,1
+v1963,cepillo de dientes,четка за зъби,noun,,masculine,el,cepillo de dientes,,,,,,4,general,A1,,,,general,false,1
+v1964,cepillo,четка,noun,,masculine,el,cepillo,,,,,,4,general,A1,,,,general,false,1
+v1965,cerca,близо,adverb,,,,,,,,,,8,general,A1,,,,general,false,1
+v1966,cereales,зърнени храни,noun,,masculine,los,cereales,,,,,,7,general,A1,,,,general,false,1
+v1967,ceviche,севиче (маринована в цитрусова киселина риба),noun,,masculine,el,ceviche,,,,,,7,general,A1,,,,general,false,1
+v1968,chau,чао,expression,,,,,,,,,,0,general,A1,,,,general,false,1
+v1969,chileno/-a,чилийски; чилиец/-йка,adjective,,,,,,,,,,2,general,A1,,,,general,false,1
+v1970,chino mandarín,китайски мандарин,noun,,masculine,el,chino mandarín,,,,,,3,general,A1,,,,general,false,1
+v1971,chino/-a,китайски; китаец/-йка,adjective,,,,,,,,,,5,general,A1,,,,general,false,1
+v1972,choclo,царевица,noun,,masculine,el,choclo,,,,,,7,general,A1,,,,general,false,1
+v1973,chorizo,чоризо (пикантен колбас),noun,,masculine,el,chorizo,,,,,,7,general,A1,,,,general,false,1
+v1974,cobre,мед,noun,,masculine,el,cobre,,,,,,3,general,A1,,,,general,false,1
+v1975,coche,кола; автомобил,noun,,masculine,el,coche,,,,,,4,general,A1,,,,general,false,1
+v1976,cocina española,испанска кухня,noun,,feminine,la,cocina española,,,,,,2,general,A1,,,,general,false,1
+v1977,colección,колекция,noun,,feminine,la,colección,,,,,,1,general,A1,,,,general,false,1
+v1978,Colombia,Колумбия,proper_noun,,,,,,,,,,3,general,A1,,,,general,false,1
+v1979,colombiano/-a,колумбийски; колумбиец/-ка,adjective,,,,,,,,,,2,general,A1,,,,general,false,1
+v1980,colón,колон (валута),noun,,masculine,el,colón,,,,,,3,general,A1,,,,general,false,1
+v1981,color,цвят,noun,,masculine,el,color,,,,,,4,general,A1,,,,general,false,1
+v1982,comentario,коментар,noun,,masculine,el,comentario,,,,,,3,general,A1,,,,general,false,1
+v1983,comercio,търговия,noun,,masculine,el,comercio,,,,,,8,general,A1,,,,general,false,1
+v1984,comodidad,удобство; лукс,noun,,feminine,la,comodidad,,,,,,8,general,A1,,,,general,false,1
+v1985,compañero/-a de clase,съученик/-чка,noun,,common,el/la,compañero/-a de clase,,,,,,9,general,A1,,,,general,false,1
+v1986,compañero/-a de trabajo,колега,noun,,common,el/la,compañero/-a de trabajo,,,,,,9,general,A1,,,,general,false,1
+v1987,complemento,аксесоар,noun,,masculine,el,complemento,,,,,,4,general,A1,,,,general,false,1
+v1988,comunicado/-a,свързан/-а,adjective,,,,,,,,,,8,general,A1,,,,general,false,1
+v1989,comunicar,съобщавам; комуникирам,verb,,,,,,,,,,1,general,A1,,,,general,false,1
+v1990,comunidad autónoma,автономна област,noun,,feminine,la,comunidad autónoma,,,,,,8,general,A1,,,,general,false,1
+v1991,comunitario/-a,общностен,adjective,,,,,,,,,,8,general,A1,,,,general,false,1
+v1992,concierto,концерт,noun,,masculine,el,concierto,,,,,,5,general,A1,,,,general,false,1
+v1993,concordancia,съгласуване,noun,,feminine,la,concordancia,,,,,,3,general,A1,,,,general,false,1
+v1994,concurso,конкурс,noun,,masculine,el,concurso,,,,,,3,general,A1,,,,general,false,1
+v1995,conductor,шофьор,noun,,masculine,el,conductor,,,,,,4,general,A1,,,,general,false,1
+v1996,conectado/-a,свързан/-а,adjective,,,,,,,,,,8,general,A1,,,,general,false,1
+v1997,congelado/-a,замразен/-а,adjective,,,,,,,,,,7,general,A1,,,,general,false,1
+v1998,conjugación,спрежение,noun,,feminine,la,conjugación,,,,,,1,general,A1,,,,general,false,1
+v1999,conjugado/-a,спрегнат/-а,adjective,,,,,,,,,,2,general,A1,,,,general,false,1
+v2000,conmigo,с мен,pronoun,,,,,,,,,,2,general,A1,,,,general,false,1
+v2001,conocerse,запознавам се,verb,,,,,,,,,,5,general,A1,,,,general,false,1
+v2002,conocido/-a,познат/-а,adjective,,,,,,,,,,3,general,A1,,,,general,false,1
+v2003,consonante,съгласна (буква),noun,,feminine,la,consonante,,,,,,3,general,A1,,,,general,false,1
+v2004,construido/-a,построен/-а,adjective,,,,,,,,,,8,general,A1,,,,general,false,1
+v2005,consumidor/a,потребител/-ка,noun,,common,el/la,consumidor/a,,,,,,8,general,A1,,,,general,false,1
+v2006,contaminación,замърсяване,noun,,feminine,la,contaminación,,,,,,3,general,A1,,,,general,false,1
+v2007,contemporáneo/-a,съвременен/-на,adjective,,,,,,,,,,5,general,A1,,,,general,false,1
+v2008,contenedor de basura,контейнер за боклук,noun,,masculine,el,contenedor de basura,,,,,,8,general,A1,,,,general,false,1
+v2009,contexto,контекст,noun,,masculine,el,contexto,,,,,,4,general,A1,,,,general,false,1
+v2010,continente,континент,noun,,masculine,el,continente,,,,,,3,general,A1,,,,general,false,1
+v2011,contrastar,съпоставям,verb,,,,,,,,,,5,general,A1,,,,general,false,1
+v2012,corbata,вратовръзка,noun,,feminine,la,corbata,,,,,,4,general,A1,,,,general,false,1
+v2013,cordero,агнешко месо; агне,noun,,masculine,el,cordero,,,,,,7,general,A1,,,,general,false,1
+v2014,coro,хор,noun,,masculine,el,coro,,,,,,6,general,A1,,,,general,false,1
+v2015,corrala,тип жилищен блок с общ вътрешен двор,noun,,feminine,la,corrala,,,,,,8,general,A1,,,,general,false,1
+v2016,correo electrónico,електронна поща,noun,,masculine,el,correo electrónico,,,,,,1,general,A1,,,,general,false,1
+v2017,correspondiente,съответен,adjective,,,,,,,,,,7,general,A1,,,,general,false,1
+v2018,costa atlántica,атлантическо крайбрежие,noun,,feminine,la,costa atlántica,,,,,,3,general,A1,,,,general,false,1
+v2019,costa,бряг,noun,,feminine,la,costa,,,,,,3,general,A1,,,,general,false,1
+v2020,cotidiano/-a,ежедневен/-на,adjective,,,,,,,,,,4,general,A1,,,,general,false,1
+v2021,cotilla,клюкар,noun,,common,el/la,cotilla,,,,,,6,general,A1,,,,general,false,1
+v2022,creado/-a,създаден/-а,adjective,,,,,,,,,,4,general,A1,,,,general,false,1
+v2023,crear,създавам,verb,,,,,,,,,,7,general,A1,,,,general,false,1
+v2024,crema,крем,noun,,feminine,la,crema,,,,,,6,general,A1,,,,general,false,1
+v2025,crema solar,слънцезащитен крем,noun,,feminine,la,crema solar,,,,,,4,general,A1,,,,general,false,1
+v2026,criterio,критерий,noun,,masculine,el,criterio,,,,,,8,general,A1,,,,general,false,1
+v2027,crítica,критичен; критична,adjective,,,,,,,,,,6,general,A1,,,,general,false,1
+v2028,criticar,критикувам,verb,,,,,,,,,,6,general,A1,,,,general,false,1
+v2029,croqueta,крокет,noun,,feminine,la,croqueta,,,,,,7,general,A1,,,,general,false,1
+v2030,cruasán,кроасан,noun,,masculine,el,cruasán,,,,,,7,general,A1,,,,general,false,1
+v2031,cuaderno,тетрадка,noun,,masculine,el,cuaderno,,,,,,0,general,A1,,,,general,false,1
+v2032,cualquier/a,който и да е; какъвто и да е,determiner,,,,,,,,,,7,general,A1,,,,general,false,1
+v2033,cuantificador,количествено определение,noun,,masculine,el,cuantificador,,,,,,3,general,A1,,,,general,false,1
+v2034,cultura,култура,noun,,feminine,la,cultura,,,,,,1,general,A1,,,,general,false,1
+v2035,cultural,културен,adjective,,,,,,,,,,8,general,A1,,,,general,false,1
+v2036,curioso/-a,любопитен/-на,adjective,,,,,,,,,,6,general,A1,,,,general,false,1
+v2037,curso,курс,noun,,masculine,el,curso,,,,,,2,general,A1,,,,general,false,1
