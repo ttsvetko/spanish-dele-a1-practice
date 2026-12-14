@@ -155,13 +155,13 @@ export class LearningContentService {
   }
 
   async loadGrammar(path: string): Promise<GrammarDocument> {
-    if (!path.startsWith('assets/content/grammar/') || !/^assets\\/content\\/grammar\\/(A1|A2|B1|B2)\\/[a-zA-Z0-9._-]+\\.md$/.test(path) || path.includes('..')) {
+    if (!path.startsWith('assets/content/grammar/') || !/^assets\/content\/grammar\/(A1|A2|B1|B2)\/[a-zA-Z0-9._-]+\.md$/.test(path) || path.includes('..')) {
       throw new Error('Невалиден път към граматичен материал.');
     }
     const response = await fetch(path);
     if (!response.ok) throw new Error('Граматичният материал не можа да бъде зареден (' + response.status + ').');
     const markdown = await response.text();
-    const title = markdown.match(/^#\\s+(.+)$/m)?.[1]?.trim() || 'Граматика';
+    const title = markdown.match(/^#\s+(.+)$/m)?.[1]?.trim() || 'Граматика';
     return { title, markdown };
   }
 
