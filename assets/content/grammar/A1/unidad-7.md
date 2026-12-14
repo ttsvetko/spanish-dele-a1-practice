@@ -8,12 +8,10 @@ _Храна и ресторант_
 
 PONER означава „слагам/поставям“, а TRAER — „нося насам“, към мястото на говорещия. И двата глагола са неправилни само в първо лице единствено число: YO PONGO и YO TRAIGO. Останалите форми в сегашно време следват правилните окончания за -ER. В ресторант ще чуеш ¿Qué le pongo? (Какво да Ви сложа?) и ¿Me trae la carta? (Ще ми донесете ли менюто?).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 PONER significa colocar algo y TRAER significa llevar algo hacia el lugar donde está la persona que habla. Los dos verbos son irregulares en la primera persona del singular: PONGO y TRAIGO. Las demás formas siguen las terminaciones regulares de los verbos en -ER. En un restaurante son frecuentes ¿Qué le pongo? y ¿Me trae la carta?
 
-</details>
 
 | Лице | PONER | TRAER |
 | --- | --- | --- |
