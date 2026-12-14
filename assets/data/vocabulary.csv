@@ -1562,3 +1562,142 @@ v1561,habla,реч; говор,noun,,common,,habla,,,,,,2,general,A1,,,,general,
 v1562,hablador/a,приказлив / приказлива,adjective,,,,hablador/a,,,,,,5,general,A1,,,,general,false,1
 v1563,hacer preguntas,задавам въпроси,expression,,,,hacer preguntas,,,,,,6,general,A1,,,,general,false,1
 v1564,harina,брашно,noun,,common,,harina,,,,,,7,general,A1,,,,general,false,1
+v1565,idealista,идеалистичен / идеалистична,adjective,,,,idealista,,,,,,6,general,A1,,,,general,false,1
+v1566,identificar,идентифицирам; разпознавам,verb,,,,identificar,,,,,,3,general,A1,,,,general,false,1
+v1567,igualmente,също; и на теб/Вас,adverb,,,,igualmente,,,,,,5,general,A1,,,,general,false,1
+v1568,imaginar,представям си,verb,,,,imaginar,,,,,,8,general,A1,,,,general,false,1
+v1569,impaciente,нетърпелив / нетърпелива,adjective,,,,impaciente,,,,,,9,general,A1,,,,general,false,1
+v1570,imprescindible,незаменим / незаменима,adjective,,,,imprescindible,,,,,,5,general,A1,,,,general,false,1
+v1571,impresionante,впечатляващ / впечатляваща,adjective,,,,impresionante,,,,,,8,general,A1,,,,general,false,1
+v1572,impuntual,неточен / неточна (за време),adjective,,,,impuntual,,,,,,9,general,A1,,,,general,false,1
+v1573,incluso,дори,adverb,,,,incluso,,,,,,7,general,A1,,,,general,false,1
+v1574,indeciso/-a,нерешителен / нерешителна,adjective,,,,indeciso/-a,,,,,,6,general,A1,,,,general,false,1
+v1575,indígena,местен; коренен,adjective,,,,indígena,,,,,,3,general,A1,,,,general,false,1
+v1576,indio/-a,индийски; индиец / индийка,adjective,,,,indio/-a,,,,,,7,general,A1,,,,general,false,1
+v1577,informático/-a,компютърен специалист,noun,,common,,informático/-a,,,,,,5,general,A1,,,,general,false,1
+v1578,infusión,запарка; билков чай,noun,,common,,infusión,,,,,,3,general,A1,,,,general,false,1
+v1579,ingeniero/-a,инженер / инженерка,noun,,common,,ingeniero/-a,,,,,,9,general,A1,,,,general,false,1
+v1580,Inglaterra,Англия,proper noun,,,,Inglaterra,,,,,,3,general,A1,,,,general,false,1
+v1581,inglés/-esa,английски; англичанин / англичанка,adjective,,,,inglés/-esa,,,,,,1,general,A1,,,,general,false,1
+v1582,ingredientes,съставки,noun,,common,,ingredientes,,,,,,7,general,A1,,,,general,false,1
+v1583,iniciativa,инициатива,noun,,common,,iniciativa,,,,,,9,general,A1,,,,general,false,1
+v1584,injusticia,несправедливост,noun,,common,,injusticia,,,,,,6,general,A1,,,,general,false,1
+v1585,inmigrante,имигрант / имигрантка,noun,,common,,inmigrante,,,,,,8,general,A1,,,,general,false,1
+v1586,instrumento,инструмент,noun,,common,,instrumento,,,,,,6,general,A1,,,,general,false,1
+v1587,intelectual,интелектуален / интелектуална,adjective,,,,intelectual,,,,,,6,general,A1,,,,general,false,1
+v1588,intención,намерение,noun,,common,,intención,,,,,,2,general,A1,,,,general,false,1
+v1589,intercambio,обмен,noun,,common,,intercambio,,,,,,2,general,A1,,,,general,false,1
+v1590,interés,интерес,noun,,common,,interés,,,,,,3,general,A1,,,,general,false,1
+v1591,interesar,интересувам; представлявам интерес,verb,,,,interesar,,,,,,5,general,A1,,,,general,false,1
+v1592,interesarse por,интересувам се от,verb,,,,interesarse por,,,,,,9,general,A1,,,,general,false,1
+v1593,interior,вътрешност; вътрешен,noun,,common,,interior,,,,,,3,general,A1,,,,general,false,1
+v1594,internacional,международен / международна,adjective,,,,internacional,,,,,,1,general,A1,,,,general,false,1
+v1595,invariable,неизменяем / неизменяема,adjective,,,,invariable,,,,,,3,general,A1,,,,general,false,1
+v1596,inversor/a,инвеститор / инвеститорка,noun,,common,,inversor/a,,,,,,9,general,A1,,,,general,false,1
+v1597,ir al baño,отивам до тоалетната,expression,,,,ir al baño,,,,,,6,general,A1,,,,general,false,1
+v1598,irlandés/-esa,ирландски; ирландец / ирландка,adjective,,,,irlandés/-esa,,,,,,2,general,A1,,,,general,false,1
+v1599,irresponsable,безотговорен / безотговорна,adjective,,,,irresponsable,,,,,,9,general,A1,,,,general,false,1
+v1600,irse,тръгвам си; заминавам,verb,,,,irse,,,,,,9,general,A1,,,,general,false,1
+v1601,isla de Pascua,Великденски остров,proper noun,,,,isla de Pascua,,,,,,3,general,A1,,,,general,false,1
+v1602,isla,остров,noun,,common,,isla,,,,,,3,general,A1,,,,general,false,1
+v1603,islas Cíes,островите Сиес,proper noun,,,,islas Cíes,,,,,,3,general,A1,,,,general,false,1
+v1604,islas Galápagos,Галапагоските острови,proper noun,,,,islas Galápagos,,,,,,3,general,A1,,,,general,false,1
+v1605,jamón serrano,серано (сушена шунка),noun,,common,,jamón serrano,,,,,,5,general,A1,,,,general,false,1
+v1606,jamón York,варена шунка,noun,,common,,jamón York,,,,,,7,general,A1,,,,general,false,1
+v1607,Japón,Япония,proper noun,,,,Japón,,,,,,4,general,A1,,,,general,false,1
+v1608,jersey,пуловер,noun,,common,,jersey,,,,,,4,general,A1,,,,general,false,1
+v1609,jornada,работен ден; сесия,noun,,common,,jornada,,,,,,9,general,A1,,,,general,false,1
+v1610,jóvenes,младежи,noun,,common,,jóvenes,,,,,,8,general,A1,,,,general,false,1
+v1611,juerguista,обичащ купоните,adjective,,,,juerguista,,,,,,6,general,A1,,,,general,false,1
+v1612,juguete,играчка,noun,,common,,juguete,,,,,,4,general,A1,,,,general,false,1
+v1613,justo,точно; справедлив,adjective,,,,justo,,,,,,8,general,A1,,,,general,false,1
+v1614,juvenil,младежки,adjective,,,,juvenil,,,,,,4,general,A1,,,,general,false,1
+v1615,lácteo,млечен продукт,noun,,common,,lácteo,,,,,,7,general,A1,,,,general,false,1
+v1616,latinoamericano/-a,латиноамерикански; латиноамериканец / латиноамериканка,adjective,,,,latinoamericano/-a,,,,,,2,general,A1,,,,general,false,1
+v1617,le/les,го/ѝ; им,pronoun,,,,le/les,,,,,,5,general,A1,,,,general,false,1
+v1618,leal,верен / вярна,adjective,,,,leal,,,,,,9,general,A1,,,,general,false,1
+v1619,lechuga,маруля,noun,,common,,lechuga,,,,,,7,general,A1,,,,general,false,1
+v1620,lejos de,далеч от,preposition,,,,lejos de,,,,,,8,general,A1,,,,general,false,1
+v1621,lempira,лемпира (валута),noun,,common,,lempira,,,,,,3,general,A1,,,,general,false,1
+v1622,lengua materna,майчин език,noun,,common,,lengua materna,,,,,,2,general,A1,,,,general,false,1
+v1623,lengua oficial,официален език,noun,,common,,lengua oficial,,,,,,2,general,A1,,,,general,false,1
+v1624,lentejas,леща,noun,,common,,lentejas,,,,,,7,general,A1,,,,general,false,1
+v1625,léxico,лексика,noun,,common,,léxico,,,,,,1,general,A1,,,,general,false,1
+v1626,licor,ликьор,noun,,common,,licor,,,,,,7,general,A1,,,,general,false,1
+v1627,liga española,испанската футболна лига,noun,,common,,liga española,,,,,,2,general,A1,,,,general,false,1
+v1628,lila,лилав / лилава,adjective,,,,lila,,,,,,4,general,A1,,,,general,false,1
+v1629,limpieza,почистване,noun,,common,,limpieza,,,,,,8,general,A1,,,,general,false,1
+v1630,lindo/-a,красив / красива,adjective,,,,lindo/-a,,,,,,3,general,A1,,,,general,false,1
+v1631,lingüístico/-a,езиков / езикова,adjective,,,,lingüístico/-a,,,,,,5,general,A1,,,,general,false,1
+v1632,lío,бъркотия,noun,,common,,lío,,,,,,9,general,A1,,,,general,false,1
+v1633,literatura española,испанска литература,noun,,common,,literatura española,,,,,,2,general,A1,,,,general,false,1
+v1634,literatura,литература,noun,,common,,literatura,,,,,,2,general,A1,,,,general,false,1
+v1635,llamado/-a,наречен / наречена,adjective,,,,llamado/-a,,,,,,7,general,A1,,,,general,false,1
+v1636,llegada,пристигане,noun,,common,,llegada,,,,,,5,general,A1,,,,general,false,1
+v1637,lluvioso/-a,дъждовен / дъждовна,adjective,,,,lluvioso/-a,,,,,,3,general,A1,,,,general,false,1
+v1638,lo,го; това,pronoun,,,,lo,,,,,,9,general,A1,,,,general,false,1
+v1639,lo más,най-много; най-…,expression,,,,lo más,,,,,,1,general,A1,,,,general,false,1
+v1640,lomo,филе,noun,,common,,lomo,,,,,,7,general,A1,,,,general,false,1
+v1641,los demás,останалите,pronoun,,,,los demás,,,,,,6,general,A1,,,,general,false,1
+v1642,lugar de nacimiento,място на раждане,noun,,common,,lugar de nacimiento,,,,,,5,general,A1,,,,general,false,1
+v1643,lugar de origen,място на произход,noun,,common,,lugar de origen,,,,,,1,general,A1,,,,general,false,1
+v1644,macarrones,макарони,noun,,common,,macarrones,,,,,,7,general,A1,,,,general,false,1
+v1645,macho,мъжки; мъжкар,noun,,common,,macho,,,,,,2,general,A1,,,,general,false,1
+v1646,maíz,царевица,noun,,common,,maíz,,,,,,7,general,A1,,,,general,false,1
+v1647,majo/-a,симпатичен / симпатична,adjective,,,,majo/-a,,,,,,5,general,A1,,,,general,false,1
+v1648,mal,зле,adverb,,,,mal,,,,,,8,general,A1,,,,general,false,1
+v1649,maleta,куфар,noun,,common,,maleta,,,,,,4,general,A1,,,,general,false,1
+v1650,manera,начин,noun,,common,,manera,,,,,,7,general,A1,,,,general,false,1
+v1651,manga corta,къс ръкав,noun,,common,,manga corta,,,,,,4,general,A1,,,,general,false,1
+v1652,manga larga,дълъг ръкав,noun,,common,,manga larga,,,,,,4,general,A1,,,,general,false,1
+v1653,maniático/-a,маниакален / маниакална,adjective,,,,maniático/-a,,,,,,6,general,A1,,,,general,false,1
+v1654,mantequilla,масло,noun,,common,,mantequilla,,,,,,7,general,A1,,,,general,false,1
+v1655,maquillarse,гримира се,verb,,,,maquillarse,,,,,,6,general,A1,,,,general,false,1
+v1656,marinero/-a,моряк / морячка,noun,,common,,marinero/-a,,,,,,8,general,A1,,,,general,false,1
+v1657,marroquí,марокански; мароканец / мароканка,adjective,,,,marroquí,,,,,,1,general,A1,,,,general,false,1
+v1658,más de,повече от,expression,,,,más de,,,,,,3,general,A1,,,,general,false,1
+v1659,masa,тесто,noun,,common,,masa,,,,,,7,general,A1,,,,general,false,1
+v1660,maya,маи; ма̀йски,noun,,common,,maya,,,,,,3,general,A1,,,,general,false,1
+v1661,medias,чорапогащник,noun,,common,,medias,,,,,,4,general,A1,,,,general,false,1
+v1662,medio/-a,половин; среден,adjective,,,,medio/-a,,,,,,9,general,A1,,,,general,false,1
+v1663,medios,медии; средства,noun,,common,,medios,,,,,,6,general,A1,,,,general,false,1
+v1664,mencionar,споменавам,verb,,,,mencionar,,,,,,4,general,A1,,,,general,false,1
+v1665,mercado laboral,пазар на труда,noun,,common,,mercado laboral,,,,,,8,general,A1,,,,general,false,1
+v1666,merengue,меренге,noun,,common,,merengue,,,,,,2,general,A1,,,,general,false,1
+v1667,merluza,мерлуза,noun,,common,,merluza,,,,,,7,general,A1,,,,general,false,1
+v1668,mezclado/-a,смесен / смесена,adjective,,,,mezclado/-a,,,,,,7,general,A1,,,,general,false,1
+v1669,mi amor,любов моя,expression,,,,mi amor,,,,,,2,general,A1,,,,general,false,1
+v1670,mínimo,минимум,noun,,common,,mínimo,,,,,,6,general,A1,,,,general,false,1
+v1671,mío/-a,мой / моя,pronoun,,,,mío/-a,,,,,,5,general,A1,,,,general,false,1
+v1672,mixto/-a,смесен / смесена,adjective,,,,mixto/-a,,,,,,7,general,A1,,,,general,false,1
+v1673,mojito,мохито,noun,,common,,mojito,,,,,,3,general,A1,,,,general,false,1
+v1674,momia,мумия,noun,,common,,momia,,,,,,4,general,A1,,,,general,false,1
+v1675,montar,сглобявам; организирам,verb,,,,montar,,,,,,9,general,A1,,,,general,false,1
+v1676,moros y cristianos,черен боб с ориз (кубинско ястие),noun,,common,,moros y cristianos,,,,,,7,general,A1,,,,general,false,1
+v1677,motivo,причина,noun,,common,,motivo,,,,,,6,general,A1,,,,general,false,1
+v1678,movida,сцена; оживление,noun,,common,,movida,,,,,,2,general,A1,,,,general,false,1
+v1679,movilidad,мобилност,noun,,common,,movilidad,,,,,,8,general,A1,,,,general,false,1
+v1680,muchísimo/-a,изключително много,adverb,,,,muchísimo/-a,,,,,,5,general,A1,,,,general,false,1
+v1681,muestra,изложение; образец,noun,,common,,muestra,,,,,,2,general,A1,,,,general,false,1
+v1682,multinacional,многонационална компания,noun,,common,,multinacional,,,,,,4,general,A1,,,,general,false,1
+v1683,mundo hispano,испаноговорящият свят,noun,,common,,mundo hispano,,,,,,3,general,A1,,,,general,false,1
+v1684,municipal,общински / общинска,adjective,,,,municipal,,,,,,1,general,A1,,,,general,false,1
+v1685,municipio,община; населено място,noun,,common,,municipio,,,,,,9,general,A1,,,,general,false,1
+v1686,música clásica,класическа музика,noun,,common,,música clásica,,,,,,5,general,A1,,,,general,false,1
+v1687,música electrónica,електронна музика,noun,,common,,música electrónica,,,,,,5,general,A1,,,,general,false,1
+v1688,musical,музикален / музикална,adjective,,,,musical,,,,,,3,general,A1,,,,general,false,1
+v1689,muy bonito,много красив / много красива,expression,,,,muy bonito,,,,,,3,general,A1,,,,general,false,1
+v1690,nacer,раждам се,verb,,,,nacer,,,,,,3,general,A1,,,,general,false,1
+v1691,nachos,начос,noun,,common,,nachos,,,,,,7,general,A1,,,,general,false,1
+v1692,nacional,национален / национална,adjective,,,,nacional,,,,,,3,general,A1,,,,general,false,1
+v1693,nativo/-a,местен / местна; роден / родна,adjective,,,,nativo/-a,,,,,,2,general,A1,,,,general,false,1
+v1694,necesidad,необходимост,noun,,common,,necesidad,,,,,,4,general,A1,,,,general,false,1
+v1695,neorural,новозаселил се на село,adjective,,,,neorural,,,,,,9,general,A1,,,,general,false,1
+v1696,nevado/-a,покрит със сняг / покрита със сняг,adjective,,,,nevado/-a,,,,,,3,general,A1,,,,general,false,1
+v1697,nivel de vida,жизнен стандарт,noun,,common,,nivel de vida,,,,,,8,general,A1,,,,general,false,1
+v1698,noroeste,северозапад,noun,,common,,noroeste,,,,,,7,general,A1,,,,general,false,1
+v1699,novela rosa,любовен роман,noun,,common,,novela rosa,,,,,,9,general,A1,,,,general,false,1
+v1700,Nueva York,Ню Йорк,proper noun,,,,Nueva York,,,,,,9,general,A1,,,,general,false,1
+v1701,numeral,числително име,noun,,common,,numeral,,,,,,4,general,A1,,,,general,false,1
+v1702,presumido/-a,суетен / суетна,adjective,,,,presumido/-a,,,,,,6,general,A1,,,,general,false,1
+v1703,todo,всичко; всеки,determiner,,,,todo,,,,,,6,general,A1,,,,general,false,1
