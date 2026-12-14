@@ -30,12 +30,10 @@ Los demostrativos de esta unidad son ESTE, ESTA, ESTOS y ESTAS. Señalan un obje
 
 ESTO е неутрална форма и не стои пред съществително. Използваме я, когато посочваме нещо, без да назоваваме какво е то или когато питаме какво представлява: ¿Qué es esto? — Es un cinturón. ESTE/ESTA/ESTOS/ESTAS винаги се съгласуват с назовано или подразбиращо се съществително: este cinturón, esta chaqueta; ¿Cuál prefieres? — Esta. Не казваме *esto cinturón.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 ESTO es una forma neutra: no acompaña a un sustantivo. Se usa para señalar algo que no nombramos o para preguntar qué es. ESTE/ESTA/ESTOS/ESTAS acompañan a un nombre o lo sustituyen cuando está claro.
 
-</details>
 
 | Форма | Употреба | Пример |
 | --- | --- | --- |
@@ -53,12 +51,10 @@ ESTO es una forma neutra: no acompaña a un sustantivo. Se usa para señalar alg
 
 Когато от контекста знаем за кой предмет говорим, можем да пропуснем съществителното. Използваме определителен член, който запазва рода и числото на пропуснатата дума, плюс прилагателно: el nuevo, la azul, los negros, las pequeñas. Можем да използваме и член + DE + съществително/описание: la de tirantes (тениската с презрамки), el de algodón. Членът е важен — той показва дали става дума за мъжки/женски род и единствено/множествено число.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Cuando el nombre está claro, podemos omitirlo. Usamos EL/LA/LOS/LAS + adjetivo: el nuevo, la azul, los negros, las pequeñas. También usamos artículo + DE: la de tirantes, el de algodón.
 
-</details>
 
 | Пълна форма | Съкратена форма | Какво е пропуснато |
 | --- | --- | --- |
@@ -78,12 +74,10 @@ Cuando el nombre está claro, podemos omitirlo. Usamos EL/LA/LOS/LAS + adjetivo:
 
 Използваме QUÉ + съществително, когато питаме за предмет от даден тип: ¿Qué camiseta prefieres? (Коя/каква тениска предпочиташ?). Когато вече е ясно за какъв тип предмет става дума, можем да не повтаряме съществителното и използваме CUÁL за един предмет и CUÁLES за няколко: ¿Cuál prefieres? — Esta. ¿Cuáles prefieres? — Estas. Не използваме *cuál camiseta в модела, преподаван в този урок: когато следва съществително, въпросителната дума е QUÉ.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Usamos QUÉ + sustantivo para preguntar por un objeto dentro de un tipo. Usamos CUÁL o CUÁLES cuando el nombre ya está claro y no lo repetimos. CUÁL se refiere a uno y CUÁLES a varios.
 
-</details>
 
 | Въпрос | Кога? | Пример |
 | --- | --- | --- |
@@ -101,12 +95,10 @@ Usamos QUÉ + sustantivo para preguntar por un objeto dentro de un tipo. Usamos 
 
 TENER QUE + инфинитив означава „трябва да“. Спрягаме TENER според лицето, а глаголът след QUE остава в инфинитив: tengo que llevar, tienes que comprar, tenemos que preparar. Не казваме *tengo que llevo. Важно е, че QUE е задължителна част от конструкцията. Използваме я за необходимост или задължение: Tengo que llevar un regalo; Tenemos que comprar zapatos.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 TENER QUE + infinitivo expresa necesidad u obligación. Conjugamos TENER y dejamos el segundo verbo en infinitivo: tengo que llevar, tienes que comprar.
 
-</details>
 
 | Лице | TENER | TENER QUE + инфинитив |
 | --- | --- | --- |
@@ -127,12 +119,10 @@ TENER QUE + infinitivo expresa necesidad u obligación. Conjugamos TENER y dejam
 
 TENER без QUE означава „имам“ и се отнася до притежание/наличие: ¿Tienes un secador? — Sí, tengo uno. TENER QUE + инфинитив означава „трябва да“: ¿Tienes que comprar un secador? — Sí, tengo que comprar uno. Сравни: Tengo una chaqueta (имам яке) и Tengo que comprar una chaqueta (трябва да купя яке). След TENER QUE винаги следва инфинитив.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 TENER expresa posesión o disponibilidad: tengo un secador. TENER QUE + infinitivo expresa obligación o necesidad: tengo que comprar un secador.
 
-</details>
 
 | Конструкция | Значение | Пример |
 | --- | --- | --- |
@@ -148,12 +138,10 @@ TENER expresa posesión o disponibilidad: tengo un secador. TENER QUE + infiniti
 
 IR е неправилен глагол: voy, vas, va, vamos, vais, van. Често се използва с A за посока/дестинация: voy a la tienda, voy al mercado. PREFERIR означава „предпочитам“ и има промяна на кореновата гласна e → ie в ударените форми: prefiero, prefieres, prefiere, prefieren. При nosotros/as и vosotros/as няма промяна: preferimos, preferís. Не бъркай предпочитанието с посоката: voy al mercado, pero prefiero esta tienda.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 IR es irregular: voy, vas, va, vamos, vais, van. PREFERIR cambia e→ie en las formas tónicas, pero no en nosotros/as ni vosotros/as.
 
-</details>
 
 | Лице | IR | PREFERIR |
 | --- | --- | --- |
@@ -174,12 +162,10 @@ IR es irregular: voy, vas, va, vamos, vais, van. PREFERIR cambia e→ie en las f
 
 Когато описваме дрехи, прилагателното се съгласува със съществителното по род и число: un vestido rojo, una camiseta roja, unos zapatos rojos, unas botas rojas. Прилагателните на -o обикновено имат форми -o/-a и -os/-as. Прилагателни като elegante, fácil, original често имат една форма за двата рода; множественото число се образува според окончанието: elegantes, fáciles, originales. Описанието може да включва цвят, модел, размер, материя и оценка.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los adjetivos que describen la ropa concuerdan con el sustantivo en género y número: un vestido rojo, una camiseta roja, unos zapatos rojos, unas botas rojas. Otros adjetivos, como elegante u original, tienen una sola forma para masculino y femenino.
 
-</details>
 
 | Тип | Примери |
 | --- | --- |
@@ -198,12 +184,10 @@ Los adjetivos que describen la ropa concuerdan con el sustantivo en género y n�
 
 Използваме ES + прилагателно, когато описваме характеристика, цвят, размер или стил: la camiseta es blanca, es cómoda, es elegante. Използваме ES DE + съществително, когато посочваме материал или състав: la camiseta es de algodón, el cinturón es de cuero. Разграничавай и описанията с DE, които показват кройка/модел: de manga corta, de rayas, de tirantes, estampada. Материалът обикновено е съществително след DE; характеристиката е прилагателно след ES.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Usamos ES + adjetivo para describir una característica: es blanca, cómoda, elegante. Usamos ES DE + nombre para indicar el material: es de algodón. Para describir el diseño usamos expresiones como de manga corta, de rayas o estampada.
 
-</details>
 
 | Модел | Какво описва? | Пример |
 | --- | --- | --- |
@@ -222,12 +206,10 @@ Usamos ES + adjetivo para describir una característica: es blanca, cómoda, ele
 
 LLEVAR има няколко важни значения в този урок. 1) Нося/имам със себе си: ¿Llevas dinero? — ¿Tienes dinero contigo? 2) Нося облечено нещо: Hoy llevo un vestido rojo. 3) LLEVARSE + предмет означава избирам/вземам си нещо измежду няколко възможности: Me llevo este jersey. Контекстът показва значението. Не бъркай llevar (нося) с llevarse (вземам си/избирам си).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 LLEVAR puede significar tener algo consigo o vestir una prenda. LLEVARSE + objeto significa elegir y llevarse algo: me llevo este jersey.
 
-</details>
 
 | Израз | Значение | Пример |
 | --- | --- | --- |
@@ -245,12 +227,10 @@ LLEVAR puede significar tener algo consigo o vestir una prenda. LLEVARSE + objet
 
 В урока се упражняват числата от 100 нагоре, особено при четене на цени. 100 е CIEN, но пред десетици/единици след сто използваме CIENTO: 100 = cien; 101 = ciento uno; 145 = ciento cuarenta y cinco. Стотиците имат форми за род: doscientos libros, doscientas camisetas; MIL не се променя: mil euros. MILLÓN има множествено число MILLONES и пред съществително обикновено се използва DE: un millón de euros, dos millones de personas. При цени произнасяме числото, после euros: 456 € = cuatrocientos cincuenta y seis euros.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 En esta unidad practicamos los números a partir de 100 para hablar de precios. CIEN es 100 exacto; CIENTO aparece delante de otras decenas o unidades. Las centenas concuerdan en género: doscientos libros, doscientas camisetas. MIL es invariable.
 
-</details>
 
 | Число | Испански |
 | --- | --- |
@@ -275,12 +255,10 @@ En esta unidad practicamos los números a partir de 100 para hablar de precios. 
 
 В магазин можем да започнем с учтиво Quería… (Бих искал/а…), например Quería unos zapatos para hombre. Продавачът може да попита ¿Qué desea? или ¿Qué quería? За цена: ¿Cuánto cuesta? за един предмет; ¿Cuánto cuestan? за няколко. Отговорът е Cuesta… / Cuestan… За други варианти: ¿Tiene algo más barato? (Имате ли нещо по-евтино?). За посочване: ¿Cuánto cuestan estos? — Son 40 euros. Вежливите поздрави са Hola, Buenos días, Buenas tardes.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 En una tienda podemos decir Quería… para pedir algo con cortesía. El vendedor puede preguntar ¿Qué desea? Para preguntar el precio usamos ¿Cuánto cuesta? en singular y ¿Cuánto cuestan? en plural.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -303,12 +281,10 @@ En una tienda podemos decir Quería… para pedir algo con cortesía. El vendedo
 
 В урока се учат названия на предмети и съставни изрази. Често две думи се свързват с DE: carné de identidad, tarjeta de crédito, gafas de sol, gel de ducha, pasta de dientes, secador de pelo, toalla de playa, cargador de móvil. Внимавай с рода на цялото словосъчетание: el carné, la tarjeta, las gafas, el gel, la pasta, el secador, la toalla, el cargador. В множествено число казваме unas gafas de sol.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 En esta unidad aparecen objetos cotidianos y nombres compuestos con DE: carné de identidad, tarjeta de crédito, gafas de sol, gel de ducha, pasta de dientes, secador de pelo, toalla de playa y cargador de móvil.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -331,12 +307,10 @@ En esta unidad aparecen objetos cotidianos y nombres compuestos con DE: carné d
 
 IR се използва с A, когато посочваме място/посока: ir al mercado, ir a la tienda, ir a la playa. Пред мъжкия определителен член EL предлогът A се слива с него: A + EL = AL. Не се слива с LA: a la tienda. В урока има устойчиви комбинации: ir de compras (ходя на пазар), ir de viaje (отивам на пътешествие), ir al gimnasio, ir a la universidad, ir al extranjero, ir a un hotel / a un camping. Научи ги като цели изрази.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 IR + A indica destino. A + EL se contrae en AL: al mercado, al gimnasio. Delante de LA no hay contracción: a la tienda. También aprendemos expresiones frecuentes como IR DE COMPRAS e IR DE VIAJE.
 
-</details>
 
 | Израз | Български |
 | --- | --- |
