@@ -146,8 +146,8 @@ v0144,un gorro,шапка,noun,,masculine,un,gorro,gorros,,,,,4,ropa,A1,,,,ropa,
 v0145,una chaqueta,яке,noun,,feminine,una,chaqueta,chaquetas,,,,,4,ropa,A1,,,,ropa,true,
 v0146,un abrigo,палто,noun,,masculine,un,abrigo,abrigos,,,,,4,ropa,A1,,,,ropa,true,
 v0147,un cinturón,колан,noun,,masculine,un,cinturón,cinturónes,,,,,4,general,A1,,,,general,true,
-v0148,llevar,нося (облечен),verb,,,,llevar,,,,,,4,general,A1,,,,general,true,
-v0149,llevarse,вземам / избирам си,verb,,,,llevarse,,,,,,4,general,A1,,,,general,true,
+v0148,llevar,нося (облечен),verb,,,,llevar,,,,,"LLEVAR: según el contexto, puede significar llevar/tener algo consigo, vestir o tener puesta una prenda, o contener ingredientes. Ejemplos de Aula: Siempre llevo un bañador; Hoy llevo un vestido rojo; El guacamole lleva aguacate, tomate, cebolla, limón y sal.",4,general,A1,"Hoy llevo un vestido rojo, pero normalmente llevo vaqueros porque son muy cómodos.","Днес съм с червена рокля, но обикновено нося дънки, защото са много удобни.",,general,true,
+v0149,llevarse,вземам / избирам си,verb,,,,llevarse,,,,,"LLEVARSE: en el ejemplo de Aula significa elegir un objeto entre varios y llevárselo. Se construye con pronombre: me, te, se, nos, os, se. Compáralo con llevar: llevar = tener/vestir algo; llevarse = elegir y llevarse algo.",4,general,A1,Me llevo este jersey rojo. Es más barato que el verde.,Ще взема този червен пуловер. По-евтин е от зеления.,,general,true,
 v0150,barato/a,евтин,adjective,,,,barato/a,,barato,barata,,,4,general,A1,,,,general,true,
 v0151,caro/a,скъп,adjective,,,,caro/a,,caro,cara,,,4,general,A1,,,,general,true,
 v0152,bonito/a,хубав,adjective,,,,bonito/a,,bonito,bonita,,,4,general,A1,,,,general,true,
@@ -190,7 +190,7 @@ v0189,la toalla de playa,плажна кърпа,noun,,feminine,la,toalla de pla
 v0190,el cargador de móvil,зарядно за телефон,noun,,masculine,el,cargador de móvil,,,,Съставно съществително: множественото число на цялата фраза изисква отделна проверка.,,4,general,A1,,,,general,true,
 v0191,ir de compras,ходя на пазар,expression,,,,ir de compras,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
 v0192,ir de viaje,отивам на пътешествие,expression,,,,ir de viaje,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
-v0193,llevar dinero,нося пари със себе си,expression,,,,llevar dinero,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
+v0193,llevar dinero,нося пари със себе си,expression,,,,llevar dinero,,,,,"Llevar dinero = tener dinero consigo; en el contexto de una situación, llevar algo necesario.",4,general,A1,Tengo que llevar dinero o una tarjeta de crédito.,Трябва да нося пари или кредитна карта.,,general,true,
 v0194,me lo llevo,вземам го,expression,,,,me lo llevo,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
 v0195,guapo/a,красив,adjective,,,,guapo/a,,guapo,guapa,,,5,general,A1,,,,general,true,
 v0196,feo/a,грозен,adjective,,,,feo/a,,feo,fea,,,5,general,A1,,,,general,true,
@@ -384,7 +384,7 @@ v0387,el postre,десертът,noun,,masculine,el,postre,postres,,,,,7,general
 v0388,el entrante,предястието,noun,,masculine,el,entrante,entrantes,,,,,7,general,A1,,,,general,true,
 v0389,la merluza,мерлузата,noun,,feminine,la,merluza,merluzas,,,,,7,general,A1,,,,general,true,
 v0390,el guacamole,гуакамолето,noun,,masculine,el,guacamole,guacamoles,,,,,7,general,A1,,,,general,true,
-v0391,llevar (ingredientes),съдържам (съставки),expression,,,,llevar (ingredientes),,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,7,general,A1,,,,general,true,
+v0391,llevar (ingredientes),съдържам (съставки),expression,,,,llevar (ingredientes),,,,,Llevar + alimento/ingrediente = contener o tener como ingrediente. En este uso no significa transportar.,7,general,A1,"El guacamole lleva aguacate, tomate, cebolla, limón y sal.","Гуакамолето съдържа авокадо, домат, лук, лимон и сол.",,general,true,
 v0392,pedir la cuenta,искам сметката,expression,,,,pedir la cuenta,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,7,general,A1,,,,general,true,
 v0393,sin azúcar,без захар,expression,,,,sin azúcar,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,7,general,A1,,,,general,true,
 v0394,con hielo,с лед,expression,,,,con hielo,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,7,general,A1,,,,general,true,
@@ -1019,7 +1019,7 @@ v1023,puntual,точен / точна,adjective,,,,puntual,,,,,,9,general,A1,,,,
 v1024,que,че,conjunction,,,,que,,,,,,0,general,A1,,,,general,true,1
 v1025,qué bien,колко хубаво,expression,,,,qué bien,,,,,,5,general,A1,,,,general,true,1
 v1026,¿qué?,какво?,pronoun,,,,¿qué?,,,,,,0,general,A1,,,,general,true,1
-v1027,quedarse,оставам,verb,,,,quedarse,,,,,,5,general,A1,,,,general,true,1
+v1027,quedarse,оставам,verb,,,,quedarse,,,,,"QUEDARSE: permanecer en un lugar o no salir de él. Es un verbo pronominal y se usa con me, te, se, nos, os, se. Ejemplo de Aula: quedarse en casa.",5,general,A1,Jaime prefiere quedarse en casa los fines de semana.,Хайме предпочита да си остава вкъщи през уикендите.,,general,true,1
 v1028,querer,искам,verb,,,,querer,,,,,"В сегашно време: e → ie в ударената основа (quiero, quieres, quiere, quieren); без промяна при nosotros и vosotros.",1,general,A1,,,,general,true,1
 v1029,queso,сирене,noun,,common,,queso,,,,,,7,general,A1,,,,general,true,1
 v1030,quién,кой,pronoun,,,,quién,,,,,,5,general,A1,,,,general,true,1
