@@ -28,7 +28,7 @@ export class AppComponent implements OnInit {
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone){}
- ngOnInit(){this.firebaseConfigured=this.progressSync.configured;this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
+ ngOnInit(){this.firebaseConfigured=this.progressSync.configured;this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('pageshow',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
  private read(key:string):any[]{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}
  private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults};}
  private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned));localStorage.setItem('a1quiz',JSON.stringify(this.quizResults));void this.progressSync.saveProgress(this.progressPayload());}
@@ -51,8 +51,11 @@ export class AppComponent implements OnInit {
   }else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
  private route(path:string){
   const query=path==='dictionary'&&this.dictionaryQuery.trim()?'?q='+encodeURIComponent(this.dictionaryQuery.trim()):'';
-  const next=query+'#/'+path;
-  if(location.search+location.hash!==next)history.pushState({appRoute:true},'',next);
+  const targetHash='#/'+path;
+  const currentQuery=location.search;
+  if(currentQuery!==query)history.replaceState(history.state,'',location.pathname+query+location.hash);
+  if(location.hash!==targetHash)location.hash=targetHash;
+  else this.applyLocation();
  }
  updateDictionaryQuery(value:string){
   this.dictionaryQuery=value;
