@@ -8,12 +8,10 @@ _В класната стая_
 
 В испанския има поздрави според часа: buenos días сутрин, buenas tardes следобед, buenas noches вечер и през нощта. Hola е универсален неформален поздрав. ¿Qué tal? и ¿Cómo estás? са неформални въпроси към един човек. При сбогуване използваме ¡Adiós!, ¡Hasta luego!, ¡Hasta pronto! и ¡Chao!/¡Chau!.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 En español hay saludos según el momento del día: buenos días, buenas tardes y buenas noches. Hola es un saludo general e informal. ¿Qué tal? y ¿Cómo estás? son preguntas informales. Para despedirnos decimos ¡Adiós!, ¡Hasta luego!, ¡Hasta pronto! o ¡Chao!/¡Chau!.
 
-</details>
 
 | Израз | Значение |
 | --- | --- |
