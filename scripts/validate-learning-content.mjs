@@ -60,7 +60,7 @@ for (const level of manifest.levels) {
         grammarCount++;
         continue;
       }
-      const blocks = [...markdown.matchAll(/```json\\s*([\\s\\S]*?)\\s*```/g)];
+      const blocks = [...markdown.matchAll(/```json\s*([\s\S]*?)\s*```/g)];
       if (blocks.length !== 1) fail(entry.path + ' трябва да съдържа точно един JSON блок.');
       let test;
       try { test = JSON.parse(blocks[0][1]); } catch { fail('Невалиден JSON в ' + entry.path); }
@@ -88,7 +88,7 @@ for (const level of manifest.levels) {
           const blanks = requireArray(q.blanks, label + '.blanks');
           const blankIds = requireIds(blanks, label + '.blanks');
           if (blanks.some(blank => !Array.isArray(blank.acceptedAnswers) || !blank.acceptedAnswers.length || !blank.acceptedAnswers.every(nonEmpty))) fail(label + ' има невалидни отговори в пропуск.');
-          const placeholders = [...q.text.matchAll(/\\{\\{([^}]+)\\}\\}/g)].map(match => match[1]);
+          const placeholders = [...q.text.matchAll(/\{\{([^}]+)\}\}/g)].map(match => match[1]);
           if (placeholders.length !== blankIds.length || blankIds.some(id => !placeholders.includes(id))) fail(label + ' placeholders и blanks не съвпадат.');
         } else if (q.type === 'matching') {
           const pairs = requireArray(q.pairs, label + '.pairs');
