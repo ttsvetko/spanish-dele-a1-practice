@@ -1,8 +1,8 @@
 import { Injectable } from '@angular/core';
 import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import {
-  Auth, GoogleAuthProvider, User, getAuth, linkWithPopup,
-  onAuthStateChanged, signInAnonymously, signInWithPopup
+  Auth, GoogleAuthProvider, User, browserLocalPersistence, getAuth, linkWithPopup,
+  onAuthStateChanged, setPersistence, signInAnonymously, signInWithPopup
 } from 'firebase/auth';
 import {
   Firestore, doc, getDoc, getFirestore, serverTimestamp, setDoc
@@ -25,6 +25,9 @@ export class ProgressSyncService {
     this.app = getApps().length ? getApp() : initializeApp(firebaseConfig);
     this.auth = getAuth(this.app);
     this.db = getFirestore(this.app);
+
+    // Keep the authenticated user across page reloads and browser restarts.
+    await setPersistence(this.auth, browserLocalPersistence);
 
     await new Promise<void>((resolve, reject) => {
       let unsubscribe = () => {};
