@@ -49,7 +49,7 @@ window.GENERAL_TESTS = [
 {id:"easy",title:"Старт на A1",level:"Лесно",peppers:"🌶️",desc:"Основни думи, представяне, числа и най-важните конструкции.",questions:[
 {q:"¿Cómo te llamas?",a:["Me llamo Elena.","Soy de Elena.","Tengo Elena."],c:0,why:"ME LLAMO + име се използва, когато казваме как се казваме."},
 {q:"Soy ___ Bulgaria.",a:["de","en","a"],c:0,why:"SOY DE + държава/град изразява произход."},
-{q:"¿Cuántos años tienes? — ___  двадесет años.",a:["Soy","Tengo","Estoy"],c:1,why:"Възрастта се изразява с TENER: TENGO VEINTE AÑOS."},
+{q:"¿Cuántos años tienes? — ___ veinte años.",a:["Soy","Tengo","Estoy"],c:1,why:"Възрастта се изразява с TENER: TENGO VEINTE AÑOS."},
 {q:"Nosotros ___ español.",a:["estudio","estudiamos","estudian"],c:1,why:"При NOSOTROS глаголите на -AR получават окончание -AMOS."},
 {q:"¿Qué significa «la mochila»?",a:["дъската","раницата","тетрадката"],c:1,why:"LA MOCHILA означава раница."},
 {q:"En mi ciudad ___ un museo.",a:["hay","está","son"],c:0,why:"HAY се използва, за да кажем, че нещо съществува или се намира някъде."},
