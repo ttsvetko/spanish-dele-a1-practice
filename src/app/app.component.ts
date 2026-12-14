@@ -50,11 +50,11 @@ export class AppComponent implements OnInit {
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.route(unit===null?'flashcards':'flashcards/'+unit)}
- private shuffle(){this.deck=this.vocab.filter(v=>this.cardUnit===null||v[0]===this.cardUnit).slice().sort(()=>Math.random()-.5)}
+ private shuffle(){this.deck=this.vocab.filter(v=>(this.cardUnit===null||v[0]===this.cardUnit)&&!this.learned.includes(v[1])).slice().sort(()=>Math.random()-.5)}
  flip(){this.revealed=!this.revealed}
  previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false}
  nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false}
- known(){const word=this.card?.[1];if(word&&!this.learned.includes(word)){this.learned.push(word);this.save()}this.nextCard()}
+ known(){const word=this.card?.[1];if(!word)return;if(!this.learned.includes(word)){this.learned.push(word);this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;}
  get card(){return this.deck[this.cardIndex]}
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
