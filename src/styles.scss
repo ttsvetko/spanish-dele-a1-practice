@@ -1540,12 +1540,24 @@ footer {
   overflow-wrap: anywhere;
 }
 .vocab-panel .vocab-meta-chip {
-  display: inline-flex;
+  display: flex;
+  align-self: flex-start;
+  justify-content: flex-start;
   width: fit-content;
   max-width: 100%;
   min-height: 0;
   margin: 0;
+  text-align: left;
 }
+.vocab-panel .vocab-meta-chip .mdc-evolution-chip-set__chips {
+  justify-content: flex-start;
+  width: 100%;
+}
+.vocab-panel .vocab-meta-chip .mat-mdc-chip {
+  justify-content: flex-start;
+  margin: 0;
+}
+
 .vocab-panel .vocab-meta-chip .mat-mdc-chip {
   min-height: 26px;
   height: auto;
@@ -1560,6 +1572,7 @@ footer {
 .vocab-panel .vocab-meta-chip .mdc-evolution-chip__text-label {
   overflow-wrap: anywhere;
   white-space: normal;
+  text-align: left;
 }
 .vocab-panel .vocab-item > span:last-child {
   align-self: stretch;
