@@ -39,3 +39,7 @@
 .final-score { display: flex; align-items: baseline; gap: 10px; margin-right: auto; }
 .final-score strong { font-size: 1.8rem; }
 @media (max-width: 600px) { .test-header { display: block; } .question-card { padding: 16px; } .match-row { grid-template-columns: 1fr; gap: 5px; } .match-row > span { display: none; } .test-actions { align-items: stretch; flex-direction: column; } }
+
+.hint-area { margin: -4px 0 16px; }
+.hint-action { padding: 6px 0; border: 0; color: var(--mat-sys-primary, #51408a); background: transparent; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.hint-text { padding: 11px 13px; margin: 7px 0 0; border-left: 3px solid var(--mat-sys-primary, #51408a); border-radius: 0 9px 9px 0; background: var(--mat-sys-surface-container-low, #f6f4f1); line-height: 1.5; }
