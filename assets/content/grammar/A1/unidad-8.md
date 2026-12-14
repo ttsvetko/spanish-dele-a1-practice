@@ -8,12 +8,10 @@ _Квартал и посоки_
 
 В испанския съществителните могат да бъдат броими (contables) или неброими (no contables). Броимите назовават отделни единици и имат единствено и множествено число: un parque / dos parques, una tienda / muchas tiendas. Неброимите назовават вещества, маси или понятия, които обикновено не броим като отделни единици. В този урок типични примери са el tráfico, la gente, la contaminación. Те се употребяват в единствено число: mucho tráfico, mucha gente, poca contaminación. Важно: граматическият род не се определя от това дали думата е броима или неброима.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los nombres contables se pueden contar por unidades y tienen singular y plural: un parque, dos parques. Los nombres no contables suelen expresar sustancias, masas o conceptos: tráfico, gente, contaminación. En este uso aparecen en singular: mucho tráfico, mucha gente, poca contaminación.
 
-</details>
 
 | Тип | Единствено число | Множествено число |
 | --- | --- | --- |
