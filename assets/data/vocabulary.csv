@@ -2102,3 +2102,5 @@ v2101,salar,солена равнина,noun,,common,,salar,,,,,,3,general,A1,,,
 v2102,sobrasada,собрасада (мек сурово-сушен колбас),noun,,common,,sobrasada,,,,,,7,general,A1,,,,general,false,1
 v2103,tepuy,тепуй (платовидна планина),noun,,common,,tepuy,,,,,,2,general,A1,,,,general,false,1
 v2104,tequila,текила,noun,,common,,tequila,,,,,,3,general,A1,,,,general,false,1
+v2105,a,към; на (предлог за посока/допълнение),preposition,,,,a,,,,,,0,general,A1,,,,general,false,1
+v2106,al,към; на (съчетание на a + el),contraction,,,,al,,,,,,4,general,A1,,,,general,false,1
