@@ -5,6 +5,7 @@ A Bulgarian-language study companion for Castilian Spanish A1, organized around 
 ## Current features
 - Bulgarian explanations and beginner-friendly Spanish explanations for grammar topics
 - Conjugation tables, Spanish examples and Bulgarian translations
+- A translated vocabulary section embedded in every unit, reusing the 275-word curated flashcard collection
 - Unit navigation, unit-specific practice quizzes plus a cumulative A1 test, vocabulary flashcards grouped by unit
 - Local progress tracking in the browser
 
@@ -26,7 +27,7 @@ The flashcard collection is now grouped by unit and follows the textbook's visib
 The content and interface logic are separated so lessons and exercises can be expanded without editing one large HTML file.
 
 ## Responsive layout
-The interface adapts to desktop, tablet and phone widths. On smaller screens, lesson navigation becomes a horizontally scrollable strip, content panels stack vertically, and tables can be scrolled horizontally.
+The interface uses a wider desktop workspace (up to 1800px) and adapts to tablet and phone widths. Every lesson now includes its own Spanish–Bulgarian vocabulary list alongside the grammar. On smaller screens, lesson navigation becomes a horizontally scrollable strip, content panels stack vertically, and tables can be scrolled horizontally.
 
 ## Run locally
 Open `index.html` in a modern browser.
