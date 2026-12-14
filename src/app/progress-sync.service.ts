@@ -8,6 +8,7 @@ import {
   Firestore, doc, getDoc, getFirestore, serverTimestamp, setDoc
 } from 'firebase/firestore';
 import { firebaseConfig, firebaseConfigured } from './firebase-config';
+import { SerializedWriteQueue } from './progress-data.mjs';
 
 @Injectable({ providedIn: 'root' })
 export class ProgressSyncService {
@@ -15,7 +16,7 @@ export class ProgressSyncService {
   private app: FirebaseApp | null = null;
   private auth: Auth | null = null;
   private db: Firestore | null = null;
-  private saveQueue: Promise<void> = Promise.resolve();
+  private readonly saveQueue = new SerializedWriteQueue();
 
   get currentUser(): User | null {
     return this.auth?.currentUser ?? null;
@@ -93,13 +94,11 @@ export class ProgressSyncService {
     };
 
     // Serialize writes so a slower, older request cannot overwrite newer progress.
-    const write = this.saveQueue.catch(() => undefined).then(async () => {
+    await this.saveQueue.enqueue(async () => {
       await setDoc(doc(db, 'users', user.uid), {
         ...snapshot,
         updatedAt: serverTimestamp()
       }, { merge: true });
     });
-    this.saveQueue = write;
-    await write;
   }
 }
