@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { LearningTest } from './learning-content.models';
+import { GrammarDocument, LearningContentManifest, LearningTest } from './learning-content.models';
 
 const CONTENT_ROOT = 'assets/content/tests/';
 const QUESTION_TYPES = new Set(['single-choice', 'multiple-choice', 'short-answer', 'fill-in-the-blanks', 'matching', 'ordering', 'true-false', 'dropdown', 'categorization']);
@@ -122,6 +122,49 @@ function validateTest(value: unknown): LearningTest {
 
 @Injectable({ providedIn: 'root' })
 export class LearningContentService {
+  async loadManifest(): Promise<LearningContentManifest> {
+    const response = await fetch('assets/content/manifest.json');
+    if (!response.ok) throw new Error('Индексът на учебното съдържание не можа да бъде зареден (' + response.status + ').');
+    const raw: unknown = await response.json();
+    if (!isRecord(raw) || raw['schemaVersion'] !== 1 || !Array.isArray(raw['levels'])) {
+      throw new Error('Индексът на учебното съдържание е с невалидна структура.');
+    }
+    const ids = new Set<string>();
+    for (const [index, item] of raw['levels'].entries()) {
+      if (!isRecord(item)) throw new Error('Невалидно ниво в индекса.');
+      const id = requireString(item['id'], 'levels[' + index + '].id');
+      if (!['A1', 'A2', 'B1', 'B2'].includes(id) || ids.has(id)) throw new Error('Непознато или дублирано ниво: ' + id);
+      ids.add(id);
+      if (!['available', 'planned'].includes(String(item['status']))) throw new Error('Невалиден статус за ниво ' + id + '.');
+      for (const collection of ['grammar', 'tests']) {
+        if (!Array.isArray(item[collection])) throw new Error('Липсва списък ' + collection + ' за ниво ' + id + '.');
+        for (const entry of item[collection] as unknown[]) {
+          if (!isRecord(entry)) throw new Error('Невалиден запис в ' + collection + '.');
+          requireString(entry['id'], collection + '.id');
+          requireString(entry['title'], collection + '.title');
+          const path = requireString(entry['path'], collection + '.path');
+          const root = collection === 'grammar' ? 'assets/content/grammar/' : CONTENT_ROOT;
+          if (!path.startsWith(root) || !path.startsWith(root + id + '/') || !path.endsWith('.md') || path.includes('..')) {
+            throw new Error('Невалиден път в индекса: ' + path);
+          }
+        }
+      }
+    }
+    if (ids.size !== 4) throw new Error('Индексът трябва да съдържа нивата A1, A2, B1 и B2.');
+    return raw as unknown as LearningContentManifest;
+  }
+
+  async loadGrammar(path: string): Promise<GrammarDocument> {
+    if (!path.startsWith('assets/content/grammar/') || !/^assets\\/content\\/grammar\\/(A1|A2|B1|B2)\\/[a-zA-Z0-9._-]+\\.md$/.test(path) || path.includes('..')) {
+      throw new Error('Невалиден път към граматичен материал.');
+    }
+    const response = await fetch(path);
+    if (!response.ok) throw new Error('Граматичният материал не можа да бъде зареден (' + response.status + ').');
+    const markdown = await response.text();
+    const title = markdown.match(/^#\\s+(.+)$/m)?.[1]?.trim() || 'Граматика';
+    return { title, markdown };
+  }
+
   /** Loads a Markdown test containing exactly one fenced JSON block. */
   async loadTest(path: string): Promise<LearningTest> {
     if (!path.startsWith(CONTENT_ROOT) || !path.endsWith('.md') || path.includes('..')) {
