@@ -689,3 +689,132 @@ v0688,claro,разбира се,expression,,,,claro,,,,,,5,general,A1,,,,general
 v0689,cliente,клиент / клиентка,noun,,common,,cliente,,,,,,4,general,A1,,,,general,true,1
 v0690,clima,климат,noun,,common,,clima,,,,,,3,general,A1,,,,general,true,1
 v0691,club social,социален клуб,noun,,common,,club social,,,,,,2,general,A1,,,,general,true,1
+v0692,familia,семейство,noun,,common,,familia,,,,,,2,general,A1,,,,general,true,1
+v0693,familiar,семеен / семейна,adjective,,,,familiar,,,,,,6,general,A1,,,,general,true,1
+v0694,famoso/-a,известен / известна,adjective,,,,famoso/-a,,,,,,3,general,A1,,,,general,true,1
+v0695,fantástico/-a,фантастичен / фантастична,adjective,,,,fantástico/-a,,,,,,9,general,A1,,,,general,true,1
+v0696,farmacia,аптека,noun,,common,,farmacia,,,,,,8,general,A1,,,,general,true,1
+v0697,fatal,ужасен / ужасна,adjective,,,,fatal,,,,,,5,general,A1,,,,general,true,1
+v0698,favorito/-a,любим / любима,adjective,,,,favorito/-a,,,,,,5,general,A1,,,,general,true,1
+v0699,febrero,февруари,noun,,common,,febrero,,,,,,3,general,A1,,,,general,true,1
+v0700,fecha,дата,noun,,common,,fecha,,,,,,5,general,A1,,,,general,true,1
+v0701,femenino/-a,женски,adjective,,,,femenino/-a,,,,,,2,general,A1,,,,general,true,1
+v0702,feo/-a,грозен / грозна,adjective,,,,feo/-a,,,,,,8,general,A1,,,,general,true,1
+v0703,festival,фестивал,noun,,common,,festival,,,,,,5,general,A1,,,,general,true,1
+v0704,fiesta,празненство; парти,noun,,common,,fiesta,,,,,,2,general,A1,,,,general,true,1
+v0705,fin de semana,уикенд; почивни дни,noun,,common,,fin de semana,,,,,,6,general,A1,,,,general,true,1
+v0706,fin,край,noun,,common,,fin,,,,,,2,general,A1,,,,general,true,1
+v0707,final,край,noun,,common,,final,,,,,,8,general,A1,,,,general,true,1
+v0708,flor,цвете,noun,,common,,flor,,,,,,9,general,A1,,,,general,true,1
+v0709,foto,снимка,noun,,common,,foto,,,,,,3,general,A1,,,,general,true,1
+v0710,fotografía,фотография,noun,,common,,fotografía,,,,,,5,general,A1,,,,general,true,1
+v0711,francés/-esa,френски; французин / французойка,adjective,,,,francés/-esa,,,,,,1,general,A1,,,,general,true,1
+v0712,Francia,Франция,proper noun,,,,Francia,,,,,,4,general,A1,,,,general,true,1
+v0713,frase,изречение,noun,,common,,frase,,,,,,0,general,A1,,,,general,true,1
+v0714,frecuencia,честота,noun,,common,,frecuencia,,,,,,6,general,A1,,,,general,true,1
+v0715,frecuente,чест; честа,adjective,,,,frecuente,,,,,,7,general,A1,,,,general,true,1
+v0716,frío/-a,студен / студена,adjective,,,,frío/-a,,,,,,2,general,A1,,,,general,true,1
+v0717,fruta,плод; плодове,noun,,common,,fruta,,,,,,7,general,A1,,,,general,true,1
+v0718,fuera,навън,adverb,,,,fuera,,,,,,9,general,A1,,,,general,true,1
+v0719,fumar,пуша,verb,,,,fumar,,,,,,6,general,A1,,,,general,true,1
+v0720,fútbol,футбол,noun,,common,,fútbol,,,,,,1,general,A1,,,,general,true,1
+v0721,gafas de sol,слънчеви очила,noun,,common,,gafas de sol,,,,,,4,general,A1,,,,general,true,1
+v0722,Galicia,Галисия,proper noun,,,,Galicia,,,,,,3,general,A1,,,,general,true,1
+v0723,ganar,печеля,verb,,,,ganar,,,,,,3,general,A1,,,,general,true,1
+v0724,gas,газ,noun,,common,,gas,,,,,,1,general,A1,,,,general,true,1
+v0725,gato,котка,noun,,common,,gato,,,,,,1,general,A1,,,,general,true,1
+v0726,general,общ; обща,adjective,,,,general,,,,,,1,general,A1,,,,general,true,1
+v0727,generalmente,обикновено,adverb,,,,generalmente,,,,,,7,general,A1,,,,general,true,1
+v0728,género,род,noun,,common,,género,,,,,,1,general,A1,,,,general,true,1
+v0729,generoso/-a,щедър / щедра,adjective,,,,generoso/-a,,,,,,9,general,A1,,,,general,true,1
+v0730,gente,хора,noun,,common,,gente,,,,,,2,general,A1,,,,general,true,1
+v0731,geografía,география,noun,,common,,geografía,,,,,,3,general,A1,,,,general,true,1
+v0732,gimnasio,фитнес зала,noun,,common,,gimnasio,,,,,,1,general,A1,,,,general,true,1
+v0733,gracias,благодаря,expression,,,,gracias,,,,,,0,general,A1,,,,general,true,1
+v0734,gramatical,граматичен / граматична,adjective,,,,gramatical,,,,,,1,general,A1,,,,general,true,1
+v0735,grande,голям / голяма,adjective,,,,grande,,,,,,3,general,A1,,,,general,true,1
+v0736,grupo,група,noun,,common,,grupo,,,,,,4,general,A1,,,,general,true,1
+v0737,guapo/-a,красив / красива,adjective,,,,guapo/-a,,,,,,5,general,A1,,,,general,true,1
+v0738,guitarra,китара,noun,,common,,guitarra,,,,,,1,general,A1,,,,general,true,1
+v0739,gustar,харесвам,verb,,,,gustar,,,,,,5,general,A1,,,,general,true,1
+v0740,haber,има; спомагателен глагол haber,verb,,,,haber,,,,,,9,general,A1,,,,general,true,1
+v0741,habitación,стая,noun,,common,,habitación,,,,,,6,general,A1,,,,general,true,1
+v0742,habitante,жител / жителка,noun,,common,,habitante,,,,,,3,general,A1,,,,general,true,1
+v0743,hábito,навик,noun,,common,,hábito,,,,,,6,general,A1,,,,general,true,1
+v0744,hablar,говоря,verb,,,,hablar,,,,,,0,general,A1,,,,general,true,1
+v0745,hace sol,слънчево е,expression,,,,hace sol,,,,,,8,general,A1,,,,general,true,1
+v0746,hacer,правя,verb,,,,hacer,,,,,,2,general,A1,,,,general,true,1
+v0747,hacer fotos,снимам,expression,,,,hacer fotos,,,,,,2,general,A1,,,,general,true,1
+v0748,hasta luego,до скоро,expression,,,,hasta luego,,,,,,0,general,A1,,,,general,true,1
+v0749,hasta pronto,до скоро,expression,,,,hasta pronto,,,,,,0,general,A1,,,,general,true,1
+v0750,hay,има,verb,,,,hay,,,,,,3,general,A1,,,,general,true,1
+v0751,helado,сладолед,noun,,common,,helado,,,,,,7,general,A1,,,,general,true,1
+v0752,hermano/-a,брат / сестра,noun,,common,,hermano/-a,,,,,,2,general,A1,,,,general,true,1
+v0753,hielo,лед,noun,,common,,hielo,,,,,,7,general,A1,,,,general,true,1
+v0754,hijo/-a,син / дъщеря,noun,,common,,hijo/-a,,,,,,5,general,A1,,,,general,true,1
+v0755,historia,история,noun,,common,,historia,,,,,,1,general,A1,,,,general,true,1
+v0756,hogar,дом; огнище,noun,,common,,hogar,,,,,,4,general,A1,,,,general,true,1
+v0757,hombre,мъж,noun,,common,,hombre,,,,,,4,general,A1,,,,general,true,1
+v0758,hora,час,noun,,common,,hora,,,,,,6,general,A1,,,,general,true,1
+v0759,hospital,болница,noun,,common,,hospital,,,,,,8,general,A1,,,,general,true,1
+v0760,hotel,хотел,noun,,common,,hotel,,,,,,1,general,A1,,,,general,true,1
+v0761,hoy,днес,adverb,,,,hoy,,,,,,3,general,A1,,,,general,true,1
+v0762,huevo,яйце,noun,,common,,huevo,,,,,,7,general,A1,,,,general,true,1
+v0763,idioma,език,noun,,common,,idioma,,,,,,2,general,A1,,,,general,true,1
+v0764,iglesia,църква,noun,,common,,iglesia,,,,,,8,general,A1,,,,general,true,1
+v0765,imagen,образ; изображение,noun,,common,,imagen,,,,,,3,general,A1,,,,general,true,1
+v0766,importante,важен / важна,adjective,,,,importante,,,,,,1,general,A1,,,,general,true,1
+v0767,increíble,невероятен / невероятна,adjective,,,,increíble,,,,,,3,general,A1,,,,general,true,1
+v0768,independiente,независим / независима,adjective,,,,independiente,,,,,,5,general,A1,,,,general,true,1
+v0769,información,информация,noun,,common,,información,,,,,,2,general,A1,,,,general,true,1
+v0770,informática,информатика,noun,,common,,informática,,,,,,1,general,A1,,,,general,true,1
+v0771,interesante,интересен / интересна,adjective,,,,interesante,,,,,,1,general,A1,,,,general,true,1
+v0772,internet,интернет,noun,,common,,internet,,,,,,2,general,A1,,,,general,true,1
+v0773,invierno,зима,noun,,common,,invierno,,,,,,3,general,A1,,,,general,true,1
+v0774,invitado/-a,гост / гостенка,noun,,common,,invitado/-a,,,,,,5,general,A1,,,,general,true,1
+v0775,ir a,отивам да,verb,,,,ir a,,,,,,0,general,A1,,,,general,true,1
+v0776,Italia,Италия,proper noun,,,,Italia,,,,,,2,general,A1,,,,general,true,1
+v0777,italiano/-a,италиански; италианец / италианка,adjective,,,,italiano/-a,,,,,,1,general,A1,,,,general,true,1
+v0778,izquierda,ляво,noun,,common,,izquierda,,,,,,8,general,A1,,,,general,true,1
+v0779,japonés/-esa,японски; японец / японка,adjective,,,,japonés/-esa,,,,,,0,general,A1,,,,general,true,1
+v0780,jazz,джаз,noun,,common,,jazz,,,,,,5,general,A1,,,,general,true,1
+v0781,jefe/-a,шеф / шефка,noun,,common,,jefe/-a,,,,,,1,general,A1,,,,general,true,1
+v0782,joven,млад / млада,adjective,,,,joven,,,,,,1,general,A1,,,,general,true,1
+v0783,jueves,четвъртък,noun,,common,,jueves,,,,,,2,general,A1,,,,general,true,1
+v0784,jugar,играя,verb,,,,jugar,,,,,,1,general,A1,,,,general,true,1
+v0785,julio,юли,noun,,common,,julio,,,,,,5,general,A1,,,,general,true,1
+v0786,junio,юни,noun,,common,,junio,,,,,,5,general,A1,,,,general,true,1
+v0787,kilómetro,километър,noun,,common,,kilómetro,,,,,,3,general,A1,,,,general,true,1
+v0788,lago,езеро,noun,,common,,lago,,,,,,3,general,A1,,,,general,true,1
+v0789,largo/-a,дълъг / дълга,adjective,,,,largo/-a,,,,,,3,general,A1,,,,general,true,1
+v0790,Latinoamérica,Латинска Америка,proper noun,,,,Latinoamérica,,,,,,2,general,A1,,,,general,true,1
+v0791,lavarse,мия се,verb,,,,lavarse,,,,,,6,general,A1,,,,general,true,1
+v0792,leche,мляко,noun,,common,,leche,,,,,,7,general,A1,,,,general,true,1
+v0793,leer,чета,verb,,,,leer,,,,,,1,general,A1,,,,general,true,1
+v0794,lejos,далеч,adverb,,,,lejos,,,,,,8,general,A1,,,,general,true,1
+v0795,lengua,език,noun,,common,,lengua,,,,,,0,general,A1,,,,general,true,1
+v0796,libro,книга,noun,,common,,libro,,,,,,1,general,A1,,,,general,true,1
+v0797,limón,лимон,noun,,common,,limón,,,,,,7,general,A1,,,,general,true,1
+v0798,limpio/-a,чист / чиста,adjective,,,,limpio/-a,,,,,,9,general,A1,,,,general,true,1
+v0799,lista,списък,noun,,common,,lista,,,,,,4,general,A1,,,,general,true,1
+v0800,llamarse,казвам се,verb,,,,llamarse,,,,,,0,general,A1,,,,general,true,1
+v0801,llave,ключ,noun,,common,,llave,,,,,,9,general,A1,,,,general,true,1
+v0802,llegar,пристигам,verb,,,,llegar,,,,,,6,general,A1,,,,general,true,1
+v0803,llover,вали (дъжд),verb,,,,llover,,,,,,3,general,A1,,,,general,true,1
+v0804,lo siento,съжалявам,expression,,,,lo siento,,,,,,0,general,A1,,,,general,true,1
+v0805,luego,после,adverb,,,,luego,,,,,,4,general,A1,,,,general,true,1
+v0806,lugar,място,noun,,common,,lugar,,,,,,3,general,A1,,,,general,true,1
+v0807,lunes,понеделник,noun,,common,,lunes,,,,,,3,general,A1,,,,general,true,1
+v0808,madre,майка,noun,,common,,madre,,,,,,1,general,A1,,,,general,true,1
+v0809,Madrid,Мадрид,proper noun,,,,Madrid,,,,,,2,general,A1,,,,general,true,1
+v0810,maestro/-a,учител / учителка,noun,,common,,maestro/-a,,,,,,9,general,A1,,,,general,true,1
+v0811,mañana,утре,adverb,,,,mañana,,,,,,3,general,A1,,,,general,true,1
+v0812,mano,ръка,noun,,common,,mano,,,,,,7,general,A1,,,,general,true,1
+v0813,mar,море,noun,,common,,mar,,,,,,5,general,A1,,,,general,true,1
+v0814,maravilloso/-a,чудесен / чудесна,adjective,,,,maravilloso/-a,,,,,,3,general,A1,,,,general,true,1
+v0815,marca,марка,noun,,common,,marca,,,,,,4,general,A1,,,,general,true,1
+v0816,marido,съпруг,noun,,common,,marido,,,,,,5,general,A1,,,,general,true,1
+v0817,martes,вторник,noun,,common,,martes,,,,,,6,general,A1,,,,general,true,1
+v0818,más,повече,adverb,,,,más,,,,,,3,general,A1,,,,general,true,1
+v0819,más o menos,горе-долу,expression,,,,más o menos,,,,,,5,general,A1,,,,general,true,1
+v0820,masculino/-a,мъжки,adjective,,,,masculino/-a,,,,,,2,general,A1,,,,general,true,1
