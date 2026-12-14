@@ -578,3 +578,10 @@ v0421,girar a la izquierda,завивам наляво,expression,,,,girar a la 
 "v0577","volver a","правя нещо отново","verb","","","","volver a","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
 "v0578","valor","стойност","noun","","masculine","el","valor","valors","","","","","9","general","A1","","","","general","true","15"
 v0580,ver,виждам / гледам,verb,,,,ver,,,,,,1,general,A1,,,,general,true,15
+v0581,actividad,дейност,noun,,feminine,la,actividad,actividades,,,,,0,general,A1,,,,general,true,1
+v0582,adiós,довиждане,interjection,,,,adiós,,,,,,0,general,A1,,,,general,true,1
+v0583,página,страница,noun,,feminine,la,página,páginas,,,,,0,general,A1,,,,general,true,1
+v0584,pensar,мисля,verb,,,,pensar,,,,,,0,general,A1,,,,general,true,1
+v0585,repetir,повтарям,verb,,,,repetir,,,,,,0,general,A1,,,,general,true,1
+v0586,ventana,прозорец,noun,,feminine,la,ventana,ventanas,,,,,0,general,A1,,,,general,true,1
+v0587,vale,добре; става,expression,,,,vale,,,,,,0,general,A1,,,,general,true,1
