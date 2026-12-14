@@ -35,12 +35,10 @@ Para describir el aspecto físico usamos SER + adjetivo: es alto, es guapa. Para
 
 SER представя характеристика: Es simpático, es seria, es inteligente. PARECER означава „изглежда/струва ми се“ и често изразява впечатление, а не сигурно твърдение: Parece bastante interesante. Въпросът ¿Qué tal…? пита какво е впечатлението ни: ¿Qué tal la nueva profesora? — Parece muy agradable. Не бъркай es (е такъв/такава) с parece (изглежда такъв/такава).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Usamos SER para describir características y PARECER para expresar una impresión: Es simpático; parece interesante. ¿Qué tal…? sirve para preguntar por la impresión que nos produce una persona.
 
-</details>
 
 | Прилагателно | Значение |
 | --- | --- |
@@ -66,12 +64,10 @@ Usamos SER para describir características y PARECER para expresar una impresió
 
 Прилагателното се съгласува със съществителното по род и число. Прилагателните на -o обикновено имат форми -o/-a и множествено число -os/-as: simpático, simpática, simpáticos, simpáticas. Прилагателните на -e обикновено имат една форма за двата рода: inteligente/inteligentes. Прилагателните на съгласна често имат една форма за двата рода и образуват множествено число с -es: joven/jóvenes. Някои прилагателни завършват на -or и добавят -a за женски род: trabajador/trabajadora.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los adjetivos concuerdan con el sustantivo en género y número. Los terminados en -o suelen tener -o/-a; los terminados en -e suelen tener una sola forma para masculino y femenino. El plural se forma normalmente con -s o -es.
 
-</details>
 
 | Тип | Мъжки род | Женски род | Мн. число |
 | --- | --- | --- | --- |
@@ -90,12 +86,10 @@ Los adjetivos concuerdan con el sustantivo en género y número. Los terminados 
 
 MUY и BASTANTE стоят пред прилагателното: muy alto, bastante simpática. UN POCO също стои пред прилагателното, но в този урок се използва само с прилагателни, които представяме като отрицателни: un poco bajo, un poco gordo. Не използваме un poco за положителни характеристики в този модел. Сравни: es muy alto (много висок), es bastante simpático (доста симпатичен), es un poco tímido (малко срамежлив).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 MUY, BASTANTE y UN POCO se colocan delante del adjetivo. En el vocabulario de esta unidad, UN POCO se usa solo con adjetivos que presentamos como negativos.
 
-</details>
 
 | Израз | Пример | Значение |
 | --- | --- | --- |
@@ -113,12 +107,10 @@ MUY, BASTANTE y UN POCO se colocan delante del adjetivo. En el vocabulario de es
 
 В испанския някои думи за роднини имат обща форма за мъжки и женски род, а други се променят: el padre/la madre, el hermano/la hermana. Множественото число за смесена група обикновено е в мъжки род: padre + madre = los padres; hijo + hija = los hijos; hermano + hermana = los hermanos. За хора, с които имаме романтична връзка, използваме novio/a, compañero/a или pareja. За бивш съпруг/съпруга — exmarido/exmujer.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El vocabulario de la familia incluye padres, hijos, hermanos y abuelos. Para un grupo mixto usamos normalmente el masculino plural: padre + madre = padres. Para relaciones sentimentales usamos novio/a, compañero/a o pareja.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -157,12 +149,10 @@ El vocabulario de la familia incluye padres, hijos, hermanos y abuelos. Para un 
 
 GUSTAR не работи като българското „харесвам“. Човекът, който харесва, е непряко допълнение (ME/TE/LE/NOS/OS/LES), а нещото/дейността, която предизвиква харесването, е граматичният подлог. Буквалната логика е „На мен ми харесва киното“: A MÍ (по желание) + ME + GUSTA + EL CINE. Местоимението ME/TE/LE/NOS/OS/LES е задължително. Формата на глагола зависи от нещото, което харесваме, а НЕ от човека: GUSTA с ед. число или инфинитив; GUSTAN с мн. число. Не казваме *yo gusto el cine* или *me gustan el cine*.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 La persona que experimenta el gusto es complemento indirecto (me, te, le, nos, os, les); la cosa o actividad que gusta es el sujeto y determina la forma del verbo.
 
-</details>
 
 | Кой харесва? | Местоимение | Подлогът, който харесваме |
 | --- | --- | --- |
@@ -184,12 +174,10 @@ La persona que experimenta el gusto es complemento indirecto (me, te, le, nos, o
 
 Не гледай кой харесва, а какво харесва. GUSTA се използва с подлог в ед. число и с инфинитив: Me gusta el libro; Me gusta leer. GUSTAN се използва с подлог в мн. число: Me gustan los libros. Ако подлогът е съчетание от два инфинитива, глаголът е в ед. число: Me gusta cantar y bailar. Местоимението не се променя според броя на нещата: винаги ME за „на мен“.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 GUSTA aparece con un sujeto singular o un infinitivo; GUSTAN, con un sujeto plural. El verbo concuerda con la cosa o actividad que gusta, no con la persona.
 
-</details>
 
 | Подлог | Форма | Пример |
 | --- | --- | --- |
@@ -210,12 +198,10 @@ GUSTA aparece con un sujeto singular o un infinitivo; GUSTAN, con un sujeto plur
 
 ENCANTAR се строи като GUSTAR: me encanta el teatro / me encantan las películas. Глаголът се съгласува с нещото, което предизвиква чувството. За уточнение или противопоставяне използваме A + местоимение: A mí me gusta…, A ti te encanta…, A él le gusta…. Важно: A mí не заменя ME; двете форми се използват заедно. Можем да изпуснем A mí, но не и задължителното ME/TE/LE…. В модела на този урок MUCHО може да усили GUSTAR (me gusta mucho), но не добавяме mucho след ENCANTAR.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 ENCANTAR funciona como GUSTAR. A + pronombre tónico (a mí, a ti…) sirve para enfatizar o aclarar, pero no sustituye al pronombre obligatorio.
 
-</details>
 
 | Форма | Пример | Бележка |
 | --- | --- | --- |
@@ -237,12 +223,10 @@ ENCANTAR funciona como GUSTAR. A + pronombre tónico (a mí, a ti…) sirve para
 
 Изборът на местоимение зависи от човека, който изпитва харесването: ME = на мен; TE = на теб; LE = на него/нея/Вие; NOS = на нас; OS = на вас (vosotros); LES = на тях/Вие (ustedes). Изборът на GUSTA/GUSTAN е отделно решение и зависи от нещото, което харесваме. Затова Me gusta el libro, Te gusta el libro, Les gusta el libro — глаголът остава GUSTA, защото EL LIBRO е ед. число. Но Me gustan los libros, Te gustan los libros, Les gustan los libros — GUSTAN, защото LOS LIBROS е мн. число.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El pronombre depende de la persona que experimenta el gusto; GUSTA/GUSTAN depende del sujeto que produce ese gusto.
 
-</details>
 
 | Кой харесва? | Местоимение | Едно нещо | Няколко неща |
 | --- | --- | --- | --- |
@@ -264,12 +248,10 @@ El pronombre depende de la persona que experimenta el gusto; GUSTA/GUSTAN depend
 
 Грешка 1: *Yo gusto el chocolate — правилно ME GUSTA EL CHOCOLATE, защото аз не съм подлогът. Грешка 2: *Me gustan el chocolate — CHOCOLATE е в ед. число, следователно GUSTA. Грешка 3: *A mí gusta — A MÍ само уточнява човека, но задължителното ME остава. Грешка 4: *Me gustan bailar — инфинитивът се третира като ед. число: ME GUSTA BAILAR. Грешка 5: *Le gusta los perros — LOS PERROS е мн. число, следователно LE GUSTAN LOS PERROS.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 El pronombre indica a la persona; el verbo concuerda con la cosa o actividad que gusta.
 
-</details>
 
 | Неправилно | Правилно | Причина |
 | --- | --- | --- |
@@ -289,12 +271,10 @@ El pronombre indica a la persona; el verbo concuerda con la cosa o actividad que
 
 За да попитаме дали някой харесва нещо, използваме ¿Te gusta…? или ¿Te gustan…? За вид музика/филми: ¿Qué tipo de música te gusta? За избор или любим вариант: ¿Cuál es tu color favorito/preferido? Отговорите могат да започват с Me gusta…, Me gustan…, Me encanta… или Prefiero… Внимавай: qué tipo de… пита за категория, а cuál es… — за конкретен предпочитан избор.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para preguntar por gustos usamos ¿Te gusta…? o ¿Te gustan…? Para preguntar por un tipo: ¿Qué tipo de música te gusta? Para preguntar por una preferencia concreta: ¿Cuál es tu color favorito/preferido?
 
-</details>
 
 **Примери**
 
@@ -306,12 +286,10 @@ Para preguntar por gustos usamos ¿Te gusta…? o ¿Te gustan…? Para preguntar
 
 Кратките притежателни форми стоят пред съществителното: mi, tu, su, nuestro/a/os/as, vuestro/a/os/as, su. Те показват връзка на роднинство, социална връзка или притежание. MI/TU/SU се променят само по число: mi padre / mis padres; tu hermano / tus hermanos; su amiga / sus amigas. NUESTRO и VUESTRO се съгласуват и по род, и по число: nuestro hijo, nuestra hija, nuestros hijos, nuestras hijas. Всички притежателни форми се съгласуват с притежаваното, не с човека, който притежава.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los posesivos delante del nombre son mi, tu, su, nuestro/a/os/as, vuestro/a/os/as y su. Concuerdan con lo poseído, no con el poseedor. MI, TU y SU cambian solo en número; NUESTRO y VUESTRO cambian en género y número.
 
-</details>
 
 | Притежател | Ед. число | Мн. число |
 | --- | --- | --- |
@@ -332,12 +310,10 @@ Los posesivos delante del nombre son mi, tu, su, nuestro/a/os/as, vuestro/a/os/a
 
 SU/SUS може да означава негов, неин, Ваш, техен или Ваш (мн.ч.). Когато не е ясно кой е притежателят, използваме DE + име: el padre de Ana, los amigos de Pablo. Притежателното прилагателно не се комбинира с определителен член: казваме mi amigo, а не *el mi amigo; su casa, а не *la su casa. Не бъркай su (негов/неин/Ваш) със sus (негови/нейни/Ваши предмети в множествено число).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 SU/SUS puede referirse a él, ella, usted, ellos, ellas o ustedes. Si el poseedor no está claro, usamos DE + nombre. Los posesivos átonos no van acompañados de artículo.
 
-</details>
 
 **Примери**
 
@@ -349,12 +325,10 @@ SU/SUS puede referirse a él, ella, usted, ellos, ellas o ustedes. Si el poseedo
 
 TAMBIÉN добавя съвпадаща положителна информация: Me gusta el cine. — A mí también. TAMPOCO добавя съвпадаща отрицателна информация: No me gusta el rock. — A mí tampoco. За различно мнение използваме NO срещу положително твърдение и SÍ срещу отрицателно: Me encanta el golf. — A mí no. / No me gusta el golf. — A mí sí. Тези изрази са кратки отговори; не е необходимо да повтаряме целия глаголен израз.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 TAMBIÉN expresa coincidencia con una afirmación; TAMPOCO, coincidencia con una negación. Para expresar una opinión diferente usamos NO frente a una afirmación y SÍ frente a una negación.
 
-</details>
 
 | Първо мнение | Съгласие | Различно мнение |
 | --- | --- | --- |
@@ -370,12 +344,10 @@ TAMBIÉN expresa coincidencia con una afirmación; TAMPOCO, coincidencia con una
 
 Някои думи се изписват еднакво, но ударението ги различава по значение и граматична функция. MÍ е лично местоимение, MI — притежателно; TÚ е лично местоимение, TU — притежателно; ÉL е лично местоимение, EL — определителен член; TÉ е напитка, TE — местоимение. Въпросителните QUÉ и CÓMO имат ударение, когато задават въпрос. POR QUÉ се използва във въпрос, а PORQUE — в отговор/обяснение.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 La tilde diacrítica distingue palabras que se escriben igual: mí/mi, tú/tu, él/el, té/te. Las palabras interrogativas qué y cómo llevan tilde. POR QUÉ aparece en preguntas y PORQUE en respuestas.
 
-</details>
 
 | С ударение | Без ударение |
 | --- | --- |
