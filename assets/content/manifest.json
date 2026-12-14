@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "A1",
+      "title": "Начално ниво",
+      "subtitle": "Aula Internacional Plus 1 · Unidad 0–8",
+      "status": "available",
+      "units": 9,
+      "grammar": [
+        {
+          "id": "a1-ser-identidad",
+          "title": "SER: идентичност, произход, националност и професия",
+          "unitId": "unidad-1",
+          "path": "assets/content/grammar/A1/ser-identidad.md"
+        }
+      ],
+      "tests": [
+        {
+          "id": "a1-question-types-demo",
+          "title": "Демонстрация на 9 типа задачи",
+          "description": "Технически демонстрационен тест за проверка на формата.",
+          "path": "assets/content/tests/A1/question-types-demo.md"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Елементарно ниво",
+      "subtitle": "Съдържанието предстои",
+      "status": "planned",
+      "units": 0,
+      "grammar": [],
+      "tests": []
+    },
+    {
+      "id": "B1",
+      "title": "Средно ниво",
+      "subtitle": "Съдържанието предстои",
+      "status": "planned",
+      "units": 0,
+      "grammar": [],
+      "tests": []
+    },
+    {
+      "id": "B2",
+      "title": "Над средно ниво",
+      "subtitle": "Съдържанието предстои",
+      "status": "planned",
+      "units": 0,
+      "grammar": [],
+      "tests": []
+    }
+  ]
+}
