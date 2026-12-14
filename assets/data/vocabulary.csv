@@ -269,30 +269,30 @@ v0268,por la mañana,сутрин,adverb,,,,por la mañana,,,,,,6,general,A1,,,,
 v0269,al mediodía,по обяд,adverb,,,,al mediodía,,,,,,6,general,A1,,,,general,true,
 v0270,por la tarde,следобед,adverb,,,,por la tarde,,,,,,6,general,A1,,,,general,true,
 v0271,por la noche,вечер / нощем,adverb,,,,por la noche,,,,,,6,general,A1,,,,general,true,
-v0272,levantarse,ставам,verb,,,,levantarse,,,,,,6,general,A1,,,,general,true,
+v0272,levantarse,ставам,verb,,,,levantarse,,,,,"Възвратен глагол: инфинитивът завършва на -se; при спрежение се използва съответното възвратно местоимение (me, te, se, nos, os, se).",6,general,A1,,,,general,true,
 v0273,hacer la cama,оправям леглото,expression,,,,hacer la cama,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0274,desayunar,закусвам,verb,,,,desayunar,,,,,,6,comida,A1,,,,comida,true,
-v0275,ducharse,взимам душ,verb,,,,ducharse,,,,,,6,general,A1,,,,general,true,
+v0275,ducharse,взимам душ,verb,,,,ducharse,,,,,"Възвратен глагол: инфинитивът завършва на -se; при спрежение се използва съответното възвратно местоимение (me, te, se, nos, os, se).",6,general,A1,,,,general,true,
 v0276,lavarse los dientes,мия си зъбите,expression,,,,lavarse los dientes,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
-v0277,vestirse,обличам се,verb,,,,vestirse,,,,,,6,general,A1,,,,general,true,
+v0277,vestirse,обличам се,verb,,,,vestirse,,,,,"Възвратен глагол. В сегашно време: e → i в ударената основа (me visto, te vistes, se viste, se visten); без промяна при nosotros и vosotros.",6,general,A1,,,,general,true,
 v0278,llegar al trabajo,пристигам на работа,expression,,,,llegar al trabajo,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,profesiones,A1,,,,profesiones,true,
 v0279,almorzar,обядвам,verb,,,,almorzar,,,,,,6,comida,A1,,,,comida,true,
 v0280,hacer deporte,спортувам,expression,,,,hacer deporte,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0281,salir del trabajo,тръгвам си от работа,expression,,,,salir del trabajo,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,profesiones,A1,,,,profesiones,true,
 v0282,cenar,вечерям,verb,,,,cenar,,,,,,6,comida,A1,,,,comida,true,
-v0283,acostarse,лягам си,verb,,,,acostarse,,,,,,6,general,A1,,,,general,true,
+v0283,acostarse,лягам си,verb,,,,acostarse,,,,,"Възвратен глагол. В сегашно време: o → ue в ударената основа (me acuesto, te acuestas, se acuesta, se acuestan); без промяна при nosotros и vosotros.",6,general,A1,,,,general,true,
 v0284,una vez a la semana,веднъж седмично,adverb,,,una,vez a la semana,,,,,,6,general,A1,,,,general,true,
 v0285,a menudo,често,adverb,,,,a menudo,,,,,,6,general,A1,,,,general,true,
 v0286,a veces,понякога,adverb,,,,a veces,,,,,,6,general,A1,,,,general,true,
 v0287,casi nunca,почти никога,adverb,,,,casi nunca,,,,,,6,general,A1,,,,general,true,
-v0288,despertarse,събуждам се,verb,,,,despertarse,,,,,,6,general,A1,,,,general,true,
+v0288,despertarse,събуждам се,verb,,,,despertarse,,,,,"Възвратен глагол. В сегашно време: e → ie в ударената основа (me despierto, te despiertas, se despierta, se despiertan); без промяна при nosotros и vosotros.",6,general,A1,,,,general,true,
 v0289,empezar a trabajar,започвам работа,expression,,,,empezar a trabajar,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0290,dormir ocho horas,спя осем часа,expression,,,,dormir ocho horas,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0291,hacer yoga,правя йога,expression,,,,hacer yoga,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0292,ir al gimnasio,отивам на фитнес,expression,,,,ir al gimnasio,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0293,ir al teatro,отивам на театър,expression,,,,ir al teatro,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0294,quedar con amigos,уговарям се / срещам се с приятели,expression,,,,quedar con amigos,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
-v0295,reunirse,събирам се,verb,,,,reunirse,,,,,,6,general,A1,,,,general,true,
+v0295,reunirse,събирам се,verb,,,,reunirse,,,,,"Възвратен глагол: инфинитивът завършва на -se; при спрежение се използва съответното възвратно местоимение (me, te, se, nos, os, se).",6,general,A1,,,,general,true,
 v0296,salir a bailar,излизам да танцувам,expression,,,,salir a bailar,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0297,tomar café,пия кафе,expression,,,,tomar café,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,comida,A1,,,,comida,true,
 v0298,tener sueño,спи ми се,expression,,,,tener sueño,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
@@ -495,7 +495,7 @@ v0498,inversor/-a,инвеститор / инвеститорка,adjective,,,,i
 v0499,hostelero/-a,хотелиер / ресторантьор,adjective,,,,hostelero,,,,,,9,general,A1,,,,general,true,15
 v0500,huerto,зеленчукова градина,noun,,masculine,el,huerto,huertos,,,,,9,general,A1,,,,general,true,15
 v0501,irresponsable,безотговорен / безотговорна,adjective,,,,irresponsable,,,,,,9,general,A1,,,,general,true,15
-v0502,irse,тръгвам си; заминавам,verb,,,,irse,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0502,irse,тръгвам си; заминавам,verb,,,,irse,,,,,"Възвратна форма на ir; използва се съответното възвратно местоимение (me, te, se, nos, os, se).",9,general,A1,,,,general,true,15
 v0503,impaciente,нетърпелив / нетърпелива,adjective,,,,impaciente,,,,,,9,general,A1,,,,general,true,15
 v0504,impuntual,неточен; който не спазва часа,adjective,,,,impuntual,,,,,,9,general,A1,,,,general,true,15
 v0505,jornada,работен ден; сесия,noun,,feminine,la,jornada,jornadas,,,,,9,general,A1,,,,general,true,15
@@ -783,7 +783,7 @@ v0787,kilómetro,километър,noun,,common,,kilómetro,,,,,,3,general,A1,,
 v0788,lago,езеро,noun,,common,,lago,,,,,,3,general,A1,,,,general,true,1
 v0789,largo/-a,дълъг / дълга,adjective,,,,largo/-a,,,,,,3,general,A1,,,,general,true,1
 v0790,Latinoamérica,Латинска Америка,proper noun,,,,Latinoamérica,,,,,,2,general,A1,,,,general,true,1
-v0791,lavarse,мия се,verb,,,,lavarse,,,,,,6,general,A1,,,,general,true,1
+v0791,lavarse,мия се,verb,,,,lavarse,,,,,"Възвратен глагол: инфинитивът завършва на -se; при спрежение се използва съответното възвратно местоимение (me, te, se, nos, os, se).",6,general,A1,,,,general,true,1
 v0792,leche,мляко,noun,,common,,leche,,,,,,7,general,A1,,,,general,true,1
 v0793,leer,чета,verb,,,,leer,,,,,,1,general,A1,,,,general,true,1
 v0794,lejos,далеч,adverb,,,,lejos,,,,,,8,general,A1,,,,general,true,1
@@ -978,7 +978,7 @@ v0982,policía,полицай / полицайка,noun,,common,,policía,,,,,,4
 v0983,política,политика,noun,,common,,política,,,,,,6,general,A1,,,,general,true,1
 v0984,pollo,пиле,noun,,common,,pollo,,,,,,7,general,A1,,,,general,true,1
 v0985,poner,слагам,verb,,,,poner,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: pongo.,4,general,A1,,,,general,true,1
-v0986,ponerse,обличам; слагам си,verb,,,,ponerse,,,,,,6,general,A1,,,,general,true,1
+v0986,ponerse,обличам; слагам си,verb,,,,ponerse,,,,,"Възвратна форма на poner; използва се съответното възвратно местоимение (me, te, se, nos, os, se). В 1 л. ед. ч.: me pongo.",6,general,A1,,,,general,true,1
 v0987,popular,популярен / популярна,adjective,,,,popular,,,,,,3,general,A1,,,,general,true,1
 v0988,por,за; по; през,preposition,,,,por,,,,,,2,general,A1,,,,general,true,1
 v0989,por ejemplo,например,expression,,,,por ejemplo,,,,,,2,general,A1,,,,general,true,1
@@ -1426,7 +1426,7 @@ v1430,desierto,пустиня,noun,,common,,desierto,,,,,,3,general,A1,,,,genera
 v1431,desnatado/-a,обезмаслен / обезмаслена,adjective,,,,desnatado/-a,,,,,,7,general,A1,,,,general,false,1
 v1432,desorganizado/-a,неорганизиран / неорганизирана,adjective,,,,desorganizado/-a,,,,,,9,general,A1,,,,general,false,1
 v1433,despedida,сбогуване,noun,,common,,despedida,,,,,,0,general,A1,,,,general,false,1
-v1434,despedirse,сбогувам се,verb,,,,despedirse,,,,,,1,general,A1,,,,general,false,1
+v1434,despedirse,сбогувам се,verb,,,,despedirse,,,,,"Възвратен глагол. В сегашно време: e → i в ударената основа (me despido, te despides, se despide, se despiden); без промяна при nosotros и vosotros.",1,general,A1,,,,general,false,1
 v1435,despistado/-a,разсеян / разсеяна,adjective,,,,despistado/-a,,,,,,9,general,A1,,,,general,false,1
 v1436,dialecto,диалект,noun,,common,,dialecto,,,,,,3,general,A1,,,,general,false,1
 v1437,diario/-a,ежедневен / ежедневна,adjective,,,,diario/-a,,,,,,6,general,A1,,,,general,false,1
@@ -1592,7 +1592,7 @@ v1596,inversor/a,инвеститор / инвеститорка,noun,,common,,i
 v1597,ir al baño,отивам до тоалетната,expression,,,,ir al baño,,,,,,6,general,A1,,,,general,false,1
 v1598,irlandés/-esa,ирландски; ирландец / ирландка,adjective,,,,irlandés/-esa,,,,,,2,general,A1,,,,general,false,1
 v1599,irresponsable,безотговорен / безотговорна,adjective,,,,irresponsable,,,,,,9,general,A1,,,,general,false,1
-v1600,irse,тръгвам си; заминавам,verb,,,,irse,,,,,,9,general,A1,,,,general,false,1
+v1600,irse,тръгвам си; заминавам,verb,,,,irse,,,,,"Възвратна форма на ir; използва се съответното възвратно местоимение (me, te, se, nos, os, se).",9,general,A1,,,,general,false,1
 v1601,isla de Pascua,Великденски остров,proper noun,,,,isla de Pascua,,,,,,3,general,A1,,,,general,false,1
 v1602,isla,остров,noun,,common,,isla,,,,,,3,general,A1,,,,general,false,1
 v1603,islas Cíes,островите Сиес,proper noun,,,,islas Cíes,,,,,,3,general,A1,,,,general,false,1
