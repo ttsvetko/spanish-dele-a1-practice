@@ -40,3 +40,8 @@ Open `index.html` in a modern browser.
 
 ## Content note
 This is an evolving personal study aid, not an official DELE exam or a replacement for the textbook. It is not affiliated with Difusión.
+
+
+## General A1 tests
+
+Three cumulative tests cover Units 0–8 with playful difficulty markers: 🌶️ easy, 🌶️🌶️ intermediate, and 🌶️🌶️🌶️ challenging. Each test has 10 questions, automatic scoring, and explanations for every answer. Unit-specific quizzes and the short mixed review remain available.
