@@ -818,3 +818,186 @@ v0817,martes,вторник,noun,,common,,martes,,,,,,6,general,A1,,,,general,tr
 v0818,más,повече,adverb,,,,más,,,,,,3,general,A1,,,,general,true,1
 v0819,más o menos,горе-долу,expression,,,,más o menos,,,,,,5,general,A1,,,,general,true,1
 v0820,masculino/-a,мъжки,adjective,,,,masculino/-a,,,,,,2,general,A1,,,,general,true,1
+v0821,mate,мате,noun,,common,,mate,,,,,,3,general,A1,,,,general,true,1
+v0822,mayo,май,noun,,common,,mayo,,,,,,5,general,A1,,,,general,true,1
+v0823,mayonesa,майонеза,noun,,common,,mayonesa,,,,,,7,general,A1,,,,general,true,1
+v0824,mayor,по-голям; най-голям,adjective,,,,mayor,,,,,,3,general,A1,,,,general,true,1
+v0825,mayoría,мнозинство,noun,,common,,mayoría,,,,,,6,general,A1,,,,general,true,1
+v0826,media hora,половин час,noun,,common,,media hora,,,,,,6,general,A1,,,,general,true,1
+v0827,medio ambiente,околна среда,noun,,common,,medio ambiente,,,,,,8,general,A1,,,,general,true,1
+v0828,mediodía,обяд; пладне,noun,,common,,mediodía,,,,,,6,general,A1,,,,general,true,1
+v0829,mejor,по-добър; по-добре,adjective,,,,mejor,,,,,,2,general,A1,,,,general,true,1
+v0830,mejor amigo/-a,най-добър приятел / най-добра приятелка,noun,,common,,mejor amigo/-a,,,,,,5,general,A1,,,,general,true,1
+v0831,mejorar,подобрявам,verb,,,,mejorar,,,,,,2,general,A1,,,,general,true,1
+v0832,melón,пъпеш,noun,,common,,melón,,,,,,2,general,A1,,,,general,true,1
+v0833,menos,по-малко,adverb,,,,menos,,,,,,6,general,A1,,,,general,true,1
+v0834,mensaje,съобщение,noun,,common,,mensaje,,,,,,5,general,A1,,,,general,true,1
+v0835,mentir,лъжа,verb,,,,mentir,,,,,,9,general,A1,,,,general,true,1
+v0836,menú del día,обедно меню,noun,,common,,menú del día,,,,,,1,general,A1,,,,general,true,1
+v0837,mercado,пазар,noun,,common,,mercado,,,,,,3,general,A1,,,,general,true,1
+v0838,merendar,ям следобедна закуска,verb,,,,merendar,,,,,,7,general,A1,,,,general,true,1
+v0839,merienda,следобедна закуска,noun,,common,,merienda,,,,,,7,general,A1,,,,general,true,1
+v0840,mes,месец,noun,,common,,mes,,,,,,5,general,A1,,,,general,true,1
+v0841,mesa,маса,noun,,common,,mesa,,,,,,1,general,A1,,,,general,true,1
+v0842,metro,метро,noun,,common,,metro,,,,,,1,general,A1,,,,general,true,1
+v0843,mexicano/-a,мексикански; мексиканец / мексиканка,adjective,,,,mexicano/-a,,,,,,3,general,A1,,,,general,true,1
+v0844,México,Мексико,proper noun,,,,México,,,,,,3,general,A1,,,,general,true,1
+v0845,mi,мой / моя / мое,determiner,,,,mi,,,,,,1,general,A1,,,,general,true,1
+v0846,mí,мен,pronoun,,,,mí,,,,,,2,general,A1,,,,general,true,1
+v0847,miércoles,сряда,noun,,common,,miércoles,,,,,,6,general,A1,,,,general,true,1
+v0848,mil,хиляда,numeral,,,,mil,,,,,,4,general,A1,,,,general,true,1
+v0849,millón,милион,noun,,common,,millón,,,,,,3,general,A1,,,,general,true,1
+v0850,minuto,минута,noun,,common,,minuto,,,,,,6,general,A1,,,,general,true,1
+v0851,mirar,гледам,verb,,,,mirar,,,,,,0,general,A1,,,,general,true,1
+v0852,mirarse,гледам се,verb,,,,mirarse,,,,,,6,general,A1,,,,general,true,1
+v0853,mismo/-a,същият / същата,adjective,,,,mismo/-a,,,,,,5,general,A1,,,,general,true,1
+v0854,mochila,раница,noun,,common,,mochila,,,,,,1,general,A1,,,,general,true,1
+v0855,moda,мода,noun,,common,,moda,,,,,,4,general,A1,,,,general,true,1
+v0856,modelo,модел,noun,,common,,modelo,,,,,,4,general,A1,,,,general,true,1
+v0857,moderno/-a,модерен / модерна,adjective,,,,moderno/-a,,,,,,8,general,A1,,,,general,true,1
+v0858,momento,момент,noun,,common,,momento,,,,,,5,general,A1,,,,general,true,1
+v0859,moneda,монета; валута,noun,,common,,moneda,,,,,,3,general,A1,,,,general,true,1
+v0860,montaña,планина,noun,,common,,montaña,,,,,,2,general,A1,,,,general,true,1
+v0861,montar a caballo,яздя кон,expression,,,,montar a caballo,,,,,,4,general,A1,,,,general,true,1
+v0862,monte,планина,noun,,common,,monte,,,,,,6,general,A1,,,,general,true,1
+v0863,monumento,паметник,noun,,common,,monumento,,,,,,8,general,A1,,,,general,true,1
+v0864,moreno/-a,тъмнокос / тъмнокоса,adjective,,,,moreno/-a,,,,,,5,general,A1,,,,general,true,1
+v0865,moto,мотоциклет,noun,,common,,moto,,,,,,2,general,A1,,,,general,true,1
+v0866,móvil,мобилен телефон,noun,,common,,móvil,,,,,,1,general,A1,,,,general,true,1
+v0867,mucho,много,adverb,,,,mucho,,,,,,2,general,A1,,,,general,true,1
+v0868,muchos/-as,много; мнозина,determiner,,,,muchos/-as,,,,,,2,general,A1,,,,general,true,1
+v0869,mujer,жена,noun,,common,,mujer,,,,,,4,general,A1,,,,general,true,1
+v0870,mundo,свят,noun,,common,,mundo,,,,,,2,general,A1,,,,general,true,1
+v0871,museo,музей,noun,,common,,museo,,,,,,1,general,A1,,,,general,true,1
+v0872,música,музика,noun,,common,,música,,,,,,2,general,A1,,,,general,true,1
+v0873,músico/-a,музикант / музикантка,noun,,common,,músico/-a,,,,,,9,general,A1,,,,general,true,1
+v0874,muy,много,adverb,,,,muy,,,,,,2,general,A1,,,,general,true,1
+v0875,muy bien,много добре,expression,,,,muy bien,,,,,,2,general,A1,,,,general,true,1
+v0876,nacionalidad,националност,noun,,common,,nacionalidad,,,,,,1,general,A1,,,,general,true,1
+v0877,nada,нищо,pronoun,,,,nada,,,,,,6,general,A1,,,,general,true,1
+v0878,nadar,плувам,verb,,,,nadar,,,,,,9,general,A1,,,,general,true,1
+v0879,naturaleza,природа,noun,,common,,naturaleza,,,,,,2,general,A1,,,,general,true,1
+v0880,Navidad,Коледа,proper noun,,,,Navidad,,,,,,7,general,A1,,,,general,true,1
+v0881,necesitar,нуждая се,verb,,,,necesitar,,,,,,6,general,A1,,,,general,true,1
+v0882,negativo/-a,отрицателен / отрицателна,adjective,,,,negativo/-a,,,,,,5,general,A1,,,,general,true,1
+v0883,negocio,бизнес; търговия,noun,,common,,negocio,,,,,,4,general,A1,,,,general,true,1
+v0884,negro/-a,черен / черна,adjective,,,,negro/-a,,,,,,3,general,A1,,,,general,true,1
+v0885,nevar,вали сняг,verb,,,,nevar,,,,,,3,general,A1,,,,general,true,1
+v0886,ni,нито,conjunction,,,,ni,,,,,,2,general,A1,,,,general,true,1
+v0887,nieto/-a,внук / внучка,noun,,common,,nieto/-a,,,,,,5,general,A1,,,,general,true,1
+v0888,ningún / ninguno/-a,никакъв / никой,determiner,,,,ningún / ninguno/-a,,,,,,3,general,A1,,,,general,true,1
+v0889,niño/-a,дете; момче / момиче,noun,,common,,niño/-a,,,,,,6,general,A1,,,,general,true,1
+v0890,no,не,adverb,,,,no,,,,,,0,general,A1,,,,general,true,1
+v0891,no hay,няма,expression,,,,no hay,,,,,,3,general,A1,,,,general,true,1
+v0892,no importa,няма значение,expression,,,,no importa,,,,,,3,general,A1,,,,general,true,1
+v0893,no puedo,не мога,expression,,,,no puedo,,,,,,9,general,A1,,,,general,true,1
+v0894,no sé,не знам,expression,,,,no sé,,,,,,3,general,A1,,,,general,true,1
+v0895,noche,нощ,noun,,common,,noche,,,,,,2,general,A1,,,,general,true,1
+v0896,nombre,име,noun,,common,,nombre,,,,,,1,general,A1,,,,general,true,1
+v0897,normal,нормален / нормална,adjective,,,,normal,,,,,,5,general,A1,,,,general,true,1
+v0898,normalmente,обикновено,adverb,,,,normalmente,,,,,,2,general,A1,,,,general,true,1
+v0899,norte,север,noun,,common,,norte,,,,,,3,general,A1,,,,general,true,1
+v0900,nosotros/-as,ние,pronoun,,,,nosotros/-as,,,,,,2,general,A1,,,,general,true,1
+v0901,noticias,новини,noun,,common,,noticias,,,,,,2,general,A1,,,,general,true,1
+v0902,novio/-a,гадже; приятел / приятелка,noun,,common,,novio/-a,,,,,,2,general,A1,,,,general,true,1
+v0903,nube,облак,noun,,common,,nube,,,,,,3,general,A1,,,,general,true,1
+v0904,nublado/-a,облачен / облачна,adjective,,,,nublado/-a,,,,,,3,general,A1,,,,general,true,1
+v0905,nuestro/-a,наш / наша / наше,determiner,,,,nuestro/-a,,,,,,4,general,A1,,,,general,true,1
+v0906,nuevo/-a,нов / нова,adjective,,,,nuevo/-a,,,,,,2,general,A1,,,,general,true,1
+v0907,número de teléfono,телефонен номер,noun,,common,,número de teléfono,,,,,,1,general,A1,,,,general,true,1
+v0908,numeroso/-a,многоброен / многобройна,adjective,,,,numeroso/-a,,,,,,2,general,A1,,,,general,true,1
+v0909,nunca,никога,adverb,,,,nunca,,,,,,4,general,A1,,,,general,true,1
+v0910,o,или,conjunction,,,,o,,,,,,1,general,A1,,,,general,true,1
+v0911,objeto,предмет,noun,,common,,objeto,,,,,,4,general,A1,,,,general,true,1
+v0912,octubre,октомври,noun,,common,,octubre,,,,,,8,general,A1,,,,general,true,1
+v0913,odiar,мразя,verb,,,,odiar,,,,,,6,general,A1,,,,general,true,1
+v0914,oeste,запад,noun,,common,,oeste,,,,,,3,general,A1,,,,general,true,1
+v0915,ojo,око,noun,,common,,ojo,,,,,,2,general,A1,,,,general,true,1
+v0916,ópera,опера,noun,,common,,ópera,,,,,,5,general,A1,,,,general,true,1
+v0917,ordenador,компютър,noun,,common,,ordenador,,,,,,1,general,A1,,,,general,true,1
+v0918,organización,организация,noun,,common,,organización,,,,,,8,general,A1,,,,general,true,1
+v0919,organizado/-a,организиран / организирана,adjective,,,,organizado/-a,,,,,,6,general,A1,,,,general,true,1
+v0920,organizar,организирам,verb,,,,organizar,,,,,,9,general,A1,,,,general,true,1
+v0921,otoño,есен,noun,,common,,otoño,,,,,,3,general,A1,,,,general,true,1
+v0922,otro/-a,друг / друга,determiner,,,,otro/-a,,,,,,0,general,A1,,,,general,true,1
+v0923,paciente,търпелив / търпелива,adjective,,,,paciente,,,,,,9,general,A1,,,,general,true,1
+v0924,padre,баща,noun,,common,,padre,,,,,,2,general,A1,,,,general,true,1
+v0925,paella,паеля,noun,,common,,paella,,,,,,2,general,A1,,,,general,true,1
+v0926,pagar,плащам,verb,,,,pagar,,,,,,7,general,A1,,,,general,true,1
+v0927,página web,уебстраница,noun,,common,,página web,,,,,,6,general,A1,,,,general,true,1
+v0928,país,държава,noun,,common,,país,,,,,,2,general,A1,,,,general,true,1
+v0929,paisaje,пейзаж,noun,,common,,paisaje,,,,,,8,general,A1,,,,general,true,1
+v0930,palabra,дума,noun,,common,,palabra,,,,,,1,general,A1,,,,general,true,1
+v0931,pan,хляб,noun,,common,,pan,,,,,,7,general,A1,,,,general,true,1
+v0932,pantalón,панталон,noun,,common,,pantalón,,,,,,4,general,A1,,,,general,true,1
+v0933,papelera,кошче за хартия,noun,,common,,papelera,,,,,,1,general,A1,,,,general,true,1
+v0934,para,за,preposition,,,,para,,,,,,1,general,A1,,,,general,true,1
+v0935,parada de autobús,автобусна спирка,noun,,common,,parada de autobús,,,,,,8,general,A1,,,,general,true,1
+v0936,pareja,партньор / партньорка; двойка,noun,,common,,pareja,,,,,,1,general,A1,,,,general,true,1
+v0937,París,Париж,proper noun,,,,París,,,,,,4,general,A1,,,,general,true,1
+v0938,parque,парк,noun,,common,,parque,,,,,,8,general,A1,,,,general,true,1
+v0939,partido,мач,noun,,common,,partido,,,,,,2,general,A1,,,,general,true,1
+v0940,pasaporte,паспорт,noun,,common,,pasaporte,,,,,,4,general,A1,,,,general,true,1
+v0941,pasar,прекарвам; минавам,verb,,,,pasar,,,,,,2,general,A1,,,,general,true,1
+v0942,pasarlo bien,прекарвам си добре,expression,,,,pasarlo bien,,,,,,9,general,A1,,,,general,true,1
+v0943,pasear,разхождам се,verb,,,,pasear,,,,,,2,general,A1,,,,general,true,1
+v0944,pasión,страст,noun,,common,,pasión,,,,,,5,general,A1,,,,general,true,1
+v0945,pasta,паста; макарони,noun,,common,,pasta,,,,,,7,general,A1,,,,general,true,1
+v0946,patata,картоф,noun,,common,,patata,,,,,,7,general,A1,,,,general,true,1
+v0947,patio,вътрешен двор,noun,,common,,patio,,,,,,8,general,A1,,,,general,true,1
+v0948,pedir,искам; поръчвам,verb,,,,pedir,,,,,,1,general,A1,,,,general,true,1
+v0949,película,филм,noun,,common,,película,,,,,,2,general,A1,,,,general,true,1
+v0950,peluquería,фризьорски салон,noun,,common,,peluquería,,,,,,6,general,A1,,,,general,true,1
+v0951,peor,по-лош; по-зле,adjective,,,,peor,,,,,,8,general,A1,,,,general,true,1
+v0952,pepino,краставица,noun,,common,,pepino,,,,,,7,general,A1,,,,general,true,1
+v0953,pequeño/-a,малък / малка,adjective,,,,pequeño/-a,,,,,,3,general,A1,,,,general,true,1
+v0954,perdón,извинявай; извинете,expression,,,,perdón,,,,,,8,general,A1,,,,general,true,1
+v0955,perdone,извинете,expression,,,,perdone,,,,,,7,general,A1,,,,general,true,1
+v0956,perezoso/-a,мързелив / мързелива,adjective,,,,perezoso/-a,,,,,,6,general,A1,,,,general,true,1
+v0957,perfecto/-a,перфектен / перфектна,adjective,,,,perfecto/-a,,,,,,4,general,A1,,,,general,true,1
+v0958,perfume,парфюм,noun,,common,,perfume,,,,,,6,general,A1,,,,general,true,1
+v0959,periódico,вестник,noun,,common,,periódico,,,,,,2,general,A1,,,,general,true,1
+v0960,pero,но,conjunction,,,,pero,,,,,,2,general,A1,,,,general,true,1
+v0961,perro/-a,куче,noun,,common,,perro/-a,,,,,,6,general,A1,,,,general,true,1
+v0962,persona,човек,noun,,common,,persona,,,,,,2,general,A1,,,,general,true,1
+v0963,Perú,Перу,proper noun,,,,Perú,,,,,,3,general,A1,,,,general,true,1
+v0964,peruano/-a,перуански; перуанец / перуанка,adjective,,,,peruano/-a,,,,,,3,general,A1,,,,general,true,1
+v0965,pescado,риба,noun,,common,,pescado,,,,,,7,general,A1,,,,general,true,1
+v0966,piano,пиано,noun,,common,,piano,,,,,,9,general,A1,,,,general,true,1
+v0967,piedra,камък,noun,,common,,piedra,,,,,,8,general,A1,,,,general,true,1
+v0968,piscina,басейн,noun,,common,,piscina,,,,,,8,general,A1,,,,general,true,1
+v0969,piso,апартамент,noun,,common,,piso,,,,,,9,general,A1,,,,general,true,1
+v0970,pizarra,дъска,noun,,common,,pizarra,,,,,,1,general,A1,,,,general,true,1
+v0971,pizza,пица,noun,,common,,pizza,,,,,,7,general,A1,,,,general,true,1
+v0972,planchar,гладя,verb,,,,planchar,,,,,,6,general,A1,,,,general,true,1
+v0973,planeta,планета,noun,,common,,planeta,,,,,,3,general,A1,,,,general,true,1
+v0974,plátano,банан,noun,,common,,plátano,,,,,,7,general,A1,,,,general,true,1
+v0975,plato,чиния; ястие,noun,,common,,plato,,,,,,2,general,A1,,,,general,true,1
+v0976,playa,плаж,noun,,common,,playa,,,,,,0,general,A1,,,,general,true,1
+v0977,plaza,площад,noun,,common,,plaza,,,,,,3,general,A1,,,,general,true,1
+v0978,plural,множествено число,noun,,common,,plural,,,,,,2,general,A1,,,,general,true,1
+v0979,poco/-a,малко,determiner,,,,poco/-a,,,,,,3,general,A1,,,,general,true,1
+v0980,poder,мога,verb,,,,poder,,,,,,0,general,A1,,,,general,true,1
+v0981,poema,стихотворение,noun,,common,,poema,,,,,,5,general,A1,,,,general,true,1
+v0982,policía,полицай / полицайка,noun,,common,,policía,,,,,,4,general,A1,,,,general,true,1
+v0983,política,политика,noun,,common,,política,,,,,,6,general,A1,,,,general,true,1
+v0984,pollo,пиле,noun,,common,,pollo,,,,,,7,general,A1,,,,general,true,1
+v0985,poner,слагам,verb,,,,poner,,,,,,4,general,A1,,,,general,true,1
+v0986,ponerse,обличам; слагам си,verb,,,,ponerse,,,,,,6,general,A1,,,,general,true,1
+v0987,popular,популярен / популярна,adjective,,,,popular,,,,,,3,general,A1,,,,general,true,1
+v0988,por,за; по; през,preposition,,,,por,,,,,,2,general,A1,,,,general,true,1
+v0989,por ejemplo,например,expression,,,,por ejemplo,,,,,,2,general,A1,,,,general,true,1
+v0990,por favor,моля,expression,,,,por favor,,,,,,0,general,A1,,,,general,true,1
+v0991,¿por qué?,защо?,expression,,,,¿por qué?,,,,,,6,general,A1,,,,general,true,1
+v0992,porque,защото,conjunction,,,,porque,,,,,,2,general,A1,,,,general,true,1
+v0993,portugués/-esa,португалски; португалец / португалка,adjective,,,,portugués/-esa,,,,,,2,general,A1,,,,general,true,1
+v0994,postal,пощенска картичка,noun,,common,,postal,,,,,,2,general,A1,,,,general,true,1
+v0995,postre,десерт,noun,,common,,postre,,,,,,7,general,A1,,,,general,true,1
+v0996,practicar,практикувам,verb,,,,practicar,,,,,,2,general,A1,,,,general,true,1
+v0997,precio,цена,noun,,common,,precio,,,,,,4,general,A1,,,,general,true,1
+v0998,precioso/-a,прекрасен / прекрасна,adjective,,,,precioso/-a,,,,,,3,general,A1,,,,general,true,1
+v0999,preferir,предпочитам,verb,,,,preferir,,,,,,4,general,A1,,,,general,true,1
+v1000,pregunta,въпрос,noun,,common,,pregunta,,,,,,1,general,A1,,,,general,true,1
+v1001,preguntar,питам,verb,,,,preguntar,,,,,,1,general,A1,,,,general,true,1
+v1002,preparar,приготвям,verb,,,,preparar,,,,,,6,general,A1,,,,general,true,1
+v1003,primavera,пролет,noun,,common,,primavera,,,,,,4,general,A1,,,,general,true,1
