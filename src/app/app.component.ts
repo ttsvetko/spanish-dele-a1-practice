@@ -36,7 +36,7 @@ export class AppComponent implements OnInit {
  get words(){return this.vocab.filter(v=>v[0]===this.current)}
  get questions(){if(this.selectedTest)return this.selectedTest.questions||[];return this.quiz.filter(q=>this.quizUnit===null||q.unit===this.quizUnit)}
  get activeQuestion(){return this.questions[this.qIndex]}
- get score(){return this.questions.filter((q,i)=>this.answers[i]===q.c).length}
+ get score(){return this.questions.filter((q:any,i:number)=>this.answers[i]===q.c).length}
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.route('flashcards')}}
