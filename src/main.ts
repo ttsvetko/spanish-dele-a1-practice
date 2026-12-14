@@ -3,7 +3,7 @@ import { provideAnimations } from '@angular/platform-browser/animations';
 import { provideRouter } from '@angular/router';
 import { AppComponent } from './app/app.component';
 
-declare global { interface Window { VOCAB: any[]; } }
+declare global { interface Window { VOCAB: any[]; VERBS: any[]; VERB_CONJUGATIONS: any[]; } }
 
 function parseCsv(text: string): string[][] {
   const rows: string[][] = [];
@@ -35,7 +35,25 @@ async function loadVocabulary(): Promise<void> {
   }).filter(row => Number.isInteger(row[0]));
 }
 
-loadVocabulary()
+async function loadVerbData(): Promise<void> {
+  const [verbsResponse, conjugationsResponse] = await Promise.all([
+    fetch('assets/data/verbs.csv'),
+    fetch('assets/data/verb_conjugations.csv')
+  ]);
+  if (!verbsResponse.ok || !conjugationsResponse.ok) {
+    throw new Error('Данните за глаголите не можаха да се заредят.');
+  }
+  const parseObjects = async (response: Response) => {
+    const rows = parseCsv(await response.text());
+    const headers = rows.shift() || [];
+    return rows.map(row => Object.fromEntries(headers.map((header, i) => [header, row[i] || ''])));
+  };
+  [window.VERBS, window.VERB_CONJUGATIONS] = await Promise.all([
+    parseObjects(verbsResponse), parseObjects(conjugationsResponse)
+  ]);
+}
+
+Promise.all([loadVocabulary(), loadVerbData()])
   .then(() => bootstrapApplication(AppComponent, {
     providers: [provideRouter([{ path: '**', component: AppComponent }]), provideAnimations()]
   }))
