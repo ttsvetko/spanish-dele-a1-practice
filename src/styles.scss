@@ -945,12 +945,6 @@ footer {
   }
 }
 
-.topic-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.content .topic-link{min-height:42px;justify-content:flex-start;padding-inline:12px 14px;border-radius:999px;border-color:rgba(181,31,43,.28);background:#fffaf0;color:#78151d;text-align:left;white-space:normal;line-height:1.35}
-.content .topic-link:hover{border-color:#b51f2b;background:#ffe8a3}
-.topic-number{display:inline-grid;place-items:center;width:23px;height:23px;margin-inline-end:7px;flex:0 0 23px;border-radius:50%;background:#c51f2d;color:#fffaf0;font-size:.72rem;font-weight:800}
-.topic-link mat-icon{width:18px;height:18px;margin-inline-start:7px;font-size:18px}
-.content mat-expansion-panel[id^='grammar-']{scroll-margin-top:86px}
 
 
 /* Header rework: Spanish-inspired feria night gradient */

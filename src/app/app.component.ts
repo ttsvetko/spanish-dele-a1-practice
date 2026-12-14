@@ -23,7 +23,7 @@ declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENE
 })
 export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[];
- view='home'; current=0; expandedGrammar=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
+ view='home'; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
  completed:number[]=[]; learned:string[]=[]; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar){}
@@ -42,23 +42,6 @@ export class AppComponent implements OnInit {
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
  open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.route('flashcards')}}
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
- openTopic(topic:string){
-  const grammar=this.currentUnit.grammar||[];
-  const key=topic.toLocaleLowerCase();
-  let index=0;
-  let best=0;
-  grammar.forEach((g:any,i:number)=>{
-   const title=(g.t||'').toLocaleLowerCase();
-   const body=(g.bg||'').toLocaleLowerCase();
-   const parts=key.split(' ');
-   let score=0;
-   parts.forEach((word:string)=>{if(word.length>3&&(title.includes(word)||body.includes(word)))score++;});
-   if(score>best){best=score;index=i;}
-  });
-  this.expandedGrammar=index;
-  setTimeout(function(){const panel=document.getElementById('grammar-'+index);if(panel)panel.scrollIntoView({behavior:'smooth',block:'start'});},100);
- }
-
  markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.route(unit===null?'flashcards':'flashcards/'+unit)}
  private shuffle(){this.deck=this.vocab.filter(v=>this.cardUnit===null||v[0]===this.cardUnit).slice().sort(()=>Math.random()-.5)}
