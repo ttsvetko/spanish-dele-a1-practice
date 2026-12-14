@@ -1414,3 +1414,69 @@ footer {
     max-height: calc(100vh - 16px);
   }
 }
+
+
+
+/* Vocabulary grammar details and deep-linked word entries */
+.vocab-link {
+  width: 100%;
+  border: 1px solid #f0dfb0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.vocab-main { display: grid; gap: 4px; min-width: 0; }
+.vocab-main small, .word-type {
+  color: #8a7465;
+  font-size: .75rem;
+  font-weight: 500;
+}
+.vocab-link:hover { background: #ffe9a6; }
+.word-detail-card {
+  border-top: 5px solid var(--esp-gold) !important;
+  border-radius: 20px !important;
+}
+.word-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-end: 18px;
+}
+.word-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-block: 14px;
+}
+.word-facts > div {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  border: 1px solid #f0dfb0;
+  border-radius: 12px;
+  background: #fff8e7;
+}
+.word-facts small { color: #8a7465; }
+.word-facts b { color: #68171d; overflow-wrap: anywhere; }
+.grammar-note {
+  padding: 12px 15px;
+  border-inline-start: 4px solid var(--esp-gold);
+  border-radius: 0 10px 10px 0;
+  background: #fff8e7;
+  line-height: 1.65;
+}
+.word-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-start: 24px;
+}
+.flashcard-detail-link {
+  display: flex;
+  justify-content: center;
+  margin-block: -12px 14px;
+}
+@media (max-width: 600px) {
+  .word-detail-actions { display: grid; }
+  .word-detail-actions button { width: 100%; }
+}
