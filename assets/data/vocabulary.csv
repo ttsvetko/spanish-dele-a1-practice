@@ -1297,3 +1297,105 @@ v1296,chaqueta,яке,noun,,common,,chaqueta,,,,,,4,general,A1,,,,general,true,1
 v1297,chatear,чатя,verb,,,,chatear,,,,,,2,general,A1,,,,general,true,1
 v1298,ciudadano/-a,гражданин / гражданка,noun,,common,,ciudadano/-a,,,,,,8,general,A1,,,,general,true,1
 v1299,clases particulares,частни уроци,noun,,common,,clases particulares,,,,,,2,general,A1,,,,general,true,1
+v1300,comer,ям,verb,,,,comer,,,,,,6,general,A1,,,,general,true,1
+v1301,comida,храна; ястие,noun,,common,,comida,,,,,,1,general,A1,,,,general,true,1
+v1302,cómo,как,adverb,,,,cómo,,,,,,1,general,A1,,,,general,true,1
+v1303,¿cómo estás?,как си?,expression,,,,¿cómo estás?,,,,,,0,general,A1,,,,general,true,1
+v1304,¿cómo te llamas?,как се казваш?,expression,,,,¿cómo te llamas?,,,,,,0,general,A1,,,,general,true,1
+v1305,compañero/-a,съученик / съученичка; колега,noun,,common,,compañero/-a,,,,,,1,general,A1,,,,general,true,1
+v1306,comprar,купувам,verb,,,,comprar,,,,,,2,general,A1,,,,general,true,1
+v1307,compras,пазаруване,noun,,common,,compras,,,,,,2,general,A1,,,,general,true,1
+v1308,común,общ / обща,adjective,,,,común,,,,,,3,general,A1,,,,general,true,1
+v1309,con,с,preposition,,,,con,,,,,,0,general,A1,,,,general,true,1
+v1310,conocer,познавам,verb,,,,conocer,,,,,,2,general,A1,,,,general,true,1
+v1311,consejo,съвет,noun,,common,,consejo,,,,,,5,general,A1,,,,general,true,1
+v1312,contar,разказвам; броя,verb,,,,contar,,,,,,5,general,A1,,,,general,true,1
+v1313,contento/-a,доволен / доволна,adjective,,,,contento/-a,,,,,,2,general,A1,,,,general,true,1
+v1314,contestar,отговарям,verb,,,,contestar,,,,,,1,general,A1,,,,general,true,1
+v1315,copa,чаша (за вино),noun,,common,,copa,,,,,,7,general,A1,,,,general,true,1
+v1316,corazón,сърце,noun,,common,,corazón,,,,,,9,general,A1,,,,general,true,1
+v1317,correcto/-a,правилен / правилна,adjective,,,,correcto/-a,,,,,,1,general,A1,,,,general,true,1
+v1318,correr,тичам,verb,,,,correr,,,,,,9,general,A1,,,,general,true,1
+v1319,corto/-a,къс / къса,adjective,,,,corto/-a,,,,,,3,general,A1,,,,general,true,1
+v1320,cosa,нещо; вещ,noun,,common,,cosa,,,,,,2,general,A1,,,,general,true,1
+v1321,costar,струвам,verb,,,,costar,,,,,,4,general,A1,,,,general,true,1
+v1322,creer,вярвам; мисля,verb,,,,creer,,,,,,5,general,A1,,,,general,true,1
+v1323,cuál,кой / коя / кое,pronoun,,,,cuál,,,,,,1,general,A1,,,,general,true,1
+v1324,¿cuál es tu…?,кой е твоят…?,expression,,,,¿cuál es tu…?,,,,,,1,general,A1,,,,general,true,1
+v1325,cuándo,кога,adverb,,,,cuándo,,,,,,1,general,A1,,,,general,true,1
+v1326,cuánto/-a,колко,determiner,,,,cuánto/-a,,,,,,1,general,A1,,,,general,true,1
+v1327,cuántos/-as,колко (мн.ч.),determiner,,,,cuántos/-as,,,,,,1,general,A1,,,,general,true,1
+v1328,cuarto,четвърти,numeral,,,,cuarto,,,,,,3,general,A1,,,,general,true,1
+v1329,cuarto de baño,баня,noun,,common,,cuarto de baño,,,,,,6,general,A1,,,,general,true,1
+v1330,cuchara,лъжица,noun,,common,,cuchara,,,,,,7,general,A1,,,,general,true,1
+v1331,cuchillo,нож,noun,,common,,cuchillo,,,,,,7,general,A1,,,,general,true,1
+v1332,cuenta,сметка,noun,,common,,cuenta,,,,,,7,general,A1,,,,general,true,1
+v1333,cuerpo,тяло,noun,,common,,cuerpo,,,,,,6,general,A1,,,,general,true,1
+v1334,cumpleaños,рожден ден,noun,,common,,cumpleaños,,,,,,5,general,A1,,,,general,true,1
+v1335,dar,давам,verb,,,,dar,,,,,,2,general,A1,,,,general,true,1
+v1336,de,от; на,preposition,,,,de,,,,,,0,general,A1,,,,general,true,1
+v1337,de nada,няма защо,expression,,,,de nada,,,,,,0,general,A1,,,,general,true,1
+v1338,debajo de,под,preposition,,,,debajo de,,,,,,8,general,A1,,,,general,true,1
+v1339,decir,казвам,verb,,,,decir,,,,,,2,general,A1,,,,general,true,1
+v1340,deporte,спорт,noun,,common,,deporte,,,,,,2,general,A1,,,,general,true,1
+v1341,desayuno,закуска,noun,,common,,desayuno,,,,,,7,general,A1,,,,general,true,1
+v1342,describir,описвам,verb,,,,describir,,,,,,1,general,A1,,,,general,true,1
+v1343,descripción,описание,noun,,common,,descripción,,,,,,1,general,A1,,,,general,true,1
+v1344,desde,от,preposition,,,,desde,,,,,,4,general,A1,,,,general,true,1
+v1345,después,след това,adverb,,,,después,,,,,,2,general,A1,,,,general,true,1
+v1346,después de,след,preposition,,,,después de,,,,,,6,general,A1,,,,general,true,1
+v1347,día,ден,noun,,common,,día,,,,,,1,general,A1,,,,general,true,1
+v1348,diciembre,декември,noun,,common,,diciembre,,,,,,5,general,A1,,,,general,true,1
+v1349,diferente,различен / различна,adjective,,,,diferente,,,,,,2,general,A1,,,,general,true,1
+v1350,difícil,труден / трудна,adjective,,,,difícil,,,,,,2,general,A1,,,,general,true,1
+v1351,dinero,пари,noun,,common,,dinero,,,,,,4,general,A1,,,,general,true,1
+v1352,director/a,директор / директорка,noun,,common,,director/a,,,,,,1,general,A1,,,,general,true,1
+v1353,disculpa,извинявай,expression,,,,disculpa,,,,,,0,general,A1,,,,general,true,1
+v1354,disculpe,извинете,expression,,,,disculpe,,,,,,0,general,A1,,,,general,true,1
+v1355,divertido/-a,забавен / забавна,adjective,,,,divertido/-a,,,,,,5,general,A1,,,,general,true,1
+v1356,domingo,неделя,noun,,common,,domingo,,,,,,6,general,A1,,,,general,true,1
+v1357,dónde,къде,adverb,,,,dónde,,,,,,1,general,A1,,,,general,true,1
+v1358,¿dónde está…?,къде е…?,expression,,,,¿dónde está…?,,,,,,1,general,A1,,,,general,true,1
+v1359,dormir,спя,verb,,,,dormir,,,,,,6,general,A1,,,,general,true,1
+v1360,ducha,душ,noun,,common,,ducha,,,,,,6,general,A1,,,,general,true,1
+v1361,durante,по време на,preposition,,,,durante,,,,,,6,general,A1,,,,general,true,1
+v1362,economía,икономика,noun,,common,,economía,,,,,,3,general,A1,,,,general,true,1
+v1363,edad,възраст,noun,,common,,edad,,,,,,1,general,A1,,,,general,true,1
+v1364,edificio,сграда,noun,,common,,edificio,,,,,,8,general,A1,,,,general,true,1
+v1365,educación,образование,noun,,common,,educación,,,,,,8,general,A1,,,,general,true,1
+v1366,ejemplo,пример,noun,,common,,ejemplo,,,,,,2,general,A1,,,,general,true,1
+v1367,el,определителен член за м.р.,article,,,,el,,,,,,1,general,A1,,,,general,true,1
+v1368,ella,тя,pronoun,,,,ella,,,,,,1,general,A1,,,,general,true,1
+v1369,ellos/-as,те,pronoun,,,,ellos/-as,,,,,,2,general,A1,,,,general,true,1
+v1370,empezar,започвам,verb,,,,empezar,,,,,,6,general,A1,,,,general,true,1
+v1371,empresa,фирма,noun,,common,,empresa,,,,,,4,general,A1,,,,general,true,1
+v1372,en,в; на,preposition,,,,en,,,,,,0,general,A1,,,,general,true,1
+v1373,encantar,обожавам,verb,,,,encantar,,,,,,5,general,A1,,,,general,true,1
+v1374,encima de,върху,preposition,,,,encima de,,,,,,8,general,A1,,,,general,true,1
+v1375,encontrar,намирам,verb,,,,encontrar,,,,,,3,general,A1,,,,general,true,1
+v1376,enero,януари,noun,,common,,enero,,,,,,5,general,A1,,,,general,true,1
+v1377,enfermo/-a,болен / болна,adjective,,,,enfermo/-a,,,,,,6,general,A1,,,,general,true,1
+v1378,entender,разбирам,verb,,,,entender,,,,,,2,general,A1,,,,general,true,1
+v1379,entonces,тогава,adverb,,,,entonces,,,,,,2,general,A1,,,,general,true,1
+v1380,entrada,вход; билет,noun,,common,,entrada,,,,,,5,general,A1,,,,general,true,1
+v1381,entre,между,preposition,,,,entre,,,,,,8,general,A1,,,,general,true,1
+v1382,es,е,verb,,,,es,,,,,,1,general,A1,,,,general,true,1
+v1383,escuchar,слушам,verb,,,,escuchar,,,,,,1,general,A1,,,,general,true,1
+v1384,español/-a,испански; испанец / испанка,adjective,,,,español/-a,,,,,,1,general,A1,,,,general,true,1
+v1385,España,Испания,proper noun,,,,España,,,,,,1,general,A1,,,,general,true,1
+v1386,estar,съм; намирам се,verb,,,,estar,,,,,,1,general,A1,,,,general,true,1
+v1387,este/-a,този / тази,determiner,,,,este/-a,,,,,,1,general,A1,,,,general,true,1
+v1388,estudiar,уча,verb,,,,estudiar,,,,,,1,general,A1,,,,general,true,1
+v1389,estudio,учене; студио,noun,,common,,estudio,,,,,,1,general,A1,,,,general,true,1
+v1390,exactamente,точно,adverb,,,,exactamente,,,,,,1,general,A1,,,,general,true,1
+v1391,examen,изпит,noun,,common,,examen,,,,,,2,general,A1,,,,general,true,1
+v1392,fácil,лесен / лесна,adjective,,,,fácil,,,,,,2,general,A1,,,,general,true,1
+v1393,feliz,щастлив / щастлива,adjective,,,,feliz,,,,,,5,general,A1,,,,general,true,1
+v1394,forma,форма; начин,noun,,common,,forma,,,,,,2,general,A1,,,,general,true,1
+v1395,ir,отивам,verb,,,,ir,,,,,,0,general,A1,,,,general,true,1
+v1396,médico/-a,лекар / лекарка,noun,,common,,médico/-a,,,,,,1,general,A1,,,,general,true,1
+v1397,número,номер,noun,,common,,número,,,,,,1,general,A1,,,,general,true,1
+v1398,papel,хартия,noun,,common,,papel,,,,,,1,general,A1,,,,general,true,1
+v1399,¿quién?,кой?,pronoun,,,,¿quién?,,,,,,5,general,A1,,,,general,true,1
+v1400,rápido/-a,бърз / бърза,adjective,,,,rápido/-a,,,,,,3,general,A1,,,,general,true,1
+v1401,recibir,получавам,verb,,,,recibir,,,,,,4,general,A1,,,,general,true,1
