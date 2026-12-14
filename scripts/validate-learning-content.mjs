@@ -30,7 +30,7 @@ const readContent = (relativePath, prefix) => {
     fail('Невалиден път: ' + relativePath);
   }
   const absolute = resolve(root, relativePath);
-  if (relative(absolute, root).startsWith('..' + sep)) fail('Път извън проекта: ' + relativePath);
+  if (relative(root, absolute).startsWith('..' + sep)) fail('Път извън проекта: ' + relativePath);
   return readFileSync(absolute, 'utf8');
 };
 
