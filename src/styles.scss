@@ -1118,5 +1118,17 @@ footer {
   .topbar .brand { font-size: 1.12rem; }
 }
 
-.topic-list { margin: 12px 0 0; padding-inline-start: 24px; }
-.topic-list li { padding: 4px 0; }
+
+/* Lesson topics displayed as non-interactive Material chips */
+.topic-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.topic-chips .mat-mdc-chip {
+  --mdc-chip-elevated-container-color: #fff0b8;
+  --mdc-chip-label-text-color: #68171d;
+  border: 1px solid rgba(197, 31, 45, .16);
+  font-weight: 500;
+}
