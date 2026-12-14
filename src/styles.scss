@@ -82,7 +82,14 @@ body {
 }
 
 .workspace {
-  min-height: calc(100vh - 64px);
+  height: calc(100dvh - 68px);
+  min-height: 0;
+}
+.workspace > mat-sidenav-content {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .sidebar {
@@ -372,7 +379,8 @@ body {
 .brand > span { color: #ffd166; }
 .toolbar-sub { opacity: .88; }
 
-.workspace { background: transparent; }
+.workspace { background: transparent; height: calc(100dvh - 68px); min-height: 0; }
+.workspace > mat-sidenav-content { height: 100%; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
 .sidebar {
   padding: 12px 10px;
   background: color-mix(in srgb, var(--mat-sys-surface-container-low) 94%, var(--mat-sys-primary-container));
@@ -1401,8 +1409,9 @@ footer {
   top: 16px;
   align-self: start;
   height: fit-content;
-  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 100px);
   overflow-y: auto;
+  overscroll-behavior: contain;
   z-index: 5;
 }
 @media (max-width: 600px) {
@@ -1411,7 +1420,7 @@ footer {
   }
   .alphabet-rail {
     top: 8px;
-    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 84px);
   }
 }
 
