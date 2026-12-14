@@ -34,7 +34,7 @@
         { "id": "a", "text": "soy" },
         { "id": "b", "text": "eres" },
         { "id": "c", "text": "somos" },
-        { "id": "d", "text": "teneis" }
+        { "id": "d", "text": "tenéis" }
       ],
       "correctOptionIds": ["a", "b", "c"],
       "feedback": "Soy, eres и somos са форми на ser; tenéis е форма на tener."
