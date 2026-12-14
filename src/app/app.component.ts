@@ -63,8 +63,18 @@ getWordType(word:any){
 getWordShortMeta(word:any){
   const pos=word?.[6];const gender=word?.[8];const article=word?.[9];
   if(pos==='noun')return [gender==='masculine'?'м.р.':gender==='feminine'?'ж.р.':gender==='common'?'общ род':null,article].filter(Boolean).join(' · ');
-  if(pos==='verb'){const v=this.verbs.find((x:any)=>x.id===word?.[3]);return v?[v.verb_group,v.stem_change].filter(Boolean).join(' · '):'инфинитив';}
+  if(pos==='verb'){const v=this.verbs.find((x:any)=>x.id===word?.[3]);return v?[v.verb_group,this.getStemChangeShortLabel(v.stem_change)].filter(Boolean).join(' · '):'инфинитив';}
   return pos==='adjective'?'съгласуване по род и число':'';
+}
+getConjugationTypeLabel(type:string){
+  return type==='regular'?'Редовен':type==='stem_changing'?'С промяна на гласната в основата':type==='irregular'?'Неправилен':'Не е посочен';
+}
+getStemChangeShortLabel(change:string){
+  return change?('промяна '+change):'';
+}
+getStemChangeDescription(change:string){
+  if(!change)return 'Не е посочена промяна в CSV.';
+  return 'При спрежението гласната в основата се променя: '+change+'.';
 }
 get dictionaryEntries(){
   const q=this.dictionaryQuery.trim().toLocaleLowerCase('bg');
