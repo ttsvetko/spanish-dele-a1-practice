@@ -74,6 +74,11 @@ export class LearningTestPlayerComponent implements OnInit {
     this.answers[questionId] = order;
   }
 
+  orderingText(questionId: string, itemId: string): string {
+    const question = this.getQuestion(questionId);
+    return question?.type === 'ordering' ? question.items.find(item => item.id === itemId)?.text || '' : '';
+  }
+
   orderedItems(questionId: string): string[] {
     const question = this.getQuestion(questionId);
     if (!question || question.type !== 'ordering') return [];
