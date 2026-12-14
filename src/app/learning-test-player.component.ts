@@ -48,7 +48,7 @@ export class LearningTestPlayerComponent implements OnInit {
     this.answers[questionId] = { ...(this.answers[questionId] || {}), [blankId]: value };
   }
 
-  fillPrompt(text: string): string { return text.replace(/\\{\\{[^}]+\\}\\}/g, '_____'); }
+  fillPrompt(text: string): string { return text.replace(/\{\{[^}]+\}\}/g, '_____'); }
 
   matchingOptions(questionId: string): string[] {
     const question = this.getQuestion(questionId);
@@ -112,9 +112,9 @@ export class LearningTestPlayerComponent implements OnInit {
         const normalize = (value: string) => {
           let result = value;
           if (!question.normalization?.caseSensitive) result = result.toLocaleLowerCase('es');
-          if (question.normalization?.accentSensitive === false) result = result.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+          if (question.normalization?.accentSensitive === false) result = result.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
           if (question.normalization?.trimWhitespace !== false) result = result.trim();
-          if (question.normalization?.ignoreRepeatedWhitespace) result = result.replace(/\\s+/g, ' ');
+          if (question.normalization?.ignoreRepeatedWhitespace) result = result.replace(/\s+/g, ' ');
           if (question.normalization?.ignoreFinalPunctuation) result = result.replace(/[.!?¿¡]+$/, '');
           return result;
         };
