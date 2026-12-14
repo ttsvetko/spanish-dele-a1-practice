@@ -520,7 +520,7 @@ v0523,Nueva York,Ню Йорк,noun,,,,Nueva York,,,,,,9,general,A1,,,,general,t
 v0524,par,двойка,noun,,,,par,,,,,,9,general,A1,,,,general,true,15
 v0525,participar,участвам,verb,,,,participar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0526,participio,причастие,noun,,,,participio,,,,,,9,general,A1,,,,general,true,15
-v0527,ocurrido,случил се / случила се,noun,,,,ocurrido,,,,,,9,general,A1,,,,general,true,15
+v0527,ocurrido,случил се / случила се,adjective,,,,ocurrido,,,,,,9,general,A1,,,,general,true,15
 v0528,pasarlo bien,прекарвам си добре,verb,,,,pasarlo bien,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0529,oportunidad,възможност,noun,,feminine,la,oportunidad,oportunidads,,,,,9,general,A1,,,,general,true,15
 v0530,optimista,оптимист,noun,,,,optimista,,,,,,9,general,A1,,,,general,true,15
@@ -558,7 +558,7 @@ v0561,sentirse bien,чувствам се добре,verb,,,,sentirse bien,,,,,"
 v0562,tan solo,само,expression,,,,tan solo,,,,,,9,general,A1,,,,general,true,15
 v0563,te quiero,обичам те,expression,,,,te quiero,,,,,,9,general,A1,,,,general,true,15
 v0564,sierra,планинска верига,noun,,feminine,la,sierra,sierras,,,,,9,general,A1,,,,general,true,15
-v0565,sin,без,noun,,,,sin,,,,,,9,general,A1,,,,general,true,15
+v0565,sin,без,preposition,,,,sin,,,,,,9,general,A1,,,,general,true,15
 v0566,sin duda,без съмнение,expression,,,,sin duda,,,,,,9,general,A1,,,,general,true,15
 v0567,sin embargo,обаче,expression,,,,sin embargo,,,,,,9,general,A1,,,,general,true,15
 v0568,terminación,окончание,noun,,feminine,la,terminación,terminacións,,,,,9,general,A1,,,,general,true,15
@@ -566,7 +566,7 @@ v0569,terminar,завършвам,verb,,,,terminar,,,,,"Инфинитив. В �
 v0570,sonrisa,усмивка,noun,,feminine,la,sonrisa,sonrisas,,,,,9,general,A1,,,,general,true,15
 v0571,sorpresa,изненада,noun,,feminine,la,sorpresa,sorpresas,,,,,9,general,A1,,,,general,true,15
 v0572,suerte,късмет,noun,,feminine,la,suerte,suertes,,,,,9,general,A1,,,,general,true,15
-v0573,totalmente,напълно,noun,,,,totalmente,,,,,,9,general,A1,,,,general,true,15
+v0573,totalmente,напълно,adverb,,,,totalmente,,,,,,9,general,A1,,,,general,true,15
 v0574,viajado,пътувал / пътувала,noun,,,,viajado,,,,,,9,general,A1,,,,general,true,15
 v0575,trompeta,тромпет,noun,,feminine,la,trompeta,trompetas,,,,,9,general,A1,,,,general,true,15
 v0576,último/-a,последен / последна,adjective,,,,último,,,,,,9,general,A1,,,,general,true,15
