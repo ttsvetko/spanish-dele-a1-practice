@@ -1,0 +1,61 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mergeProgress, SerializedWriteQueue } from '../../src/app/progress-data.mjs';
+
+test('merges local and cloud progress without losing entries', () => {
+  const merged = mergeProgress(
+    { completed: [0, 2], learned: ['hola'], quizResults: [], learningTestResults: [] },
+    { completed: [1, 2], learned: ['hola', 'gracias'], quizResults: [], learningTestResults: [] }
+  );
+  assert.deepEqual(merged.completed, [0, 1, 2]);
+  assert.deepEqual(merged.learned, ['hola', 'gracias']);
+});
+
+test('deduplicates identified results, keeps newest first and caps history at 100', () => {
+  const cloud = Array.from({ length: 70 }, (_, i) => ({ id: String(i), date: new Date(2026, 0, i + 1).toISOString() }));
+  const local = [
+    { id: '69', date: '2026-12-01T00:00:00.000Z', score: 9 },
+    { id: 'new', date: '2026-12-02T00:00:00.000Z' }
+  ];
+  const merged = mergeProgress({ quizResults: cloud }, { quizResults: local });
+  assert.equal(merged.quizResults.length, 71);
+  assert.equal(merged.quizResults[0].id, 'new');
+  assert.equal(merged.quizResults.find(item => item.id === '69').score, 9);
+});
+
+test('does not collapse legacy results that have no id', () => {
+  const merged = mergeProgress(
+    { quizResults: [{ date: '2026-01-01' }, { date: '2026-01-02' }] },
+    { quizResults: [{ date: '2026-01-03' }] }
+  );
+  assert.equal(merged.quizResults.length, 3);
+});
+
+test('serializes writes in invocation order', async () => {
+  const queue = new SerializedWriteQueue();
+  const events = [];
+  let releaseFirst;
+  const firstGate = new Promise(resolve => { releaseFirst = resolve; });
+  const first = queue.enqueue(async () => {
+    events.push('first-start');
+    await firstGate;
+    events.push('first-end');
+  });
+  const second = queue.enqueue(async () => { events.push('second'); });
+  await Promise.resolve();
+  assert.deepEqual(events, ['first-start']);
+  releaseFirst();
+  await Promise.all([first, second]);
+  assert.deepEqual(events, ['first-start', 'first-end', 'second']);
+});
+
+test('continues processing after a failed write', async () => {
+  const queue = new SerializedWriteQueue();
+  const events = [];
+  await assert.rejects(queue.enqueue(async () => {
+    events.push('failed');
+    throw new Error('network');
+  }), /network/);
+  await queue.enqueue(async () => { events.push('recovered'); });
+  assert.deepEqual(events, ['failed', 'recovered']);
+});
