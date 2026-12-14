@@ -5,7 +5,7 @@ A Bulgarian-language study companion for Castilian Spanish A1, organized around 
 ## Current features
 - Bulgarian explanations and beginner-friendly Spanish explanations for grammar topics
 - Conjugation tables, Spanish examples and Bulgarian translations
-- Unit navigation, 15-question mixed practice quiz, vocabulary flashcards
+- Unit navigation, unit-specific practice quizzes plus a cumulative A1 test, vocabulary flashcards grouped by unit
 - Local progress tracking in the browser
 
 ## Course alignment
@@ -14,7 +14,7 @@ The lesson sequence follows the unit headings and grammar/communication sections
 - Unit 1–2: personal information, regular present-tense forms, gender and articles, motives with por/para/porque, and querer + infinitive
 - Unit 3–8: hay/estar, muy/mucho, interrogatives, superlative, demonstratives, tener que, ir/preferir, gustar, possessives, frequency, reflexive verbs, direct object pronouns, restaurant language, place expressions, quantifiers and directions
 
-Vocabulary and exercise coverage is still being built out; the current flashcard deck is a starter set, not yet a complete transcription of every unit's lexicon.
+The flashcard collection is now grouped by unit and follows the textbook's visible LÉXICO sections (Units 0–8). It is a curated study selection, not a word-for-word transcription of every item or exercise in the book. Each unit has a short unit-specific quiz; a cumulative quiz is also available.
 
 ## Repository structure
 - `index.html` — page shell and asset references
