@@ -433,7 +433,7 @@ v0443,capacidad,способност,noun,,feminine,la,capacidad,capacidads,,,,,
 v0444,carné,документ; удостоверение,noun,,masculine,el,carné,carnés,,,,,9,general,A1,,,,general,true,15
 v0445,cada vez más,все повече,expression,,,,cada vez más,,,,,,9,general,A1,,,,general,true,15
 v0446,cambiar,променям,verb,,,,cambiar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
-v0447,cerca de,около,expression,,,,cerca de,,,,,,9,general,A1,,,,general,true,15
+v0447,cerca de,около,expression,,,,cerca de,,,,,"Използва се за близост спрямо отправна точка: cerca de la estación. Когато назоваваме отправната точка, използваме de.",9,general,A1,La farmacia está cerca de mi casa.,Аптеката е близо до дома ми.,,general,true,15
 v0448,campo,селска местност; провинция,noun,,masculine,el,campo,campos,,,,,9,general,A1,,,,general,true,15
 v0449,candidato/-a,кандидат,adjective,,,,candidato,,,,,,9,general,A1,,,,general,true,15
 v0450,cansado/-a,уморен / уморена,adjective,,,,cansado,,,,,Често се употребява със estar за физическо или психическо състояние: estar cansado/a = уморен/а съм.,9,general,A1,Estoy cansado/a.,Уморен/а съм.,,general,true,15
@@ -481,7 +481,7 @@ v0491,flor,цвете,noun,,feminine,la,flor,flors,,,,,9,general,A1,,,,general,t
 v0492,formar,оформям; създавам; образувам; формирам,verb,,,,formar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0493,haber,имам (спомагателен глагол); има; спомагателен глагол haber,verb,,,,haber,,,,,"Глаголът haber има спомагателна употреба и безлична употреба. В безличната употреба формите hay, había и др. изразяват съществуване. В сегашно време hay не се променя според броя: hay un banco / hay varias playas. Внимавай: в безличната употреба не се използва множествено число от типа *habían coches* или *hubieron cambios*.",9,general,A1,,,,general,true,15
 v0494,habilidad,умение,noun,,feminine,la,habilidad,habilidads,,,,,9,general,A1,,,,general,true,15
-v0495,fuera,навън,expression,,,,fuera,,,,,,9,general,A1,,,,general,true,15
+v0495,fuera,навън,expression,,,,fuera,,,,,"Означава „навън“. Когато посочваме извън какво е нещо, използваме fuera de: fuera del edificio.",9,general,A1,El otro pato está fuera del estanque.,Другата патица е извън езерото.,,general,true,15
 v0496,iniciativa,инициатива,noun,,feminine,la,iniciativa,iniciativas,,,,,9,general,A1,,,,general,true,15
 v0497,interesarse por,интересувам се от,verb,,,,interesarse por,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0498,inversor/-a,инвеститор / инвеститорка,adjective,,,,inversor,,,,,,9,general,A1,,,,general,true,15
@@ -1105,7 +1105,7 @@ v1238,agua con gas,газирана вода,noun,,common,,agua con gas,,,,,,7,g
 v1239,aguacate,авокадо,noun,,common,,aguacate,,,,,,7,general,A1,,,,general,true,1
 v1240,ahora mismo,точно сега,expression,,,,ahora mismo,,,,,,7,general,A1,,,,general,true,1
 v1241,al final,накрая,expression,,,,al final,,,,,,4,general,A1,,,,general,true,1
-v1242,al lado de,до; до самия,preposition,,,,al lado de,,,,,,8,general,A1,,,,general,true,1
+v1242,al lado de,до; до самия,preposition,,,,al lado de,,,,,"Използва се за посочване на местоположение спрямо друг обект. Когато назоваваме отправната точка, използваме de: al lado de la mesa. de + el се съкращава до del.",8,general,A1,El coche está al lado del autobús.,Колата е до автобуса.,,general,true,1
 v1243,al menos,поне,expression,,,,al menos,,,,,,6,general,A1,,,,general,true,1
 v1245,alimentación,хранене; хранителен режим,noun,,common,,alimentación,,,,,,6,general,A1,,,,general,true,1
 v1246,almuerzo,обяд,noun,,common,,almuerzo,,,,,,7,general,A1,,,,general,true,1
@@ -1114,7 +1114,7 @@ v1249,alquiler,наем,noun,,common,,alquiler,,,,,,8,general,A1,,,,general,true
 v1250,amistad,приятелство,noun,,common,,amistad,,,,,,2,general,A1,,,,general,true,1
 v1251,amor,любов,noun,,common,,amor,,,,,,1,general,A1,,,,general,true,1
 v1252,anchoa,аншоа,noun,,common,,anchoa,,,,,,7,general,A1,,,,general,true,1
-v1253,antes de,преди,preposition,,,,antes de,,,,,,6,general,A1,,,,general,true,1
+v1253,antes de,преди,preposition,,,,antes de,,,,,За пространствена последователност означава „преди“: antes de la plaza. Може да се използва и за време.,6,general,A1,El museo está antes de la plaza.,Музеят е преди площада.,,general,true,1
 v1254,antiguo/-a,стар / стара; древен / древна,adjective,,,,antiguo/-a,,,,,,3,general,A1,,,,general,true,1
 v1256,aproximadamente,приблизително,adverb,,,,aproximadamente,,,,,,5,general,A1,,,,general,true,1
 v1257,arena,пясък,noun,,common,,arena,,,,,,3,general,A1,,,,general,true,1
@@ -1189,7 +1189,7 @@ v1334,cumpleaños,рожден ден,noun,,common,,cumpleaños,,,,,,5,general,A
 v1335,dar,давам,verb,,,,dar,,,,,,2,general,A1,,,,general,true,1
 v1336,de,от; на,preposition,,,,de,,,,,,0,general,A1,,,,general,true,1
 v1337,de nada,няма защо,expression,,,,de nada,,,,,,0,general,A1,,,,general,true,1
-v1338,debajo de,под,preposition,,,,debajo de,,,,,,8,general,A1,,,,general,true,1
+v1338,debajo de,под,preposition,,,,debajo de,,,,,"Използва се за положение под друг обект. de се запазва, когато назоваваме отправната точка: debajo de la mesa; de + el = del.",8,general,A1,Las gafas están debajo de los libros.,Оч릴ата са под книгите.,,general,true,1
 v1339,decir,казвам,verb,,,,decir,,,,,"Неправилна форма в 1 л. ед. ч.: digo; в ударените форми e → i (dices, dice, dicen).",2,general,A1,,,,general,true,1
 v1340,deporte,спорт,noun,,common,,deporte,,,,,,2,general,A1,,,,general,true,1
 v1341,desayuno,закуска,noun,,common,,desayuno,,,,,,7,general,A1,,,,general,true,1
@@ -1223,7 +1223,7 @@ v1370,empezar,започвам,verb,,,,empezar,,,,,"В сегашно време
 v1371,empresa,фирма,noun,,common,,empresa,,,,,,4,general,A1,,,,general,true,1
 v1372,en,в; на,preposition,,,,en,,,,,,0,general,A1,,,,general,true,1
 v1373,encantar,обожавам,verb,,,,encantar,,,,,,5,general,A1,,,,general,true,1
-v1374,encima de,върху,preposition,,,,encima de,,,,,,8,general,A1,,,,general,true,1
+v1374,encima de,върху,preposition,,,,encima de,,,,,"Използва се за положение над/върху друг обект. Когато отправната точка е ясна, може да се използва и само encima.",8,general,A1,Las gafas están encima de la mesa.,Оч릴ата са върху масата.,,general,true,1
 v1375,encontrar,намирам,verb,,,,encontrar,,,,,"В сегашно време: o → ue в ударената основа (encuentro, encuentras, encuentra, encuentran); без промяна при nosotros и vosotros.",3,general,A1,,,,general,true,1
 v1376,enero,януари,noun,,common,,enero,,,,,,5,general,A1,,,,general,true,1
 v1377,enfermo/-a,болен / болна,adjective,,,,enfermo/-a,,,,,"В граматиката estar enfermo/a е посочено сред примерите за състояние, заедно с estar sano/a.",6,general,A1,Estoy enfermo/a.,Болен/болна съм.,,general,true,1
@@ -1262,9 +1262,9 @@ v1411,deberes,домашни (задания),noun,,common,,deberes,,,,,,6,gener
 v1412,decidir,решавам,verb,,,,decidir,,,,,,2,general,A1,,,,general,false,1
 v1415,dedicarse,занимавам се (с професия),verb,,,,dedicarse,,,,,,1,general,A1,,,,general,false,1
 v1417,definir,определям; дефинирам,verb,,,,definir,,,,,,3,general,A1,,,,general,false,1
-v1419,delante de,пред,preposition,,,,delante de,,,,,,4,general,A1,,,,general,false,1
+v1419,delante de,пред,preposition,,,,delante de,,,,,"Използва се за положение от предната страна на обект или пред нещо в линията на наблюдение. Когато назоваваме отправната точка, използваме de: delante del autobús.",4,general,A1,Los coches están delante del autobús.,Колите са пред автобуса.,,general,false,1
 v1420,demasiado,твърде много,adverb,,,,demasiado,,,,,,8,general,A1,,,,general,false,1
-v1422,dentro,вътре,adverb,,,,dentro,,,,,,7,general,A1,,,,general,false,1
+v1422,dentro,вътре,adverb,,,,dentro,,,,,"Означава „вътре“. Когато посочваме в какво се намира нещо, използваме dentro de: dentro del edificio.",7,general,A1,El pato está dentro del estanque.,Патицата е вътре в езерото.,,general,false,1
 v1423,dependiente,продавач / продавачка,noun,,common,,dependiente,,,,,,8,general,A1,,,,general,false,1
 v1424,derecha,дясно,noun,,common,,derecha,,,,,,8,general,A1,,,,general,false,1
 v1425,descendiente,потомък / потомка,noun,,common,,descendiente,,,,,,3,general,A1,,,,general,false,1
@@ -1423,7 +1423,7 @@ v1614,juvenil,младежки,adjective,,,,juvenil,,,,,,4,general,A1,,,,general
 v1615,lácteo,млечен продукт,noun,,common,,lácteo,,,,,,7,general,A1,,,,general,false,1
 v1616,latinoamericano/-a,латиноамерикански; латиноамериканец / латиноамериканка,adjective,,,,latinoamericano/-a,,,,,,2,general,A1,,,,general,false,1
 v1617,le/les,го/ѝ; им,pronoun,,,,le/les,,,,,,5,general,A1,,,,general,false,1
-v1620,lejos de,далеч от,preposition,,,,lejos de,,,,,,8,general,A1,,,,general,false,1
+v1620,lejos de,далеч от,preposition,,,,lejos de,,,,,Използва се за отдалеченост спрямо отправна точка: lejos de la estación.,8,general,A1,El hotel está lejos del centro.,Хотелът е далеч от центъра.,,general,false,1
 v1621,lempira,лемпира (валута),noun,,common,,lempira,,,,,,3,general,A1,,,,general,false,1
 v1622,lengua materna,майчин език,noun,,common,,lengua materna,,,,,,2,general,A1,,,,general,false,1
 v1625,léxico,лексика,noun,,common,,léxico,,,,,,1,general,A1,,,,general,false,1
@@ -1868,3 +1868,13 @@ v2114,el hijastro / la hijastra,доведеният син / доведенат
 v2115,el bisabuelo / la bisabuela,прадядото / прабабата,noun,,common,el / la,bisabuelo / bisabuela,bisabuelos / bisabuelas,bisabuelo,bisabuela,,,5,familia,A2,,,,familia,false,
 v2116,quedarse con,запазвам / задържам нещо за себе си,expression,,,,quedarse con,,,,,"QUEDARSE CON ALGO: conservar o retener algo para uno mismo. En Aula Internacional Plus 1 (p. 44), en una conversación sobre repartir las cosas, aparecen «Te puedes quedar con el equipo de música» y «quédate con los cedés y con los libros». Distingue: quedarse con algo = conservarlo; quedarse en casa = permanecer en casa; quedar con alguien = acordar un encuentro.",5,general,A1,Te puedes quedar con el equipo de música.,Можеш да задържиш музикалната уредба.,,general,true,
 v2117,listo/-a,умен / умна,adjective,,common,,listo,listos,listo,lista,,"В примера от Gramática básica del estudiante de español A1-B1 се използва със ser за характеристика: Es listo. Не добавям тук значението estar listo, защото то не е разгледано в този откъс.",9,general,A1,Es listo.,Той е умен.,,ser-estar,false,"Gramática básica del estudiante de español A1-B1, pp. 187–188"
+v2118,detrás de,зад,preposition,,,,detrás de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,El autobús está detrás de los coches.,Автобусът е зад колите.,,,,
+v2119,enfrente de,срещу; отсреща,preposition,,,,enfrente de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,El coche rojo está enfrente del camión azul.,Червената кола е срещу синия камион.,,,,
+v2120,a la derecha de,отдясно на,expression,,,,a la derecha de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,La farmacia está a la derecha del banco.,Аптеката е отдясно на банката.,,,,
+v2121,a la izquierda de,отляво на,expression,,,,a la izquierda de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,La farmacia está a la izquierda del banco.,Аптеката е отляво на банката.,,,,
+v2122,alrededor de,около; наоколо,preposition,,,,alrededor de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,Hay árboles alrededor de la plaza.,Около площада има дървета.,,,,
+v2123,dentro de,вътре в,preposition,,,,dentro de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,Hay una zapatería dentro del centro comercial.,В търговския център има магазин за обувки.,,,,
+v2124,fuera de,извън,preposition,,,,fuera de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,El coche está fuera del garaje.,Колата е извън гаража.,,,,
+v2125,al principio de,в началото на,expression,,,,al principio de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,Hay un paso de peatones al principio de la calle.,В началото на улицата има пешеходна пътека.,,,,
+v2126,al fondo de,в дъното на,expression,,,,al fondo de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,Hay unos árboles al fondo del parque.,В дъното на парка има дървета.,,,,
+v2127,al otro lado de,от другата страна на,expression,,,,al otro lado de,,,,,"Израз за местоположение или пространствена ориентация. Когато се назовава отправната точка, се използва de; de + el се съкращава до del.",8,general,A1,El parque está al otro lado de la plaza.,Паркът е от другата страна на площада.,,,,
