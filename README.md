@@ -45,3 +45,9 @@ This is an evolving personal study aid, not an official DELE exam or a replaceme
 ## General A1 tests
 
 Three cumulative tests cover Units 0–8 with playful difficulty markers: 🌶️ easy, 🌶️🌶️ intermediate, and 🌶️🌶️🌶️ challenging. Each test has 10 questions, automatic scoring, and explanations for every answer. Unit-specific quizzes and the short mixed review remain available.
+
+
+## Navigation and flashcards
+- AngularJS 1.8 with ngRoute provides separate hash routes for the home page, each unit, flashcards (all or by unit), general tests, unit tests, the quick review, and progress.
+- Browser back/forward navigation restores the corresponding section. Hash routing keeps the static site compatible with GitHub Pages.
+- Flashcards use an accessible 3D flip animation to reveal the Bulgarian translation.
