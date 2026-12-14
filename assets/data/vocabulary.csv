@@ -2059,3 +2059,46 @@ v2058,Everest,Еверест,proper_noun,,,,Everest,,,,,,3,general,A1,,,,general
 v2059,Guatemala,Гватемала,proper_noun,,,,Guatemala,,,,,,3,general,A1,,,,general,false,1
 v2060,Holanda,Холандия,proper_noun,,,,Holanda,,,,,,4,general,A1,,,,general,false,1
 v2061,Honduras,Хондурас,proper_noun,,,,Honduras,,,,,,3,general,A1,,,,general,false,1
+v2062,a las,в (часа),preposition,,,,a las,,,,,,6,general,A1,,,,general,false,1
+v2063,algún/alguno/-a,някакъв; някой,determiner,,,,algún/alguno/-a,,,,,,2,general,A1,,,,general,false,1
+v2064,apartado de correos,пощенска кутия,noun,,common,,apartado de correos,,,,,,3,general,A1,,,,general,false,1
+v2065,carta de un restaurante,меню,noun,,common,,carta de un restaurante,,,,,,7,general,A1,,,,general,false,1
+v2066,¿cuántos años tienes?,на колко години си?,expression,,,,¿cuántos años tienes?,,,,,,1,general,A1,,,,general,false,1
+v2067,¿de dónde eres?,откъде си?,expression,,,,¿de dónde eres?,,,,,,1,general,A1,,,,general,false,1
+v2068,de unos … años,на около … години,expression,,,,de unos … años,,,,,,4,general,A1,,,,general,false,1
+v2069,deber (dinero),дължа (пари),verb,,,,deber (dinero),,,,,,7,general,A1,,,,general,false,1
+v2070,del tiempo,на стайна температура,expression,,,,del tiempo,,,,,,7,general,A1,,,,general,false,1
+v2071,demostrativo,показателен,adjective,,,,demostrativo,,,,,,4,general,A1,,,,general,false,1
+v2072,entre … y …,между … и …,expression,,,,entre … y …,,,,,,9,general,A1,,,,general,false,1
+v2073,escribir,пиша,verb,,,,escribir,,,,,,0,general,A1,,,,general,false,1
+v2074,eso,това; онова,pronoun,,,,eso,,,,,,6,general,A1,,,,general,false,1
+v2075,esperar,очаквам; чакам,verb,,,,esperar,,,,,,5,general,A1,,,,general,false,1
+v2076,esto,това,pronoun,,,,esto,,,,,,0,general,A1,,,,general,false,1
+v2077,fiesta de cumpleaños,рожден ден; празненство за рожден ден,noun,,common,,fiesta de cumpleaños,,,,,,4,general,A1,,,,general,false,1
+v2078,físico,физически; телесен,adjective,,,,físico,,,,,,5,general,A1,,,,general,false,1
+v2079,forma impersonal,безлична форма,noun,,common,,forma impersonal,,,,,,7,general,A1,,,,general,false,1
+v2080,gallopinto,гайопинто (ориз с боб),noun,,common,,gallopinto,,,,,,3,general,A1,,,,general,false,1
+v2081,graduar,настройвам,verb,,,,graduar,,,,,,2,general,A1,,,,general,false,1
+v2082,gustado,харесан,adjective,,,,gustado,,,,,,9,general,A1,,,,general,false,1
+v2083,hecho/-a,направен/-а,adjective,,,,hecho/-a,,,,,,7,general,A1,,,,general,false,1
+v2084,hispano/-a,испаноезичен/-на,adjective,,,,hispano/-a,,,,,,1,general,A1,,,,general,false,1
+v2085,hispanoamericano/-a,латиноамерикански; испаноамерикански,adjective,,,,hispanoamericano/-a,,,,,,2,general,A1,,,,general,false,1
+v2086,hoja de papel,лист хартия,noun,,common,,hoja de papel,,,,,,1,general,A1,,,,general,false,1
+v2087,hoja,лист,noun,,common,,hoja,,,,,,7,general,A1,,,,general,false,1
+v2088,huevo pasado por agua,рохко сварено яйце,noun,,common,,huevo pasado por agua,,,,,,7,general,A1,,,,general,false,1
+v2089,locro,локро (андска яхния с месо и зеленчуци),noun,,common,,locro,,,,,,3,general,A1,,,,general,false,1
+v2090,logo,лого,noun,,common,,logo,,,,,,4,general,A1,,,,general,false,1
+v2091,lomo saltado,ломо салтадо (перуанско ястие),noun,,common,,lomo saltado,,,,,,7,general,A1,,,,general,false,1
+v2092,máximo/-a,максимален/-на,adjective,,,,máximo/-a,,,,,,4,general,A1,,,,general,false,1
+v2093,ningún/ninguno/-a,никакъв; никой,determiner,,,,ningún/ninguno/-a,,,,,,3,general,A1,,,,general,false,1
+v2094,nuevas tecnologías,нови технологии,noun,,common,,nuevas tecnologías,,,,,,6,general,A1,,,,general,false,1
+v2095,portátil,лаптоп,noun,,common,,portátil,,,,,,8,general,A1,,,,general,false,1
+v2096,pantalones,панталони,noun,,common,,pantalones,,,,,,7,general,A1,,,,general,false,1
+v2097,primer/primero/-a,първи/-а,adjective,,,,primer/primero/-a,,,,,,4,general,A1,,,,general,false,1
+v2098,personal,персонал,noun,,common,,personal,,,,,,2,general,A1,,,,general,false,1
+v2099,¿qué tal…?,как…?; какво ще кажеш за…?,expression,,,,¿qué tal…?,,,,,,2,general,A1,,,,general,false,1
+v2100,ranchera,ранчера (традиционна мексиканска песен),noun,,common,,ranchera,,,,,,3,general,A1,,,,general,false,1
+v2101,salar,солена равнина,noun,,common,,salar,,,,,,3,general,A1,,,,general,false,1
+v2102,sobrasada,собрасада (мек сурово-сушен колбас),noun,,common,,sobrasada,,,,,,7,general,A1,,,,general,false,1
+v2103,tepuy,тепуй (платовидна планина),noun,,common,,tepuy,,,,,,2,general,A1,,,,general,false,1
+v2104,tequila,текила,noun,,common,,tequila,,,,,,3,general,A1,,,,general,false,1
