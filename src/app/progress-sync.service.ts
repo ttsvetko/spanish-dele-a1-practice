@@ -2,7 +2,7 @@ import { Injectable } from '@angular/core';
 import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import {
   Auth, GoogleAuthProvider, User, browserLocalPersistence, getAuth, linkWithPopup,
-  onAuthStateChanged, setPersistence, signInAnonymously, signInWithPopup
+  onAuthStateChanged, setPersistence, signInAnonymously, signInWithPopup, signOut
 } from 'firebase/auth';
 import {
   Firestore, doc, getDoc, getFirestore, serverTimestamp, setDoc
@@ -64,6 +64,14 @@ export class ProgressSyncService {
 
     const credential = await signInWithPopup(this.auth, provider);
     return credential.user;
+  }
+
+  async logoutGoogle(): Promise<User> {
+    if (!this.auth) throw new Error('Firebase Authentication не е инициализиран.');
+    await signOut(this.auth);
+    // Return to a fresh guest session so local progress can keep syncing.
+    const guest = await signInAnonymously(this.auth);
+    return guest.user;
   }
 
   async loadProgress(): Promise<any | null> {

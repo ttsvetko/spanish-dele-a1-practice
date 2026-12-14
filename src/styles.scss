@@ -1189,3 +1189,38 @@ footer {
     min-width: 0;
   }
 }
+
+
+/* Signed-in account identity and sign-out control. */
+.topbar .account-name {
+  display: inline-block;
+  max-width: 190px;
+  margin-inline-start: 10px;
+  overflow: hidden;
+  color: #fffaf0;
+  font-size: .9rem;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.topbar .logout-action {
+  flex: 0 0 auto;
+  margin-inline-start: 2px;
+  color: #fffaf0 !important;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 12px;
+  background: rgba(255,255,255,.10);
+}
+.topbar .logout-action .mat-icon { color: #ffdf72; }
+@media (max-width: 600px) {
+  .topbar .account-name {
+    max-width: min(30vw, 112px);
+    margin-inline-start: auto;
+    font-size: .76rem;
+  }
+  .topbar .logout-action {
+    width: 36px;
+    height: 36px;
+    margin-inline-start: 0;
+  }
+}
