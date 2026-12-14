@@ -8,12 +8,10 @@ _Пазаруване, дрехи и предмети от ежедневиет�
 
 Показателните форми посочват конкретен предмет. В този урок основният модел е ESTE/ESTA/ESTOS/ESTAS. Те се съгласуват със съществителното по род и число: este jersey (м.р. ед.ч.), esta camiseta (ж.р. ед.ч.), estos zapatos (м.р. мн.ч.), estas sandalias (ж.р. мн.ч.). Не избираш формата според човека, който говори, а според рода и числото на предмета. Когато съществителното вече е ясно, можем да го пропуснем: ¿Qué zapatos prefieres? — Estos.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los demostrativos de esta unidad son ESTE, ESTA, ESTOS y ESTAS. Señalan un objeto concreto y concuerdan en género y número con el nombre. Si el nombre está claro, podemos omitirlo.
 
-</details>
 
 | Форма | Род и число | Пример |
 | --- | --- | --- |
