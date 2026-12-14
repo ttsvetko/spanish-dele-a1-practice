@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, OnInit } from '@angular/core';
+import { Component, EventEmitter, OnInit, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { LearningContentService } from './learning-content.service';
 import { LearningQuestion, LearningTest } from './learning-content.models';
@@ -12,6 +12,7 @@ import { LearningQuestion, LearningTest } from './learning-content.models';
   styleUrl: './learning-test-player.component.scss'
 })
 export class LearningTestPlayerComponent implements OnInit {
+  @Output() completed = new EventEmitter<{ testId: string; level: string; title: string; score: number; maxScore: number; percentage: number; date: string }>();
   readonly demoPath = 'assets/content/tests/A1/question-types-demo.md';
   test: LearningTest | null = null;
   loading = true;
@@ -103,6 +104,15 @@ export class LearningTestPlayerComponent implements OnInit {
     this.score = Math.round(earned * 100) / 100;
     this.maxScore = possible;
     this.submitted = true;
+    this.completed.emit({
+      testId: this.test.id,
+      level: this.test.level,
+      title: this.test.title,
+      score: this.score,
+      maxScore: this.maxScore,
+      percentage: this.maxScore ? Math.round((this.score / this.maxScore) * 100) : 0,
+      date: new Date().toISOString()
+    });
   }
 
   private gradeQuestion(question: LearningQuestion): number {
