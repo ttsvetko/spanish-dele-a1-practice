@@ -64,7 +64,7 @@ render();
       .when('/progress',{template:'<span></span>'})
       .otherwise({redirectTo:'/home'});
   }]);
-  app.run(['$rootScope','$location',function($rootScope,$location){
+  app.run(['$rootScope','$location','$route',function($rootScope,$location,$route){
     var syncing=false;
     function applyPath(path){
       var parts=path.split('/').filter(Boolean);
