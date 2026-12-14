@@ -33,7 +33,7 @@
           }
           @case ('matching') {
             <div class="matching-list">@for (pair of question.pairs; track pair.id) {
-              <label class="match-row"><strong>{{ pair.left }}</strong><span>→</span><select [ngModel]="answers[question.id]?.[pair.id] || ''" (ngModelChange)="setMatching(question.id, pair.id, $event)" [disabled]="submitted"><option value="">Избери съответствие</option>@for (candidate of matchingOptions(question.id); track candidate) {<option [value]="candidate">{{ candidate }}</option>}</select></label>
+              <label class="match-row"><strong>{{ pair.left }}</strong><span>→</span><select [ngModel]="answers[question.id]?.[pair.id] || ''" (ngModelChange)="setMatching(question.id, pair.id, $event)" [disabled]="submitted"><option value="">Избери съответствие</option>@for (candidate of matchingOptions(question.id); track candidate) {<option [value]="candidate" [disabled]="matchingTaken(question.id, candidate, pair.id)">{{ candidate }}</option>}</select></label>
             }</div>
           }
           @case ('ordering') {
