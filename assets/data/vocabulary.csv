@@ -577,3 +577,4 @@ v0421,girar a la izquierda,завивам наляво,expression,,,,girar a la 
 "v0576","último/-a","последен / последна","adjective","","","","último","","","","","","9","general","A1","","","","general","true","15"
 "v0577","volver a","правя нещо отново","verb","","","","volver a","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
 "v0578","valor","стойност","noun","","masculine","el","valor","valors","","","","","9","general","A1","","","","general","true","15"
+v0580,ver,виждам / гледам,verb,,,,ver,,,,,,1,general,A1,,,,general,true,15
