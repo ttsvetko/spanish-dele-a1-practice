@@ -140,6 +140,12 @@ jumpToLetter(letter:string){
  nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false;this.syncCardRoute()}
  known(){const word=this.card?.[1];if(!word)return;if(!this.learned.includes(word)){this.learned.push(word);this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;this.syncCardRoute();}
  get card(){return this.deck[this.cardIndex]}
+ get cardsInSelection(){return this.vocab.filter((w:any)=>this.cardUnit===null||w[0]===this.cardUnit)}
+ get learnedInSelection(){return this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).length}
+ get remainingInSelection(){return Math.max(0,this.cardsInSelection.length-this.learnedInSelection)}
+ get selectionLearnedPct(){return this.cardsInSelection.length?Math.round(this.learnedInSelection/this.cardsInSelection.length*100):0}
+ reviewLearned(){this.deck=this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).slice().sort(()=>Math.random()-.5);this.cardIndex=0;this.revealed=false;this.syncCardRoute()}
+
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
  nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults.unshift({id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
