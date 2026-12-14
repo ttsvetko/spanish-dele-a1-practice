@@ -58,8 +58,8 @@ export class LearningLibraryComponent implements OnInit {
     const escape = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     const inline = (value: string) => escape(value)
       .replace(/`([^`]+)`/g, '<code>$1</code>')
-      .replace(/**([^*]+)**/g, '<strong>$1</strong>')
-      .replace(/*([^*]+)*/g, '<em>$1</em>');
+      .replace(new RegExp('\\*\\*([^*]+)\\*\\*', 'g'), '<strong>$1</strong>')
+      .replace(new RegExp('\\*([^*]+)\\*', 'g'), '<em>$1</em>');
     const lines = markdown.split(/\r?\n/);
     const html: string[] = [];
     let paragraph: string[] = [];
