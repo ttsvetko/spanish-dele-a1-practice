@@ -170,7 +170,6 @@ v0168,de cuero,от кожа,expression,,,,de cuero,,,,,Устойчива фр�
 v0169,de manga larga,с дълъг ръкав,expression,,,,de manga larga,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
 v0170,estampado/a,с щампа,adjective,,,,estampado/a,,estampado,estampada,,,4,general,A1,,,,general,true,
 v0171,de tirantes,с презрамки,expression,,,,de tirantes,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
-v0172,de cuadros,на карета,expression,,,,de cuadros,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,4,general,A1,,,,general,true,
 v0173,cómodo/a,удобен/удобна,adjective,,,,cómodo/a,,cómodo,cómoda,,,4,general,A1,,,,general,true,
 v0174,elegante,елегантен,adjective,,,,elegante,,elegante,elegante,,,4,general,A1,,,,general,true,
 v0175,moderno/a,модерен,adjective,,,,moderno/a,,moderno,moderna,,,4,general,A1,,,,general,true,
@@ -301,7 +300,6 @@ v0299,estar despierto/a,буден съм,expression,,,,estar despierto/a,,,,,У
 v0300,madrugar,ставам рано,verb,,,,madrugar,,,,,,6,general,A1,,,,general,true,
 v0301,levantarse temprano,ставам рано,expression,,,,levantarse temprano,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0302,acostarse tarde,лягам си късно,expression,,,,acostarse tarde,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
-v0303,vestirse,обличам се,verb,,,,vestirse,,,,,,6,general,A1,,,,general,true,
 v0304,despertarse temprano,събуждам се рано,expression,,,,despertarse temprano,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0305,hacer ejercicio,правя упражнения,expression,,,,hacer ejercicio,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,general,A1,,,,general,true,
 v0306,comer con la familia,храня се със семейството,expression,,,,comer con la familia,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,6,familia,A1,,,,familia,true,
@@ -371,7 +369,6 @@ v0369,el chorizo,чоризото,noun,,masculine,el,chorizo,chorizos,,,,,7,gene
 v0370,el aceite,олиото / маслото,noun,,masculine,el,aceite,aceites,,,,,7,general,A1,,,,general,true,
 v0371,las salsas,сосовете,noun,,feminine,las,salsa,salsas,,,Лексикалната единица е представена в множествено число.,,7,general,A1,,,,general,true,
 v0372,los frutos secos,ядките,noun,,masculine,los,fruto secos,frutos secos,,,Лексикалната единица е представена в множествено число.,,7,general,A1,,,,general,true,
-v0373,la naranja,портокалът,noun,,feminine,la,naranja,naranjas,,,,,7,general,A1,,,,general,true,
 v0374,el helado,сладоледът,noun,,masculine,el,helado,helados,,,,,7,general,A1,,,,general,true,
 v0375,el zumo de naranja,портокаловият сок,noun,,masculine,el,zumo de naranja,,,,Съставно съществително: множественото число на цялата фраза изисква отделна проверка.,,7,general,A1,,,,general,true,
 v0376,guisado/a,задушен / сготвен,adjective,,,,guisado/a,,guisado,guisada,,,7,general,A1,,,,general,true,
@@ -380,8 +377,6 @@ v0378,asado/a,печен,adjective,,,,asado/a,,asado,asada,,,7,general,A1,,,,gen
 v0379,a la parrilla,на скара,expression,,,,a la parrilla,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,7,general,A1,,,,general,true,
 v0380,la copa,чашата за вино,noun,,feminine,la,copa,copas,,,,,7,general,A1,,,,general,true,
 v0381,la cucharilla,малката лъжичка,noun,,feminine,la,cucharilla,cucharillas,,,,,7,general,A1,,,,general,true,
-v0382,la cuchara,лъжицата,noun,,feminine,la,cuchara,cucharas,,,,,7,general,A1,,,,general,true,
-v0383,la servilleta,салфетката,noun,,feminine,la,servilleta,servilletas,,,,,7,general,A1,,,,general,true,
 v0384,la carta,менюто,noun,,feminine,la,carta,cartas,,,,,7,general,A1,,,,general,true,
 v0385,la cuenta,сметката,noun,,feminine,la,cuenta,cuentas,,,,,7,general,A1,,,,general,true,
 v0386,el plato principal,основното ястие,noun,,masculine,el,plato principal,,,,Съставно съществително: множественото число на цялата фраза изисква отделна проверка.,,7,general,A1,,,,general,true,
@@ -420,163 +415,163 @@ v0418,la esquina,ъгълът,noun,,feminine,la,esquina,esquinas,,,,,8,general,A
 v0419,seguir todo recto,продължавам направо,expression,,,,seguir todo recto,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,8,general,A1,,,,general,true,
 v0420,girar a la derecha,завивам надясно,expression,,,,girar a la derecha,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,8,general,A1,,,,general,true,
 v0421,girar a la izquierda,завивам наляво,expression,,,,girar a la izquierda,,,,,Устойчива фраза или словосъчетание; не е самостоятелна част на речта.,8,general,A1,,,,general,true,
-"v0422","adulto/-a","възрастен / възрастна","adjective","","","","adulto","","","","","","9","general","A1","","","","general","true","15"
-"v0423","afirmativo/-a","утвърдителен / утвърдителна","adjective","","","","afirmativo","","","","","","9","general","A1","","","","general","true","15"
-"v0424","ajedrez","шах","noun","","masculine","el","ajedrez","ajedrezs","","","","","9","general","A1","","","","general","true","15"
-"v0425","a primera vista","на пръв поглед","expression","","","","a primera vista","","","","","","9","general","A1","","","","general","true","15"
-"v0426","abandonado/-a","изоставен / изоставена","adjective","","","","abandonado","","","","","","9","general","A1","","","","general","true","15"
-"v0427","aburrido/-a","скучен / скучна","adjective","","","","aburrido","","","","","","9","general","A1","","","","general","true","15"
-"v0428","alguna vez","някога","expression","","","","alguna vez","","","","","","9","general","A1","","","","general","true","15"
-"v0429","alojamiento","настаняване","noun","","","","alojamiento","","","","","","9","general","A1","","","","general","true","15"
-"v0430","amado/-a","обичан / обичана","adjective","","","","amado","","","","","","9","general","A1","","","","general","true","15"
-"v0431","atraído/-a","привлечен / привлечена","adjective","","","","atraído","","","","","","9","general","A1","","","","general","true","15"
-"v0432","Ámsterdam","Амстердам","noun","","","","Ámsterdam","","","","","","9","general","A1","","","","general","true","15"
-"v0433","animal","животно","noun","","masculine","el","animal","animals","","","","","9","general","A1","","","","general","true","15"
-"v0434","bajo","бас","noun","","masculine","el","bajo","bajos","","","","","9","general","A1","","","","general","true","15"
-"v0435","antipático/-a","неприятен / неприятна","adjective","","","","antipático","","","","","","9","general","A1","","","","general","true","15"
-"v0436","apasionado/-a","страстен / страстна","adjective","","","","apasionado","","","","","","9","general","A1","","","","general","true","15"
-"v0437","aptitud","способност / талант","noun","","feminine","la","aptitud","aptituds","","","","","9","general","A1","","","","general","true","15"
-"v0438","batería","барабани","noun","","feminine","la","batería","baterías","","","","","9","general","A1","","","","general","true","15"
-"v0439","beso","целувка","noun","","","","beso","","","","","","9","general","A1","","","","general","true","15"
-"v0440","atender","обслужвам; занимавам се с","verb","","","","atender","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0441","bombón","шоколадов бонбон","noun","","masculine","el","bombón","bombóns","","","","","9","general","A1","","","","general","true","15"
-"v0442","Boston","Бостън","noun","","","","Boston","","","","","","9","general","A1","","","","general","true","15"
-"v0443","capacidad","способност","noun","","feminine","la","capacidad","capacidads","","","","","9","general","A1","","","","general","true","15"
-"v0444","carné","документ; удостоверение","noun","","masculine","el","carné","carnés","","","","","9","general","A1","","","","general","true","15"
-"v0445","cada vez más","все повече","expression","","","","cada vez más","","","","","","9","general","A1","","","","general","true","15"
-"v0446","cambiar","променям","verb","","","","cambiar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0447","cerca de","около","expression","","","","cerca de","","","","","","9","general","A1","","","","general","true","15"
-"v0448","campo","селска местност; провинция","noun","","masculine","el","campo","campos","","","","","9","general","A1","","","","general","true","15"
-"v0449","candidato/-a","кандидат","adjective","","","","candidato","","","","","","9","general","A1","","","","general","true","15"
-"v0450","cansado/-a","уморен / уморена","adjective","","","","cansado","","","","","","9","general","A1","","","","general","true","15"
-"v0451","conducir","шофирам","verb","","","","conducir","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0452","confuso/-a","объркан / объркана","adjective","","","","confuso","","","","","","9","general","A1","","","","general","true","15"
-"v0453","conservatorio","консерватория","noun","","masculine","el","conservatorio","conservatorios","","","","","9","general","A1","","","","general","true","15"
-"v0454","contigo","с теб","expression","","","","contigo","","","","","","9","general","A1","","","","general","true","15"
-"v0455","comedor","столова","noun","","masculine","el","comedor","comedors","","","","","9","general","A1","","","","general","true","15"
-"v0456","comerciante","търговец / търговка","noun","","","","comerciante","","","","","","9","general","A1","","","","general","true","15"
-"v0457","coser","шия","verb","","","","coser","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0458","compañero/-a de piso","съквартирант / съквартирантка","noun","","","","compañero/-a de piso","","","","","","9","general","A1","","","","general","true","15"
-"v0459","Costa Rica","Коста Рика","noun","","","","Costa Rica","","","","","","9","general","A1","","","","general","true","15"
-"v0460","compartir","споделям","verb","","","","compartir","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0461","compi","съквартирант / приятел","noun","","","","compi","","","","","","9","general","A1","","","","general","true","15"
-"v0462","criar","отглеждам","verb","","","","criar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0463","crisis económica","икономическа криза","noun","","feminine","la","crisis económica","crisis económicas","","","","","9","general","A1","","","","general","true","15"
-"v0464","cualidad","качество","noun","","","","cualidad","","","","","","9","general","A1","","","","general","true","15"
-"v0465","desempleado/-a","безработен / безработна","adjective","","","","desempleado","","","","","","9","general","A1","","","","general","true","15"
-"v0466","desorganizado/-a","неорганизиран / неорганизирана","adjective","","","","desorganizado","","","","","","9","general","A1","","","","general","true","15"
-"v0467","cuidado","внимание; внимавай","noun","","","","cuidado","","","","","","9","general","A1","","","","general","true","15"
-"v0468","despistado/-a","разсеян / разсеяна","adjective","","","","despistado","","","","","","9","general","A1","","","","general","true","15"
-"v0469","dar clase","преподавам","verb","","","","dar clase","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0470","de moda","модерен; на мода","expression","","","","de moda","","","","","","9","general","A1","","","","general","true","15"
-"v0471","distinto/-a","различен / различна","adjective","","","","distinto","","","","","","9","general","A1","","","","general","true","15"
-"v0472","decisión","решение","noun","","feminine","la","decisión","decisións","","","","","9","general","A1","","","","general","true","15"
-"v0473","declararse","признавам любовта си","verb","","","","declararse","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0474","defecto","недостатък","noun","","","","defecto","","","","","","9","general","A1","","","","general","true","15"
-"v0475","dejar","оставям; напускам","verb","","","","dejar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0476","demostrar","показвам; доказвам","verb","","","","demostrar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0477","escuchado/-a","чут / чута","adjective","","","","escuchado","","","","","","9","general","A1","","","","general","true","15"
-"v0478","echar de menos","липсва ми","verb","","","","echar de menos","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0479","ecoaldea","екоселище","noun","","","","ecoaldea","","","","","","9","general","A1","","","","general","true","15"
-"v0480","espectacular","впечатляващ / впечатляваща","adjective","","","","espectacular","","","","","","9","general","A1","","","","general","true","15"
-"v0481","estilo de vida","начин на живот","noun","","masculine","el","estilo de vida","estilo de vidas","","","","","9","general","A1","","","","general","true","15"
-"v0482","en primer lugar","на първо място","expression","","","","en primer lugar","","","","","","9","general","A1","","","","general","true","15"
-"v0483","estrés","стрес","noun","","masculine","el","estrés","estréss","","","","","9","general","A1","","","","general","true","15"
-"v0484","en venta","за продан","expression","","","","en venta","","","","","","9","general","A1","","","","general","true","15"
-"v0485","enamorado/-a","влюбен / влюбена","adjective","","","","enamorado","","","","","","9","general","A1","","","","general","true","15"
-"v0486","estudios","образование; обучение","noun","","","","estudios","","","","","","9","general","A1","","","","general","true","15"
-"v0487","experiencia laboral","професионален опит","noun","","","","experiencia laboral","","","","","","9","general","A1","","","","general","true","15"
-"v0488","extinguido/-a","изчезнал / изчезнала","adjective","","","","extinguido","","","","","","9","general","A1","","","","general","true","15"
-"v0489","fantástico/-a","фантастичен / фантастична","adjective","","","","fantástico","","","","","","9","general","A1","","","","general","true","15"
-"v0490","generoso/-a","щедър / щедра","adjective","","","","generoso","","","","","","9","general","A1","","","","general","true","15"
-"v0491","flor","цвете","noun","","feminine","la","flor","flors","","","","","9","general","A1","","","","general","true","15"
-"v0492","formar","оформям; създавам","verb","","","","formar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0493","haber","имам (спомагателен глагол)","verb","","","","haber","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0494","habilidad","умение","noun","","feminine","la","habilidad","habilidads","","","","","9","general","A1","","","","general","true","15"
-"v0495","fuera","навън","expression","","","","fuera","","","","","","9","general","A1","","","","general","true","15"
-"v0496","iniciativa","инициатива","noun","","feminine","la","iniciativa","iniciativas","","","","","9","general","A1","","","","general","true","15"
-"v0497","interesarse por","интересувам се от","verb","","","","interesarse por","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0498","inversor/-a","инвеститор / инвеститорка","adjective","","","","inversor","","","","","","9","general","A1","","","","general","true","15"
-"v0499","hostelero/-a","хотелиер / ресторантьор","adjective","","","","hostelero","","","","","","9","general","A1","","","","general","true","15"
-"v0500","huerto","зеленчукова градина","noun","","masculine","el","huerto","huertos","","","","","9","general","A1","","","","general","true","15"
-"v0501","irresponsable","безотговорен / безотговорна","adjective","","","","irresponsable","","","","","","9","general","A1","","","","general","true","15"
-"v0502","irse","тръгвам си; заминавам","verb","","","","irse","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0503","impaciente","нетърпелив / нетърпелива","adjective","","","","impaciente","","","","","","9","general","A1","","","","general","true","15"
-"v0504","impuntual","неточен; който не спазва часа","adjective","","","","impuntual","","","","","","9","general","A1","","","","general","true","15"
-"v0505","jornada","работен ден; сесия","noun","","feminine","la","jornada","jornadas","","","","","9","general","A1","","","","general","true","15"
-"v0506","ingeniero/-a","инженер","adjective","","","","ingeniero","","","","","","9","general","A1","","","","general","true","15"
-"v0507","leal","верен / вярна","noun","","","","leal","","","","","","9","general","A1","","","","general","true","15"
-"v0508","maestro/-a","учител / учителка","adjective","","","","maestro","","","","","","9","general","A1","","","","general","true","15"
-"v0509","limpio/-a","чист / чиста","adjective","","","","limpio","","","","","","9","general","A1","","","","general","true","15"
-"v0510","lío","бъркотия","noun","","masculine","el","lío","líos","","","","","9","general","A1","","","","general","true","15"
-"v0511","llave","ключ","noun","","feminine","la","llave","llaves","","","","","9","general","A1","","","","general","true","15"
-"v0512","lo","го; това (неутрално местоимение)","noun","","","","lo","","","","","","9","general","A1","","","","general","true","15"
-"v0513","medio/-a","половин / половина","adjective","","","","medio","","","","","","9","general","A1","","","","general","true","15"
-"v0514","meditación","медитация","noun","","feminine","la","meditación","meditacións","","","","","9","general","A1","","","","general","true","15"
-"v0515","municipio","община","noun","","masculine","el","municipio","municipios","","","","","9","general","A1","","","","general","true","15"
-"v0516","mentir","лъжа","verb","","","","mentir","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0517","músico/-a","музикант / музикантка","adjective","","","","músico","","","","","","9","general","A1","","","","general","true","15"
-"v0518","nadar","плувам","verb","","","","nadar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0519","neorural","неоселски; нов селски","noun","","","","neorural","","","","","","9","general","A1","","","","general","true","15"
-"v0520","montar","създавам; организирам","verb","","","","montar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0521","no puedo","не мога","expression","","","","no puedo","","","","","","9","general","A1","","","","general","true","15"
-"v0522","novela rosa","любовен роман","noun","","","","novela rosa","","","","","","9","general","A1","","","","general","true","15"
-"v0523","Nueva York","Ню Йорк","noun","","","","Nueva York","","","","","","9","general","A1","","","","general","true","15"
-"v0524","par","двойка","noun","","","","par","","","","","","9","general","A1","","","","general","true","15"
-"v0525","participar","участвам","verb","","","","participar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0526","participio","причастие","noun","","","","participio","","","","","","9","general","A1","","","","general","true","15"
-"v0527","ocurrido","случил се / случила се","noun","","","","ocurrido","","","","","","9","general","A1","","","","general","true","15"
-"v0528","pasarlo bien","прекарвам си добре","verb","","","","pasarlo bien","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0529","oportunidad","възможност","noun","","feminine","la","oportunidad","oportunidads","","","","","9","general","A1","","","","general","true","15"
-"v0530","optimista","оптимист","noun","","","","optimista","","","","","","9","general","A1","","","","general","true","15"
-"v0531","pastor/-a","овчар / овчарка","adjective","","","","pastor","","","","","","9","general","A1","","","","general","true","15"
-"v0532","organizar","организирам","verb","","","","organizar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0533","paciencia","търпение","noun","","feminine","la","paciencia","paciencias","","","","","9","general","A1","","","","general","true","15"
-"v0534","paciente","търпелив / търпелива","adjective","","","","paciente","","","","","","9","general","A1","","","","general","true","15"
-"v0535","perder","губя","verb","","","","perder","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0536","pesimista","песимист","noun","","","","pesimista","","","","","","9","general","A1","","","","general","true","15"
-"v0537","piano","пиано","noun","","masculine","el","piano","pianos","","","","","9","general","A1","","","","general","true","15"
-"v0538","piso","апартамент","noun","","masculine","el","piso","pisos","","","","","9","general","A1","","","","general","true","15"
-"v0539","pretérito perfecto","минало неопределено време (pretérito perfecto)","noun","","","","pretérito perfecto","","","","","","9","general","A1","","","","general","true","15"
-"v0540","plantar","засаждам","verb","","","","plantar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0541","problema","проблем","noun","","masculine","el","problema","problemas","","","","","9","general","A1","","","","general","true","15"
-"v0542","poesía","поезия","noun","","feminine","la","poesía","poesías","","","","","9","general","A1","","","","general","true","15"
-"v0543","programa educativo","образователна програма","noun","","","","programa educativo","","","","","","9","general","A1","","","","general","true","15"
-"v0544","poner la lavadora","пускам пералнята","verb","","","","poner la lavadora","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0545","proyecto","проект","noun","","masculine","el","proyecto","proyectos","","","","","9","general","A1","","","","general","true","15"
-"v0546","puede ser","може би; възможно е","expression","","","","puede ser","","","","","","9","general","A1","","","","general","true","15"
-"v0547","puntual","точен; който спазва часа","adjective","","","","puntual","","","","","","9","general","A1","","","","general","true","15"
-"v0548","¿qué opinas?","какво мислиш?","expression","","","","¿qué opinas?","","","","","","9","general","A1","","","","general","true","15"
-"v0549","romanticismo","романтизъм","noun","","","","romanticismo","","","","","","9","general","A1","","","","general","true","15"
-"v0550","romántico/-a","романтичен / романтична","adjective","","","","romántico","","","","","","9","general","A1","","","","general","true","15"
-"v0551","rural","селски","adjective","","","","rural","","","","","","9","general","A1","","","","general","true","15"
-"v0552","realista","реалистичен / реалистична","adjective","","","","realista","","","","","","9","general","A1","","","","general","true","15"
-"v0553","reconocer","признавам","verb","","","","reconocer","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0554","¿sabías que…?","знаеше ли, че…?","expression","","","","¿sabías que…?","","","","","","9","general","A1","","","","general","true","15"
-"v0555","recordar","помня","verb","","","","recordar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0556","relajado/-a","спокоен / спокойна","adjective","","","","relajado","","","","","","9","general","A1","","","","general","true","15"
-"v0557","repoblar","заселвам отново","verb","","","","repoblar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0558","responsable","отговорен / отговорна","adjective","","","","responsable","","","","","","9","general","A1","","","","general","true","15"
-"v0559","resto","останалото; остатък","noun","","masculine","el","resto","restos","","","","","9","general","A1","","","","general","true","15"
-"v0560","sentimiento","чувство","noun","","masculine","el","sentimiento","sentimientos","","","","","9","general","A1","","","","general","true","15"
-"v0561","sentirse bien","чувствам се добре","verb","","","","sentirse bien","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0562","tan solo","само","expression","","","","tan solo","","","","","","9","general","A1","","","","general","true","15"
-"v0563","te quiero","обичам те","expression","","","","te quiero","","","","","","9","general","A1","","","","general","true","15"
-"v0564","sierra","планинска верига","noun","","feminine","la","sierra","sierras","","","","","9","general","A1","","","","general","true","15"
-"v0565","sin","без","noun","","","","sin","","","","","","9","general","A1","","","","general","true","15"
-"v0566","sin duda","без съмнение","expression","","","","sin duda","","","","","","9","general","A1","","","","general","true","15"
-"v0567","sin embargo","обаче","expression","","","","sin embargo","","","","","","9","general","A1","","","","general","true","15"
-"v0568","terminación","окончание","noun","","feminine","la","terminación","terminacións","","","","","9","general","A1","","","","general","true","15"
-"v0569","terminar","завършвам","verb","","","","terminar","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0570","sonrisa","усмивка","noun","","feminine","la","sonrisa","sonrisas","","","","","9","general","A1","","","","general","true","15"
-"v0571","sorpresa","изненада","noun","","feminine","la","sorpresa","sorpresas","","","","","9","general","A1","","","","general","true","15"
-"v0572","suerte","късмет","noun","","feminine","la","suerte","suertes","","","","","9","general","A1","","","","general","true","15"
-"v0573","totalmente","напълно","noun","","","","totalmente","","","","","","9","general","A1","","","","general","true","15"
-"v0574","viajado","пътувал / пътувала","noun","","","","viajado","","","","","","9","general","A1","","","","general","true","15"
-"v0575","trompeta","тромпет","noun","","feminine","la","trompeta","trompetas","","","","","9","general","A1","","","","general","true","15"
-"v0576","último/-a","последен / последна","adjective","","","","último","","","","","","9","general","A1","","","","general","true","15"
-"v0577","volver a","правя нещо отново","verb","","","","volver a","","","","","Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.","9","general","A1","","","","general","true","15"
-"v0578","valor","стойност","noun","","masculine","el","valor","valors","","","","","9","general","A1","","","","general","true","15"
+v0422,adulto/-a,възрастен / възрастна,adjective,,,,adulto,,,,,,9,general,A1,,,,general,true,15
+v0423,afirmativo/-a,утвърдителен / утвърдителна,adjective,,,,afirmativo,,,,,,9,general,A1,,,,general,true,15
+v0424,ajedrez,шах,noun,,masculine,el,ajedrez,ajedrezs,,,,,9,general,A1,,,,general,true,15
+v0425,a primera vista,на пръв поглед,expression,,,,a primera vista,,,,,,9,general,A1,,,,general,true,15
+v0426,abandonado/-a,изоставен / изоставена,adjective,,,,abandonado,,,,,,9,general,A1,,,,general,true,15
+v0427,aburrido/-a,скучен / скучна,adjective,,,,aburrido,,,,,,9,general,A1,,,,general,true,15
+v0428,alguna vez,някога,expression,,,,alguna vez,,,,,,9,general,A1,,,,general,true,15
+v0429,alojamiento,настаняване,noun,,,,alojamiento,,,,,,9,general,A1,,,,general,true,15
+v0430,amado/-a,обичан / обичана,adjective,,,,amado,,,,,,9,general,A1,,,,general,true,15
+v0431,atraído/-a,привлечен / привлечена,adjective,,,,atraído,,,,,,9,general,A1,,,,general,true,15
+v0432,Ámsterdam,Амстердам,noun,,,,Ámsterdam,,,,,,9,general,A1,,,,general,true,15
+v0433,animal,животно,noun,,masculine,el,animal,animals,,,,,9,general,A1,,,,general,true,15
+v0434,bajo,бас,noun,,masculine,el,bajo,bajos,,,,,9,general,A1,,,,general,true,15
+v0435,antipático/-a,неприятен / неприятна,adjective,,,,antipático,,,,,,9,general,A1,,,,general,true,15
+v0436,apasionado/-a,страстен / страстна,adjective,,,,apasionado,,,,,,9,general,A1,,,,general,true,15
+v0437,aptitud,способност / талант,noun,,feminine,la,aptitud,aptituds,,,,,9,general,A1,,,,general,true,15
+v0438,batería,барабани,noun,,feminine,la,batería,baterías,,,,,9,general,A1,,,,general,true,15
+v0439,beso,целувка,noun,,,,beso,,,,,,9,general,A1,,,,general,true,15
+v0440,atender,обслужвам; занимавам се с,verb,,,,atender,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0441,bombón,шоколадов бонбон,noun,,masculine,el,bombón,bombóns,,,,,9,general,A1,,,,general,true,15
+v0442,Boston,Бостън,noun,,,,Boston,,,,,,9,general,A1,,,,general,true,15
+v0443,capacidad,способност,noun,,feminine,la,capacidad,capacidads,,,,,9,general,A1,,,,general,true,15
+v0444,carné,документ; удостоверение,noun,,masculine,el,carné,carnés,,,,,9,general,A1,,,,general,true,15
+v0445,cada vez más,все повече,expression,,,,cada vez más,,,,,,9,general,A1,,,,general,true,15
+v0446,cambiar,променям,verb,,,,cambiar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0447,cerca de,около,expression,,,,cerca de,,,,,,9,general,A1,,,,general,true,15
+v0448,campo,селска местност; провинция,noun,,masculine,el,campo,campos,,,,,9,general,A1,,,,general,true,15
+v0449,candidato/-a,кандидат,adjective,,,,candidato,,,,,,9,general,A1,,,,general,true,15
+v0450,cansado/-a,уморен / уморена,adjective,,,,cansado,,,,,,9,general,A1,,,,general,true,15
+v0451,conducir,шофирам,verb,,,,conducir,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0452,confuso/-a,объркан / объркана,adjective,,,,confuso,,,,,,9,general,A1,,,,general,true,15
+v0453,conservatorio,консерватория,noun,,masculine,el,conservatorio,conservatorios,,,,,9,general,A1,,,,general,true,15
+v0454,contigo,с теб,expression,,,,contigo,,,,,,9,general,A1,,,,general,true,15
+v0455,comedor,столова,noun,,masculine,el,comedor,comedors,,,,,9,general,A1,,,,general,true,15
+v0456,comerciante,търговец / търговка,noun,,,,comerciante,,,,,,9,general,A1,,,,general,true,15
+v0457,coser,шия,verb,,,,coser,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0458,compañero/-a de piso,съквартирант / съквартирантка,noun,,,,compañero/-a de piso,,,,,,9,general,A1,,,,general,true,15
+v0459,Costa Rica,Коста Рика,noun,,,,Costa Rica,,,,,,9,general,A1,,,,general,true,15
+v0460,compartir,споделям,verb,,,,compartir,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0461,compi,съквартирант / приятел,noun,,,,compi,,,,,,9,general,A1,,,,general,true,15
+v0462,criar,отглеждам,verb,,,,criar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0463,crisis económica,икономическа криза,noun,,feminine,la,crisis económica,crisis económicas,,,,,9,general,A1,,,,general,true,15
+v0464,cualidad,качество,noun,,,,cualidad,,,,,,9,general,A1,,,,general,true,15
+v0465,desempleado/-a,безработен / безработна,adjective,,,,desempleado,,,,,,9,general,A1,,,,general,true,15
+v0466,desorganizado/-a,неорганизиран / неорганизирана,adjective,,,,desorganizado,,,,,,9,general,A1,,,,general,true,15
+v0467,cuidado,внимание; внимавай,noun,,,,cuidado,,,,,,9,general,A1,,,,general,true,15
+v0468,despistado/-a,разсеян / разсеяна,adjective,,,,despistado,,,,,,9,general,A1,,,,general,true,15
+v0469,dar clase,преподавам,verb,,,,dar clase,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0470,de moda,модерен; на мода,expression,,,,de moda,,,,,,9,general,A1,,,,general,true,15
+v0471,distinto/-a,различен / различна,adjective,,,,distinto,,,,,,9,general,A1,,,,general,true,15
+v0472,decisión,решение,noun,,feminine,la,decisión,decisións,,,,,9,general,A1,,,,general,true,15
+v0473,declararse,признавам любовта си,verb,,,,declararse,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0474,defecto,недостатък,noun,,,,defecto,,,,,,9,general,A1,,,,general,true,15
+v0475,dejar,оставям; напускам,verb,,,,dejar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0476,demostrar,показвам; доказвам,verb,,,,demostrar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0477,escuchado/-a,чут / чута,adjective,,,,escuchado,,,,,,9,general,A1,,,,general,true,15
+v0478,echar de menos,липсва ми,verb,,,,echar de menos,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0479,ecoaldea,екоселище,noun,,,,ecoaldea,,,,,,9,general,A1,,,,general,true,15
+v0480,espectacular,впечатляващ / впечатляваща,adjective,,,,espectacular,,,,,,9,general,A1,,,,general,true,15
+v0481,estilo de vida,начин на живот,noun,,masculine,el,estilo de vida,estilo de vidas,,,,,9,general,A1,,,,general,true,15
+v0482,en primer lugar,на първо място,expression,,,,en primer lugar,,,,,,9,general,A1,,,,general,true,15
+v0483,estrés,стрес,noun,,masculine,el,estrés,estréss,,,,,9,general,A1,,,,general,true,15
+v0484,en venta,за продан,expression,,,,en venta,,,,,,9,general,A1,,,,general,true,15
+v0485,enamorado/-a,влюбен / влюбена,adjective,,,,enamorado,,,,,,9,general,A1,,,,general,true,15
+v0486,estudios,образование; обучение,noun,,,,estudios,,,,,,9,general,A1,,,,general,true,15
+v0487,experiencia laboral,професионален опит,noun,,,,experiencia laboral,,,,,,9,general,A1,,,,general,true,15
+v0488,extinguido/-a,изчезнал / изчезнала,adjective,,,,extinguido,,,,,,9,general,A1,,,,general,true,15
+v0489,fantástico/-a,фантастичен / фантастична,adjective,,,,fantástico,,,,,,9,general,A1,,,,general,true,15
+v0490,generoso/-a,щедър / щедра,adjective,,,,generoso,,,,,,9,general,A1,,,,general,true,15
+v0491,flor,цвете,noun,,feminine,la,flor,flors,,,,,9,general,A1,,,,general,true,15
+v0492,formar,оформям; създавам,verb,,,,formar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0493,haber,имам (спомагателен глагол),verb,,,,haber,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0494,habilidad,умение,noun,,feminine,la,habilidad,habilidads,,,,,9,general,A1,,,,general,true,15
+v0495,fuera,навън,expression,,,,fuera,,,,,,9,general,A1,,,,general,true,15
+v0496,iniciativa,инициатива,noun,,feminine,la,iniciativa,iniciativas,,,,,9,general,A1,,,,general,true,15
+v0497,interesarse por,интересувам се от,verb,,,,interesarse por,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0498,inversor/-a,инвеститор / инвеститорка,adjective,,,,inversor,,,,,,9,general,A1,,,,general,true,15
+v0499,hostelero/-a,хотелиер / ресторантьор,adjective,,,,hostelero,,,,,,9,general,A1,,,,general,true,15
+v0500,huerto,зеленчукова градина,noun,,masculine,el,huerto,huertos,,,,,9,general,A1,,,,general,true,15
+v0501,irresponsable,безотговорен / безотговорна,adjective,,,,irresponsable,,,,,,9,general,A1,,,,general,true,15
+v0502,irse,тръгвам си; заминавам,verb,,,,irse,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0503,impaciente,нетърпелив / нетърпелива,adjective,,,,impaciente,,,,,,9,general,A1,,,,general,true,15
+v0504,impuntual,неточен; който не спазва часа,adjective,,,,impuntual,,,,,,9,general,A1,,,,general,true,15
+v0505,jornada,работен ден; сесия,noun,,feminine,la,jornada,jornadas,,,,,9,general,A1,,,,general,true,15
+v0506,ingeniero/-a,инженер,adjective,,,,ingeniero,,,,,,9,general,A1,,,,general,true,15
+v0507,leal,верен / вярна,noun,,,,leal,,,,,,9,general,A1,,,,general,true,15
+v0508,maestro/-a,учител / учителка,adjective,,,,maestro,,,,,,9,general,A1,,,,general,true,15
+v0509,limpio/-a,чист / чиста,adjective,,,,limpio,,,,,,9,general,A1,,,,general,true,15
+v0510,lío,бъркотия,noun,,masculine,el,lío,líos,,,,,9,general,A1,,,,general,true,15
+v0511,llave,ключ,noun,,feminine,la,llave,llaves,,,,,9,general,A1,,,,general,true,15
+v0512,lo,го; това (неутрално местоимение),noun,,,,lo,,,,,,9,general,A1,,,,general,true,15
+v0513,medio/-a,половин / половина,adjective,,,,medio,,,,,,9,general,A1,,,,general,true,15
+v0514,meditación,медитация,noun,,feminine,la,meditación,meditacións,,,,,9,general,A1,,,,general,true,15
+v0515,municipio,община,noun,,masculine,el,municipio,municipios,,,,,9,general,A1,,,,general,true,15
+v0516,mentir,лъжа,verb,,,,mentir,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0517,músico/-a,музикант / музикантка,adjective,,,,músico,,,,,,9,general,A1,,,,general,true,15
+v0518,nadar,плувам,verb,,,,nadar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0519,neorural,неоселски; нов селски,noun,,,,neorural,,,,,,9,general,A1,,,,general,true,15
+v0520,montar,създавам; организирам,verb,,,,montar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0521,no puedo,не мога,expression,,,,no puedo,,,,,,9,general,A1,,,,general,true,15
+v0522,novela rosa,любовен роман,noun,,,,novela rosa,,,,,,9,general,A1,,,,general,true,15
+v0523,Nueva York,Ню Йорк,noun,,,,Nueva York,,,,,,9,general,A1,,,,general,true,15
+v0524,par,двойка,noun,,,,par,,,,,,9,general,A1,,,,general,true,15
+v0525,participar,участвам,verb,,,,participar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0526,participio,причастие,noun,,,,participio,,,,,,9,general,A1,,,,general,true,15
+v0527,ocurrido,случил се / случила се,noun,,,,ocurrido,,,,,,9,general,A1,,,,general,true,15
+v0528,pasarlo bien,прекарвам си добре,verb,,,,pasarlo bien,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0529,oportunidad,възможност,noun,,feminine,la,oportunidad,oportunidads,,,,,9,general,A1,,,,general,true,15
+v0530,optimista,оптимист,noun,,,,optimista,,,,,,9,general,A1,,,,general,true,15
+v0531,pastor/-a,овчар / овчарка,adjective,,,,pastor,,,,,,9,general,A1,,,,general,true,15
+v0532,organizar,организирам,verb,,,,organizar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0533,paciencia,търпение,noun,,feminine,la,paciencia,paciencias,,,,,9,general,A1,,,,general,true,15
+v0534,paciente,търпелив / търпелива,adjective,,,,paciente,,,,,,9,general,A1,,,,general,true,15
+v0535,perder,губя,verb,,,,perder,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0536,pesimista,песимист,noun,,,,pesimista,,,,,,9,general,A1,,,,general,true,15
+v0537,piano,пиано,noun,,masculine,el,piano,pianos,,,,,9,general,A1,,,,general,true,15
+v0538,piso,апартамент,noun,,masculine,el,piso,pisos,,,,,9,general,A1,,,,general,true,15
+v0539,pretérito perfecto,минало неопределено време (pretérito perfecto),noun,,,,pretérito perfecto,,,,,,9,general,A1,,,,general,true,15
+v0540,plantar,засаждам,verb,,,,plantar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0541,problema,проблем,noun,,masculine,el,problema,problemas,,,,,9,general,A1,,,,general,true,15
+v0542,poesía,поезия,noun,,feminine,la,poesía,poesías,,,,,9,general,A1,,,,general,true,15
+v0543,programa educativo,образователна програма,noun,,,,programa educativo,,,,,,9,general,A1,,,,general,true,15
+v0544,poner la lavadora,пускам пералнята,verb,,,,poner la lavadora,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0545,proyecto,проект,noun,,masculine,el,proyecto,proyectos,,,,,9,general,A1,,,,general,true,15
+v0546,puede ser,може би; възможно е,expression,,,,puede ser,,,,,,9,general,A1,,,,general,true,15
+v0547,puntual,точен; който спазва часа,adjective,,,,puntual,,,,,,9,general,A1,,,,general,true,15
+v0548,¿qué opinas?,какво мислиш?,expression,,,,¿qué opinas?,,,,,,9,general,A1,,,,general,true,15
+v0549,romanticismo,романтизъм,noun,,,,romanticismo,,,,,,9,general,A1,,,,general,true,15
+v0550,romántico/-a,романтичен / романтична,adjective,,,,romántico,,,,,,9,general,A1,,,,general,true,15
+v0551,rural,селски,adjective,,,,rural,,,,,,9,general,A1,,,,general,true,15
+v0552,realista,реалистичен / реалистична,adjective,,,,realista,,,,,,9,general,A1,,,,general,true,15
+v0553,reconocer,признавам,verb,,,,reconocer,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0554,¿sabías que…?,"знаеше ли, че…?",expression,,,,¿sabías que…?,,,,,,9,general,A1,,,,general,true,15
+v0555,recordar,помня,verb,,,,recordar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0556,relajado/-a,спокоен / спокойна,adjective,,,,relajado,,,,,,9,general,A1,,,,general,true,15
+v0557,repoblar,заселвам отново,verb,,,,repoblar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0558,responsable,отговорен / отговорна,adjective,,,,responsable,,,,,,9,general,A1,,,,general,true,15
+v0559,resto,останалото; остатък,noun,,masculine,el,resto,restos,,,,,9,general,A1,,,,general,true,15
+v0560,sentimiento,чувство,noun,,masculine,el,sentimiento,sentimientos,,,,,9,general,A1,,,,general,true,15
+v0561,sentirse bien,чувствам се добре,verb,,,,sentirse bien,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0562,tan solo,само,expression,,,,tan solo,,,,,,9,general,A1,,,,general,true,15
+v0563,te quiero,обичам те,expression,,,,te quiero,,,,,,9,general,A1,,,,general,true,15
+v0564,sierra,планинска верига,noun,,feminine,la,sierra,sierras,,,,,9,general,A1,,,,general,true,15
+v0565,sin,без,noun,,,,sin,,,,,,9,general,A1,,,,general,true,15
+v0566,sin duda,без съмнение,expression,,,,sin duda,,,,,,9,general,A1,,,,general,true,15
+v0567,sin embargo,обаче,expression,,,,sin embargo,,,,,,9,general,A1,,,,general,true,15
+v0568,terminación,окончание,noun,,feminine,la,terminación,terminacións,,,,,9,general,A1,,,,general,true,15
+v0569,terminar,завършвам,verb,,,,terminar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0570,sonrisa,усмивка,noun,,feminine,la,sonrisa,sonrisas,,,,,9,general,A1,,,,general,true,15
+v0571,sorpresa,изненада,noun,,feminine,la,sorpresa,sorpresas,,,,,9,general,A1,,,,general,true,15
+v0572,suerte,късмет,noun,,feminine,la,suerte,suertes,,,,,9,general,A1,,,,general,true,15
+v0573,totalmente,напълно,noun,,,,totalmente,,,,,,9,general,A1,,,,general,true,15
+v0574,viajado,пътувал / пътувала,noun,,,,viajado,,,,,,9,general,A1,,,,general,true,15
+v0575,trompeta,тромпет,noun,,feminine,la,trompeta,trompetas,,,,,9,general,A1,,,,general,true,15
+v0576,último/-a,последен / последна,adjective,,,,último,,,,,,9,general,A1,,,,general,true,15
+v0577,volver a,правя нещо отново,verb,,,,volver a,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0578,valor,стойност,noun,,masculine,el,valor,valors,,,,,9,general,A1,,,,general,true,15
 v0580,ver,виждам / гледам,verb,,,,ver,,,,,,1,general,A1,,,,general,true,15
 v0581,actividad,дейност,noun,,feminine,la,actividad,actividades,,,,,0,general,A1,,,,general,true,1
 v0582,adiós,довиждане,interjection,,,,adiós,,,,,,0,general,A1,,,,general,true,1
