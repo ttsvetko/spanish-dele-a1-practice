@@ -1224,3 +1224,20 @@ footer {
     margin-inline-start: 0;
   }
 }
+
+
+/* Keep account identity and sign-out grouped at the far right of the toolbar. */
+.topbar .account-name {
+  margin-inline-start: 12px;
+}
+.topbar .account-action {
+  margin-inline-start: 12px;
+}
+@media (max-width: 600px) {
+  .topbar .account-name {
+    margin-inline-start: 0;
+  }
+  .topbar .account-action {
+    margin-inline-start: 0;
+  }
+}

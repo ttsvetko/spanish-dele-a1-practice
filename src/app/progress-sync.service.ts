@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import {
-  Auth, GoogleAuthProvider, User, browserLocalPersistence, getAuth, linkWithPopup,
+  Auth, GoogleAuthProvider, User, browserLocalPersistence, indexedDBLocalPersistence, getAuth, linkWithPopup,
   onAuthStateChanged, setPersistence, signInAnonymously, signInWithPopup, signOut
 } from 'firebase/auth';
 import {
@@ -26,17 +26,16 @@ export class ProgressSyncService {
     this.auth = getAuth(this.app);
     this.db = getFirestore(this.app);
 
-    // Keep the authenticated user across page reloads and browser restarts.
-    await setPersistence(this.auth, browserLocalPersistence);
+    // Wait until Firebase has restored the previous session before reading currentUser.
+    await this.auth.authStateReady();
 
-    await new Promise<void>((resolve, reject) => {
-      let unsubscribe = () => {};
-      unsubscribe = onAuthStateChanged(
-        this.auth!,
-        () => { unsubscribe(); resolve(); },
-        error => { unsubscribe(); reject(error); }
-      );
-    });
+    // Prefer IndexedDB persistence; fall back to localStorage on restricted browsers.
+    try {
+      await setPersistence(this.auth, indexedDBLocalPersistence);
+    } catch (error) {
+      console.warn('IndexedDB persistence unavailable; falling back to browser local persistence.', error);
+      await setPersistence(this.auth, browserLocalPersistence);
+    }
 
     if (!this.auth.currentUser) {
       await signInAnonymously(this.auth);
