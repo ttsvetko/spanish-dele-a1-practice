@@ -51,3 +51,38 @@ https://ttsvetko.github.io/spanish-dele-a1-practice/
 ## Content note
 
 This is an evolving personal study aid, not an official DELE exam or a replacement for the textbook. It is not affiliated with Difusión.
+
+
+## Firebase accounts and cloud progress
+
+The app is designed to work immediately as a local guest and optionally sync progress to Firebase after configuration.
+
+### 1. Create a Firebase project
+
+1. Create a project at https://console.firebase.google.com/.
+2. Add a **Web app** and copy its Firebase configuration.
+3. In **Authentication → Sign-in method**, enable **Anonymous** and **Google** providers.
+4. In **Authentication → Settings → Authorized domains**, add `ttsvetko.github.io`.
+5. Create a **Cloud Firestore** database (production mode).
+
+### 2. Add the web configuration
+
+Copy the web app configuration into `src/app/firebase-config.ts`, replacing the empty values for `apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, and `appId`.
+
+The Firebase web configuration is intended to be included in a browser app; it is not a server secret. Firestore Security Rules are essential and must be deployed before enabling cloud sync.
+
+### 3. Apply Firestore rules
+
+Publish the contents of `firestore.rules` in **Firestore Database → Rules**. Each signed-in user can read and write only the document whose ID matches their Firebase Authentication UID.
+
+### Guest-to-Google flow
+
+- Before Firebase is configured, the app works as a local guest using browser storage.
+- After configuration, the app automatically creates an anonymous Firebase session for a guest.
+- **Запази прогреса с Google** links a Google identity to the anonymous account when possible.
+- If that Google identity already has an account, the app signs in to it and merges the current device's local lesson, vocabulary, and quiz progress with cloud progress.
+- Progress is stored in `users/{uid}` in Firestore. No passwords are collected by this app.
+
+### Local development
+
+Use the GitHub Pages host above as an authorized domain for production. For local development, also add `localhost` to Firebase Authentication's authorized domains.

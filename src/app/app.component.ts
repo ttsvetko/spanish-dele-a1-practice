@@ -15,6 +15,7 @@ import {MatExpansionModule} from '@angular/material/expansion';
 import {MatSnackBar,MatSnackBarModule} from '@angular/material/snack-bar';
 import {MatSelectModule} from '@angular/material/select';
 import {MatFormFieldModule} from '@angular/material/form-field';
+import {ProgressSyncService} from './progress-sync.service';
 
 declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENERAL_TESTS:any[]; } }
 @Component({
@@ -25,11 +26,15 @@ export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[];
  view='home'; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
- completed:number[]=[]; learned:string[]=[]; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
- constructor(private snack:MatSnackBar){}
- ngOnInit(){this.completed=this.read('a1done');this.learned=this.read('a1words');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});}
+ completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=this.progressSync.configured; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
+ constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService){}
+ ngOnInit(){this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
  private read(key:string):any[]{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}
- private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned))}
+ private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults};}
+ private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned));localStorage.setItem('a1quiz',JSON.stringify(this.quizResults));void this.progressSync.saveProgress(this.progressPayload());}
+ private mergeProgress(cloud:any,local:any){const remote=cloud||{};this.completed=[...new Set([...(remote.completed||[]),...(local.completed||[])])].sort((a,b)=>a-b);this.learned=[...new Set([...(remote.learned||[]),...(local.learned||[])])];const results=[...(remote.quizResults||[]),...(local.quizResults||[])];const unique=new Map(results.map((r:any)=>[r.id,r]));this.quizResults=[...unique.values()].sort((a:any,b:any)=>String(b.date).localeCompare(String(a.date))).slice(0,100);}
+ private async initializeCloudSync(){if(!this.firebaseConfigured)return;try{this.authUser=await this.progressSync.initialize();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,this.progressPayload());this.save();}catch(error){console.error(error);this.snack.open('Не успяхме да синхронизираме прогреса. Локалните данни са запазени.','OK',{duration:3500});}}
+ async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;const local=this.progressPayload();try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,local);this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
  private applyLocation(){const p=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}else if(p[0]==='flashcards'){this.cardUnit=p[1]===undefined?null:+p[1];this.view='cards';this.shuffle()}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
  private route(path:string){location.hash='/'+path}
  get currentUnit(){return this.units[this.current]||this.units[0]}
@@ -51,8 +56,8 @@ export class AppComponent implements OnInit {
  get card(){return this.deck[this.cardIndex]}
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
- nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else this.resultShown=true}
+ nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults.unshift({id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
- resetProgress(){if(confirm('Сигурен ли си, че искаш да изтриеш напредъка в този браузър?')){this.completed=[];this.learned=[];this.save();this.snack.open('Локалният напредък е нулиран','OK',{duration:2000})}}
+ resetProgress(){if(confirm('Сигурен ли си, че искаш да изтриеш напредъка в този браузър?')){this.completed=[];this.learned=[];this.quizResults=[];this.save();this.snack.open('Локалният напредък е нулиран','OK',{duration:2000})}}
 }

@@ -1132,3 +1132,15 @@ footer {
   border: 1px solid rgba(197, 31, 45, .16);
   font-weight: 500;
 }
+
+/* Account action in the top toolbar */
+.topbar .account-action {
+  margin-inline-start: 10px;
+  color: #fffaf0 !important;
+  border-color: rgba(255,255,255,.42) !important;
+  white-space: nowrap;
+}
+.topbar .account-action .mat-icon { color: #ffdf72; }
+@media (max-width: 700px) {
+  .topbar .account-action { font-size: .72rem; padding-inline: 8px; }
+}
