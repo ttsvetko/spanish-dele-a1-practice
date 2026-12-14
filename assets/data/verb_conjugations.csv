@@ -85,3 +85,9 @@ v0300,presente,indicativo,vosotros/as,madrugáis,
 v0300,presente,indicativo,ellos/ellas/ustedes,madrugan,
 v0100,presente,indicativo,él/ella/usted,llueve,"Форма, използвана в изрази за времето; обичайно се употребява в 3 л. ед.ч."
 v0101,presente,indicativo,él/ella/usted,nieva,"Форма, използвана в изрази за времето; обичайно се употребява в 3 л. ед.ч."
+v0179,presente,indicativo,yo,quiero,
+v0179,presente,indicativo,tú,quieres,
+v0179,presente,indicativo,él/ella/usted,quiere,
+v0179,presente,indicativo,nosotros/as,queremos,
+v0179,presente,indicativo,vosotros/as,queréis,
+v0179,presente,indicativo,ellos/ellas/ustedes,quieren,
