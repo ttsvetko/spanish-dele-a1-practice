@@ -1,0 +1,53 @@
+:host { display: block; }
+.library-shell { max-width: 1180px; margin: 0 auto; }
+.library-header { margin: 12px 0 28px; }
+.library-header h1 { margin: 4px 0 8px; font-size: clamp(2rem, 4vw, 3rem); }
+.library-header p, .level-overview p { color: var(--mat-sys-on-surface-variant, #667085); }
+.eyebrow { color: var(--mat-sys-primary, #356b62); font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+.level-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 28px; }
+.level-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: 158px; padding: 18px; text-align: left; border: 1px solid var(--mat-sys-outline-variant, #d6d9dc); border-radius: 16px; background: var(--mat-sys-surface, #fff); color: inherit; cursor: pointer; }
+.level-card:disabled { cursor: default; opacity: .65; }
+.level-card.selected { border: 2px solid var(--mat-sys-primary, #356b62); padding: 17px; background: var(--mat-sys-primary-container, #e8f2ef); }
+.level-code { font-size: 1.65rem; font-weight: 800; }
+.level-card strong { font-size: .95rem; }
+.level-card small { color: var(--mat-sys-on-surface-variant, #667085); }
+.level-status { margin-top: auto; font-size: .75rem; font-weight: 700; }
+.level-overview { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 20px 0; }
+.level-overview h2 { margin: 4px 0; }
+.level-stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.level-stats span { padding: 7px 10px; border-radius: 999px; background: var(--mat-sys-surface-container, #f1f3f4); font-size: .8rem; }
+.library-columns { display: grid; grid-template-columns: minmax(230px, .75fr) minmax(0, 1.8fr); gap: 20px; align-items: start; }
+.library-list, .grammar-panel, .coming-soon { border: 1px solid var(--mat-sys-outline-variant, #d6d9dc); border-radius: 16px; padding: 20px; background: var(--mat-sys-surface, #fff); }
+.library-list h3 { margin: 0 0 12px; font-size: 1rem; }
+.topic-link { display: flex; flex-direction: column; gap: 5px; width: 100%; padding: 12px; margin-bottom: 7px; text-align: left; border: 1px solid transparent; border-radius: 10px; background: transparent; color: inherit; cursor: pointer; }
+.topic-link.active { border-color: var(--mat-sys-primary, #356b62); background: var(--mat-sys-primary-container, #e8f2ef); }
+.topic-link small, .empty, .test-link p { color: var(--mat-sys-on-surface-variant, #667085); }
+.tests-heading { margin-top: 24px !important; }
+.test-link { padding: 12px 0; border-top: 1px solid var(--mat-sys-outline-variant, #d6d9dc); }
+.test-link p { font-size: .85rem; }
+.test-link button { border: 0; background: none; color: var(--mat-sys-primary, #356b62); font: inherit; font-weight: 700; cursor: pointer; padding: 5px 0; }
+.grammar-panel { min-height: 300px; }
+.markdown-content { line-height: 1.75; overflow-wrap: anywhere; }
+.markdown-content h1 { font-size: 1.7rem; line-height: 1.25; }
+.markdown-content h2 { margin-top: 28px; font-size: 1.25rem; }
+.markdown-content h3 { margin-top: 22px; font-size: 1.05rem; }
+.markdown-content strong { font-weight: 700; }
+.markdown-content code { padding: 2px 5px; border-radius: 5px; background: var(--mat-sys-surface-container, #f1f3f4); }
+.markdown-content li { margin: 5px 0; }
+.markdown-table-wrap { overflow-x: auto; margin: 14px 0; }
+.markdown-content table { width: 100%; border-collapse: collapse; }
+.markdown-content th, .markdown-content td { padding: 9px 12px; border-bottom: 1px solid var(--mat-sys-outline-variant, #d6d9dc); text-align: left; }
+.markdown-content th { background: var(--mat-sys-surface-container, #f1f3f4); }
+.state { padding: 24px 0; }
+.error { color: #b42318; }
+.coming-soon { padding: 28px; }
+@media (max-width: 850px) {
+  .level-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .library-columns { grid-template-columns: 1fr; }
+  .level-overview { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 480px) {
+  .level-card { padding: 13px; min-height: 145px; }
+  .level-card.selected { padding: 12px; }
+  .library-list, .grammar-panel, .coming-soon { padding: 15px; }
+}
