@@ -24,7 +24,12 @@ export class LearningTestPlayerComponent implements OnInit {
   constructor(private content: LearningContentService) {}
 
   async ngOnInit(): Promise<void> {
-    try { this.test = await this.content.loadTest(this.demoPath); }
+    try {
+      this.test = await this.content.loadTest(this.demoPath);
+      for (const question of this.test.questions) {
+        if (question.type === 'ordering') this.answers[question.id] = [...question.items].map(item => item.id).reverse();
+      }
+    }
     catch (error) { this.error = error instanceof Error ? error.message : 'Тестът не можа да бъде зареден.'; }
     finally { this.loading = false; }
   }
@@ -37,6 +42,17 @@ export class LearningTestPlayerComponent implements OnInit {
     const selected = new Set<string>((this.answers[questionId] as string[]) || []);
     checked ? selected.add(optionId) : selected.delete(optionId);
     this.answers[questionId] = [...selected];
+  }
+
+  setBlank(questionId: string, blankId: string, value: string): void {
+    this.answers[questionId] = { ...(this.answers[questionId] || {}), [blankId]: value };
+  }
+
+  fillPrompt(text: string): string { return text.replace(/\\{\\{[^}]+\\}\\}/g, '_____'); }
+
+  matchingOptions(questionId: string): string[] {
+    const question = this.getQuestion(questionId);
+    return question?.type === 'matching' ? question.pairs.map(pair => pair.right).reverse() : [];
   }
 
   setMatching(questionId: string, pairId: string, right: string): void {
