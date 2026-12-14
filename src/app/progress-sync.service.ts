@@ -77,7 +77,7 @@ export class ProgressSyncService {
     return snapshot.exists() ? snapshot.data() : null;
   }
 
-  async saveProgress(progress: { completed: number[]; learned: string[]; quizResults: any[] }): Promise<void> {
+  async saveProgress(progress: { completed: number[]; learned: string[]; quizResults: any[]; learningTestResults?: any[] }): Promise<void> {
     const user = this.currentUser;
     if (!this.db || !user) return;
     await setDoc(doc(this.db, 'users', user.uid), {
