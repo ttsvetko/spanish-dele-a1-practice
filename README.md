@@ -44,7 +44,7 @@ This is an evolving personal study aid, not an official DELE exam or a replaceme
 
 ## General A1 tests
 
-Three cumulative tests cover Units 0–8 with playful difficulty markers: 🌶️ easy, 🌶️🌶️ intermediate, and 🌶️🌶️🌶️ challenging. Each test has 10 questions, automatic scoring, and explanations for every answer. Unit-specific quizzes and the short mixed review remain available.
+Six cumulative tests cover Units 0–8 with three difficulty levels: 🌶️ easy, 🌶️🌶️ intermediate, and 🌶️🌶️🌶️ challenging. Each test has 10 questions, automatic scoring, and explanations for every answer. The additional tests broaden practice with A1 grammar from the coursebook and the uploaded grammar reference, including articles, gender and number agreement, present-tense forms, ser/estar/hay, demonstratives, quantifiers, reflexive verbs, object pronouns, interrogatives, prepositions, and por/para. Unit-specific quizzes and the short mixed review remain available.
 
 
 ## Navigation and flashcards
