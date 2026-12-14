@@ -902,3 +902,45 @@ footer {
   border-top: 1px solid rgba(197,31,45,.12);
   color: #8a4b43;
 }
+
+
+/* Bandera española en el encabezado: franja roja-amarilla-roja */
+.topbar {
+  position: sticky;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 0;
+}
+.topbar > * {
+  position: relative;
+  z-index: 1;
+}
+.topbar::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset-inline: 0;
+  bottom: 0;
+  height: 9px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    #a91522 0 24%,
+    #ffcf32 24% 76%,
+    #a91522 76% 100%
+  );
+  background-size: 100% 100%;
+  box-shadow: 0 -1px 0 rgba(255,255,255,.16), 0 2px 7px rgba(80,10,15,.2);
+}
+.topbar .brand {
+  text-shadow: 0 1px 10px rgba(255, 207, 50, .18);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .topbar::after {
+    animation: bandera-brillo 7s ease-in-out infinite;
+  }
+  @keyframes bandera-brillo {
+    0%, 100% { filter: saturate(1); }
+    50% { filter: saturate(1.25) brightness(1.08); }
+  }
+}
