@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { LearningContentService } from './learning-content.service';
 import { LearningQuestion, LearningTest } from './learning-content.models';
@@ -13,7 +13,7 @@ import { LearningQuestion, LearningTest } from './learning-content.models';
 })
 export class LearningTestPlayerComponent implements OnInit {
   @Output() completed = new EventEmitter<{ testId: string; level: string; title: string; score: number; maxScore: number; percentage: number; date: string }>();
-  readonly demoPath = 'assets/content/tests/A1/question-types-demo.md';
+  @Input() testPath = 'assets/content/tests/A1/question-types-demo.md';
   test: LearningTest | null = null;
   loading = true;
   error = '';
@@ -28,7 +28,7 @@ export class LearningTestPlayerComponent implements OnInit {
 
   private async loadTest(): Promise<void> {
     try {
-      this.test = await this.content.loadTest(this.demoPath);
+      this.test = await this.content.loadTest(this.testPath);
       for (const question of this.test.questions) {
         if (question.type === 'ordering') this.answers[question.id] = [...question.items].map(item => item.id).reverse();
       }
