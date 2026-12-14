@@ -26,9 +26,9 @@ export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[];
  view='home'; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
- completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=this.progressSync.configured; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
+ completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService){}
- ngOnInit(){this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
+ ngOnInit(){this.firebaseConfigured=this.progressSync.configured;this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.applyLocation());window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
  private read(key:string):any[]{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}
  private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults};}
  private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned));localStorage.setItem('a1quiz',JSON.stringify(this.quizResults));void this.progressSync.saveProgress(this.progressPayload());}
