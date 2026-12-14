@@ -29,12 +29,10 @@ Los días de la semana son masculinos y se escriben con minúscula. Usamos EL pa
 
 Основните изрази са por la mañana (сутрин), al mediodía (по обяд), por la tarde (следобед) и por la noche (вечер/нощем). За уикенда казваме el fin de semana. Изразите с por/al обикновено стоят като обстоятелство за време. Сравни: por la mañana (сутрин) и a las ocho de la mañana (в осем сутринта).
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para situar una actividad en una parte del día usamos por la mañana, al mediodía, por la tarde y por la noche. También decimos el fin de semana.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -53,12 +51,10 @@ Para situar una actividad en una parte del día usamos por la mañana, al mediod
 
 За да разкажем за рутината си, използваме сегашно време. Важно е да различаваш обикновените глаголи от местоименните: desayunar (закусвам), comer (обядвам/ям), cenar (вечерям), hacer la cama (оправям леглото), hacer deporte (спортувам), но levantarse (ставам), ducharse (взимам душ), vestirse (обличам се), acostarse (лягам си). Някои глаголи се учат като устойчиви изрази: hacer la cama, lavarse los dientes, salir del trabajo.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para hablar de la rutina usamos verbos como levantarse, desayunar, ducharse, vestirse, trabajar, comer, salir del trabajo, cenar y acostarse.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -88,12 +84,10 @@ Para hablar de la rutina usamos verbos como levantarse, desayunar, ducharse, ves
 
 Инфинитивите на тези глаголи завършват на -SE: levantarse, ducharse, llamarse, acostarse. При спрежение махаме -SE и поставяме подходящото местоимение пред спрегнатия глагол: yo me levanto, tú te levantas, ella se levanta. Местоимението се избира според подлога, не според рода: и мъж, и жена казват me ducho. Сравни: levantar algo = повдигам нещо; levantarse = ставам; lavar el coche = мия колата; lavarse = мия се. Не всеки глагол с -se се превежда буквално с „се“; някои са местоименни по речников модел и трябва да се учат така. Не изпускай местоимението.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los verbos pronominales se reconocen por el infinitivo en -SE. Al conjugarlos, el pronombre va delante del verbo: me levanto, te levantas, se levanta.
 
-</details>
 
 | Лице | Местоимение | LEVANTARSE | DUCHARSE |
 | --- | --- | --- | --- |
@@ -114,12 +108,10 @@ Los verbos pronominales se reconocen por el infinitivo en -SE. Al conjugarlos, e
 
 При спрегнат глагол местоимението стои пред него: Me levanto. При инфинитив може да се прикрепи към края: Quiero levantarme; Tengo que ducharme. При конструкция със спрегнат глагол + инфинитив са възможни и двете позиции: Me tengo que duchar / Tengo que ducharme. Не дублирай местоимението: не казваме *me tengo que ducharme.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Con un verbo conjugado, el pronombre va delante. Con un infinitivo, puede unirse al final. Con una perífrasis, puede ir delante del verbo conjugado o unido al infinitivo.
 
-</details>
 
 | Конструкция | Правилно | Неправилно |
 | --- | --- | --- |
@@ -136,12 +128,10 @@ Con un verbo conjugado, el pronombre va delante. Con un infinitivo, puede unirse
 
 При действия с части на собственото тяло испанският често използва възвратно местоимение + определителен член, а не притежателно местоимение: me lavo las manos, te lavas los dientes, se peina el pelo. Местоимението показва на кого принадлежи действието, а el/la/los/las стои пред частта на тялото.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Con partes del cuerpo es frecuente usar el pronombre reflexivo y el artículo definido: me lavo las manos, te lavas los dientes.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -161,12 +151,10 @@ Con partes del cuerpo es frecuente usar el pronombre reflexivo y el artículo de
 
 Сравни значението: LEVANTAR la mano = вдигам ръка; LEVANTARSE = ставам от леглото. DUCHAR a un niño = къпя дете; DUCHARSE = взимам душ. LLAMAR a Ana = обаждам се/викам Ана; LLAMARSE Ana = казвам се Ана. В някои случаи местоименната форма има собствено значение и не е буквално „себе си“. Затова учи глагола с неговата форма и значение: levantarse, ducharse, llamarse, acostarse.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 La forma con SE puede cambiar el significado o indicar una construcción pronominal. Aprende el verbo con su significado.
 
-</details>
 
 | Без -SE | С -SE | Разлика |
 | --- | --- | --- |
@@ -185,12 +173,10 @@ La forma con SE puede cambiar el significado o indicar una construcción pronomi
 
 При някои глаголи гласната в корена се променя в ударените форми на сегашно време. Промяната обикновено се появява при yo, tú, él/ella/usted и ellos/ellas/ustedes, но НЕ при nosotros/as и vosotros/as. Трите модела в урока са e → ie (empezar, preferir), o → ue (volver, dormir, poder, acostarse) и e → i (vestirse, pedir, servir). При местоименните глаголи местоимението остава пред спрегнатата форма: me visto, te acuestas.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Algunos verbos cambian una vocal de la raíz en las formas tónicas. El cambio aparece en yo, tú, él/ella/usted y ellos/ellas/ustedes, pero no en nosotros/as ni vosotros/as. Los modelos son e→ie, o→ue y e→i.
 
-</details>
 
 | Модел | Глагол | YO | TÚ | ÉL/ELLA | NOSOTROS | VOSOTROS | ELLOS |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,12 +197,10 @@ Algunos verbos cambian una vocal de la raíz en las formas tónicas. El cambio a
 
 Някои глаголи имат специална форма само в първо лице единствено число. В този урок са важни hacer → hago, poner → pongo и salir → salgo. При salir останалите форми са редовни. При hacer и poner също се променя само формата YO в сегашно време: tú haces / pones, nosotros hacemos / ponemos. В учебника се срещат и pedir/servir с e → i. Не смесвай промяната в корена с неправилната форма YO — това са различни модели.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Algunos verbos tienen una forma irregular en la primera persona singular: hago, pongo y salgo. Las demás formas siguen el patrón indicado en la tabla.
 
-</details>
 
 | Инфинитив | YO | TÚ | ÉL/ELLA | NOSOTROS | VOSOTROS | ELLOS |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -235,12 +219,10 @@ Algunos verbos tienen una forma irregular en la primera persona singular: hago, 
 
 ¿Qué hora es? пита колко е часът. Казваме ES LA UNA само за един часа и SON LAS… за останалите часове. ¿A qué hora…? пита в колко часа се случва нещо; отговорът започва с A: a la una, a las ocho. За минутите: y cinco (и пет), y diez (и десет), y cuarto (и четвърт), y media (и половина), menos veinte (без двадесет), menos cuarto (без четвърт). За 12:00 може да кажем las doce del mediodía; за полунощ — las doce de la noche. В официални разписания може да видиш 18:30 = las dieciocho treinta.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 ¿Qué hora es? pregunta la hora actual. Usamos ES LA UNA y SON LAS… para las demás horas. ¿A qué hora…? pregunta cuándo ocurre una actividad y respondemos con A + la/las.
 
-</details>
 
 | Време | Испански | Значение |
 | --- | --- | --- |
@@ -261,12 +243,10 @@ Algunos verbos tienen una forma irregular en la primera persona singular: hago, 
 
 За честота използваме наречия и изрази: siempre (винаги), casi siempre (почти винаги), normalmente (обикновено), a menudo (често), a veces (понякога), casi nunca (почти никога), nunca (никога). Можем да кажем колко пъти се случва нещо: una vez, dos veces, tres veces… al día / a la semana / al mes. Изрази с todos/todas показват повтаряемост: todos los días, todas las semanas, casi todos los sábados. При отрицание nunca може да стои след глагола с no: No voy nunca al teatro; или пред глагола без no: Nunca voy al teatro.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Para expresar frecuencia usamos adverbios como siempre, normalmente, a menudo, a veces, casi nunca y nunca, y expresiones como una vez a la semana o dos veces al mes.
 
-</details>
 
 | Испански | Български |
 | --- | --- |
@@ -290,12 +270,10 @@ Para expresar frecuencia usamos adverbios como siempre, normalmente, a menudo, a
 
 За да кажем, че едно действие става преди или след друго, използваме ANTES DE + инфинитив и DESPUÉS DE + инфинитив. Ако след тях има местоименен глагол, местоимението се прикрепя към инфинитива: antes de acostarme, después de ducharme. Сравни: Me ducho antes de desayunar (къпя се преди да закусвам); Después de levantarme, hago la cama (след като стана, оправям леглото). Не използваме спрегната форма непосредствено след de в тази конструкция.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 ANTES DE + infinitivo y DESPUÉS DE + infinitivo indican el orden de dos acciones. Si el infinitivo es pronominal, el pronombre se une al final: antes de acostarme, después de ducharme.
 
-</details>
 
 **Примери**
 
@@ -307,12 +285,10 @@ ANTES DE + infinitivo y DESPUÉS DE + infinitivo indican el orden de dos accione
 
 YO TAMBIÉN = и аз (съгласие с положително твърдение). YO TAMPOCO = и аз не (съгласие с отрицателно твърдение). YO NO = аз не (несъгласие с положително твърдение). YO SÍ = аз пък да (несъгласие с отрицателно твърдение). Изразите могат да се използват и без yo, ако подлогът е ясен. Важно е да реагираш спрямо полярността на предишното изречение, а не само спрямо това дали ти харесва действието.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 YO TAMBIÉN expresa acuerdo con una afirmación; YO TAMPOCO, acuerdo con una negación. YO NO contradice una afirmación y YO SÍ contradice una negación.
 
-</details>
 
 | Изказване | Съгласие | Несъгласие |
 | --- | --- | --- |
@@ -328,12 +304,10 @@ YO TAMBIÉN expresa acuerdo con una afirmación; YO TAMPOCO, acuerdo con una neg
 
 PRIMERO (първо), DESPUÉS (след това) и LUEGO (после) подреждат действията в хронологичен ред. Често се използват при описание на дневна рутина или специален ден. Могат да свързват няколко действия в едно изречение: Primero me levanto, después me ducho y luego desayuno.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 PRIMERO, DESPUÉS y LUEGO sirven para ordenar acciones cronológicamente y describir una rutina.
 
-</details>
 
 **Примери**
 
