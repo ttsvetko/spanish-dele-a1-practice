@@ -1,8 +1,8 @@
 import { Injectable } from '@angular/core';
 import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import {
-  Auth, GoogleAuthProvider, User, browserLocalPersistence, indexedDBLocalPersistence, getAuth, linkWithPopup,
-  onAuthStateChanged, setPersistence, signInAnonymously, signInWithPopup, signOut
+  Auth, GoogleAuthProvider, User, browserLocalPersistence, initializeAuth, linkWithPopup,
+  signInAnonymously, signInWithPopup, signOut
 } from 'firebase/auth';
 import {
   Firestore, doc, getDoc, getFirestore, serverTimestamp, setDoc
@@ -23,19 +23,13 @@ export class ProgressSyncService {
   async initialize(): Promise<User | null> {
     if (!this.configured) return null;
     this.app = getApps().length ? getApp() : initializeApp(firebaseConfig);
-    this.auth = getAuth(this.app);
+    // Configure persistence before Firebase Auth starts restoring the session.
+    // This avoids briefly initializing with an in-memory/default persistence mode.
+    this.auth = initializeAuth(this.app, { persistence: browserLocalPersistence });
     this.db = getFirestore(this.app);
 
-    // Wait until Firebase has restored the previous session before reading currentUser.
+    // Do not create a guest account until the persisted Google session is restored.
     await this.auth.authStateReady();
-
-    // Prefer IndexedDB persistence; fall back to localStorage on restricted browsers.
-    try {
-      await setPersistence(this.auth, indexedDBLocalPersistence);
-    } catch (error) {
-      console.warn('IndexedDB persistence unavailable; falling back to browser local persistence.', error);
-      await setPersistence(this.auth, browserLocalPersistence);
-    }
 
     if (!this.auth.currentUser) {
       await signInAnonymously(this.auth);
