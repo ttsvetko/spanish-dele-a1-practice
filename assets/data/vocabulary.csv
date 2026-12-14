@@ -1701,3 +1701,177 @@ v1700,Nueva York,Ню Йорк,proper noun,,,,Nueva York,,,,,,9,general,A1,,,,ge
 v1701,numeral,числително име,noun,,common,,numeral,,,,,,4,general,A1,,,,general,false,1
 v1702,presumido/-a,суетен / суетна,adjective,,,,presumido/-a,,,,,,6,general,A1,,,,general,false,1
 v1703,todo,всичко; всеки,determiner,,,,todo,,,,,,6,general,A1,,,,general,false,1
+v1704,objeto directo,пряко допълнение,noun,,common,,objeto directo,,,,,,2,general,A1,,,,general,false,1
+v1705,obrero/-a,работнически / работническа,adjective,,,,obrero/-a,,,,,,8,general,A1,,,,general,false,1
+v1706,ocasión,случай; повод,noun,,common,,ocasión,,,,,,6,general,A1,,,,general,false,1
+v1707,ocio,свободно време,noun,,common,,ocio,,,,,,8,general,A1,,,,general,false,1
+v1708,ocurrido,случил се,adjective,,,,ocurrido,,,,,,9,general,A1,,,,general,false,1
+v1709,oferta,оферта; предложение,noun,,common,,oferta,,,,,,8,general,A1,,,,general,false,1
+v1710,ofrecer,предлагам,verb,,,,ofrecer,,,,,,4,general,A1,,,,general,false,1
+v1711,oportunidad,възможност,noun,,common,,oportunidad,,,,,,9,general,A1,,,,general,false,1
+v1712,optimista,оптимистичен / оптимистична,adjective,,,,optimista,,,,,,9,general,A1,,,,general,false,1
+v1713,paciencia,търпение,noun,,common,,paciencia,,,,,,9,general,A1,,,,general,false,1
+v1714,Pacífico,Тихи океан,proper noun,,,,Pacífico,,,,,,3,general,A1,,,,general,false,1
+v1715,palacio,дворец,noun,,common,,palacio,,,,,,3,general,A1,,,,general,false,1
+v1716,pamplonés/-esa,от Памплона; памплонец / памплонка,adjective,,,,pamplonés/-esa,,,,,,8,general,A1,,,,general,false,1
+v1717,pan integral,пълнозърнест хляб,noun,,common,,pan integral,,,,,,7,general,A1,,,,general,false,1
+v1718,Panamá,Панама,proper noun,,,,Panamá,,,,,,7,general,A1,,,,general,false,1
+v1719,Panamericana,Панамериканска магистрала,proper noun,,,,Panamericana,,,,,,3,general,A1,,,,general,false,1
+v1720,panorámica,панорамна гледка,noun,,common,,panorámica,,,,,,3,general,A1,,,,general,false,1
+v1721,papa,картоф,noun,,common,,papa,,,,,,7,general,A1,,,,general,false,1
+v1722,par,чифт; двойка,noun,,common,,par,,,,,,9,general,A1,,,,general,false,1
+v1723,para mí,според мен; за мен,expression,,,,para mí,,,,,,1,general,A1,,,,general,false,1
+v1724,Paraguay,Парагвай,proper noun,,,,Paraguay,,,,,,3,general,A1,,,,general,false,1
+v1725,parecer,изглеждам; струва ми се,verb,,,,parecer,,,,,,5,general,A1,,,,general,false,1
+v1726,parking,паркинг,noun,,common,,parking,,,,,,8,general,A1,,,,general,false,1
+v1727,parque natural,природен парк,noun,,common,,parque natural,,,,,,3,general,A1,,,,general,false,1
+v1728,parrilla,скара; грил,noun,,common,,parrilla,,,,,,7,general,A1,,,,general,false,1
+v1729,parrillada,скара; ястие на грил,noun,,common,,parrillada,,,,,,7,general,A1,,,,general,false,1
+v1730,participar,участвам,verb,,,,participar,,,,,,9,general,A1,,,,general,false,1
+v1731,participio,причастие,noun,,common,,participio,,,,,,9,general,A1,,,,general,false,1
+v1732,pasar por,минавам през,verb,,,,pasar por,,,,,,3,general,A1,,,,general,false,1
+v1733,pasta de dientes,паста за зъби,noun,,common,,pasta de dientes,,,,,,4,general,A1,,,,general,false,1
+v1734,pastor/a,овчар / овчарка,noun,,common,,pastor/a,,,,,,9,general,A1,,,,general,false,1
+v1735,Patagonia,Патагония,proper noun,,,,Patagonia,,,,,,2,general,A1,,,,general,false,1
+v1736,pavo,пуешко месо; пуйка,noun,,common,,pavo,,,,,,7,general,A1,,,,general,false,1
+v1737,peatonal,пешеходен / пешеходна,adjective,,,,peatonal,,,,,,8,general,A1,,,,general,false,1
+v1738,Pequín,Пекин,proper noun,,,,Pequín,,,,,,3,general,A1,,,,general,false,1
+v1739,perder,губя,verb,,,,perder,,,,,,9,general,A1,,,,general,false,1
+v1740,perfumería,парфюмерия,noun,,common,,perfumería,,,,,,1,general,A1,,,,general,false,1
+v1741,pertenecer,принадлежа,verb,,,,pertenecer,,,,,,4,general,A1,,,,general,false,1
+v1742,pescador/a,рибар / рибарка,noun,,common,,pescador/a,,,,,,8,general,A1,,,,general,false,1
+v1743,pesimista,песимистичен / песимистична,adjective,,,,pesimista,,,,,,9,general,A1,,,,general,false,1
+v1744,peso,песо,noun,,common,,peso,,,,,,3,general,A1,,,,general,false,1
+v1745,petróleo,петрол,noun,,common,,petróleo,,,,,,3,general,A1,,,,general,false,1
+v1746,picar,хапвам; похапвам,verb,,,,picar,,,,,,7,general,A1,,,,general,false,1
+v1747,pimiento,чушка,noun,,common,,pimiento,,,,,,7,general,A1,,,,general,false,1
+v1748,pincho,шишче; хапка на шиш,noun,,common,,pincho,,,,,,7,general,A1,,,,general,false,1
+v1749,pingüino,пингвин,noun,,common,,pingüino,,,,,,1,general,A1,,,,general,false,1
+v1750,pintar,рисувам; боядисвам,verb,,,,pintar,,,,,,6,general,A1,,,,general,false,1
+v1751,plantar,засаждам,verb,,,,plantar,,,,,,9,general,A1,,,,general,false,1
+v1752,población,население,noun,,common,,población,,,,,,3,general,A1,,,,general,false,1
+v1753,poblado/-a,населен,adjective,,,,poblado/-a,,,,,,3,general,A1,,,,general,false,1
+v1754,poesía,поезия,noun,,common,,poesía,,,,,,9,general,A1,,,,general,false,1
+v1755,politécnico/-a,политехнически / политехническа,adjective,,,,politécnico/-a,,,,,,2,general,A1,,,,general,false,1
+v1756,poner la lavadora,пускам пералнята,expression,,,,poner la lavadora,,,,,,9,general,A1,,,,general,false,1
+v1757,pop,поп,noun,,common,,pop,,,,,,5,general,A1,,,,general,false,1
+v1758,por aquí,насам; наблизо,expression,,,,por aquí,,,,,,8,general,A1,,,,general,false,1
+v1759,por eso,затова,expression,,,,por eso,,,,,,3,general,A1,,,,general,false,1
+v1760,por fin,най-накрая,expression,,,,por fin,,,,,,3,general,A1,,,,general,false,1
+v1761,por las mañanas,сутрин; всяка сутрин,expression,,,,por las mañanas,,,,,,6,general,A1,,,,general,false,1
+v1762,porcentaje,процент,noun,,common,,porcentaje,,,,,,6,general,A1,,,,general,false,1
+v1763,posesivo,притежателно местоимение,noun,,common,,posesivo,,,,,,5,general,A1,,,,general,false,1
+v1764,preferencia,предпочитание,noun,,common,,preferencia,,,,,,4,general,A1,,,,general,false,1
+v1765,preferido/-a,предпочитан / предпочитана,adjective,,,,preferido/-a,,,,,,5,general,A1,,,,general,false,1
+v1766,premio,награда,noun,,common,,premio,,,,,,6,general,A1,,,,general,false,1
+v1767,prenda de vestir,дреха,noun,,common,,prenda de vestir,,,,,,4,general,A1,,,,general,false,1
+v1768,preparado/-a,готов / готова,adjective,,,,preparado/-a,,,,,,7,general,A1,,,,general,false,1
+v1769,preposición,предлог,noun,,common,,preposición,,,,,,2,general,A1,,,,general,false,1
+v1770,presente,сегашно време; настоящ,noun,,common,,presente,,,,,,4,general,A1,,,,general,false,1
+v1771,presente de indicativo,сегашно изявително време,noun,,common,,presente de indicativo,,,,,,2,general,A1,,,,general,false,1
+v1772,pretérito perfecto,минало неопределено време (pretérito perfecto),noun,,common,,pretérito perfecto,,,,,,9,general,A1,,,,general,false,1
+v1773,productor/a,продуцент / продуцентка,noun,,common,,productor/a,,,,,,3,general,A1,,,,general,false,1
+v1774,programar,програмирам; планирам,verb,,,,programar,,,,,,5,general,A1,,,,general,false,1
+v1775,protector solar,слънцезащитен продукт,noun,,common,,protector solar,,,,,,4,general,A1,,,,general,false,1
+v1776,proyector,проектор,noun,,common,,proyector,,,,,,1,general,A1,,,,general,false,1
+v1777,publicado/-a,публикуван / публикувана,adjective,,,,publicado/-a,,,,,,3,general,A1,,,,general,false,1
+v1778,quechua,кечуа,noun,,common,,quechua,,,,,,3,general,A1,,,,general,false,1
+v1779,queso fresco,прясно сирене,noun,,common,,queso fresco,,,,,,7,general,A1,,,,general,false,1
+v1780,Quito,Кито,proper noun,,,,Quito,,,,,,3,general,A1,,,,general,false,1
+v1781,ración,порция,noun,,common,,ración,,,,,,3,general,A1,,,,general,false,1
+v1782,realista,реалистичен / реалистична,adjective,,,,realista,,,,,,9,general,A1,,,,general,false,1
+v1783,realizado/-a,осъществен / осъществена,adjective,,,,realizado/-a,,,,,,8,general,A1,,,,general,false,1
+v1784,recomendación,препоръка,noun,,common,,recomendación,,,,,,8,general,A1,,,,general,false,1
+v1785,reconocer,признавам; разпознавам,verb,,,,reconocer,,,,,,9,general,A1,,,,general,false,1
+v1786,recorrer,обикалям; изминавам,verb,,,,recorrer,,,,,,3,general,A1,,,,general,false,1
+v1787,recurso,ресурс,noun,,common,,recurso,,,,,,1,general,A1,,,,general,false,1
+v1788,referirse a,отнасям се до,verb,,,,referirse a,,,,,,2,general,A1,,,,general,false,1
+v1789,reflexivo,възвратен,adjective,,,,reflexivo,,,,,,6,general,A1,,,,general,false,1
+v1790,regular,среден; задоволителен,adjective,,,,regular,,,,,,2,general,A1,,,,general,false,1
+v1791,relacionado/-a,свързан / свързана,adjective,,,,relacionado/-a,,,,,,2,general,A1,,,,general,false,1
+v1792,relleno/-a,пълнен / пълнена,adjective,,,,relleno/-a,,,,,,7,general,A1,,,,general,false,1
+v1793,rendirse,предавам се,verb,,,,rendirse,,,,,,4,general,A1,,,,general,false,1
+v1794,repoblar,заселвам отново,verb,,,,repoblar,,,,,,9,general,A1,,,,general,false,1
+v1795,res,говеждо месо,noun,,common,,res,,,,,,7,general,A1,,,,general,false,1
+v1796,resaltar,подчертавам,verb,,,,resaltar,,,,,,8,general,A1,,,,general,false,1
+v1797,resto,остатък; останалото,noun,,common,,resto,,,,,,9,general,A1,,,,general,false,1
+v1798,Reyes Magos,Тримата влъхви,proper noun,,,,Reyes Magos,,,,,,6,general,A1,,,,general,false,1
+v1799,ribera,речен бряг,noun,,common,,ribera,,,,,,8,general,A1,,,,general,false,1
+v1800,rock,рок,noun,,common,,rock,,,,,,5,general,A1,,,,general,false,1
+v1801,romanticismo,романтизъм,noun,,common,,romanticismo,,,,,,9,general,A1,,,,general,false,1
+v1802,Rotterdam,Ротердам,proper noun,,,,Rotterdam,,,,,,4,general,A1,,,,general,false,1
+v1803,ruinas mayas,руини на маите,noun,,common,,ruinas mayas,,,,,,3,general,A1,,,,general,false,1
+v1804,salsa,салса,noun,,common,,salsa,,,,,,2,general,A1,,,,general,false,1
+v1805,sangría,сангрия,noun,,common,,sangría,,,,,,2,general,A1,,,,general,false,1
+v1806,sanitario/-a,здравен; санитарен,adjective,,,,sanitario/-a,,,,,,8,general,A1,,,,general,false,1
+v1807,secuenciar,подреждам в последователност,verb,,,,secuenciar,,,,,,6,general,A1,,,,general,false,1
+v1808,seguridad,сигурност; безопасност,noun,,common,,seguridad,,,,,,8,general,A1,,,,general,false,1
+v1809,selva amazónica,Амазонска джунгла,noun,,common,,selva amazónica,,,,,,3,general,A1,,,,general,false,1
+v1810,selva,джунгла,noun,,common,,selva,,,,,,3,general,A1,,,,general,false,1
+v1811,sentimental,сантиментален / сантиментална,adjective,,,,sentimental,,,,,,5,general,A1,,,,general,false,1
+v1812,serbio/-a,сръбски; сърбин / сръбкиня,adjective,,,,serbio/-a,,,,,,2,general,A1,,,,general,false,1
+v1813,servicios,услуги,noun,,common,,servicios,,,,,,8,general,A1,,,,general,false,1
+v1814,servicios públicos,обществени услуги,noun,,common,,servicios públicos,,,,,,6,general,A1,,,,general,false,1
+v1815,servir,сервирам; служа,verb,,,,servir,,,,,,6,general,A1,,,,general,false,1
+v1816,sevillano/-a,севилски; севилец / севилянка,adjective,,,,sevillano/-a,,,,,,8,general,A1,,,,general,false,1
+v1817,Siberia,Сибир,proper noun,,,,Siberia,,,,,,3,general,A1,,,,general,false,1
+v1818,sin embargo,обаче,conjunction,,,,sin embargo,,,,,,9,general,A1,,,,general,false,1
+v1819,situado/-a,разположен / разположена,adjective,,,,situado/-a,,,,,,8,general,A1,,,,general,false,1
+v1820,situar,разполагам; поставям,verb,,,,situar,,,,,,6,general,A1,,,,general,false,1
+v1821,sorprendente,изненадващ / изненадваща,adjective,,,,sorprendente,,,,,,3,general,A1,,,,general,false,1
+v1822,sujeto,подлог,noun,,common,,sujeto,,,,,,2,general,A1,,,,general,false,1
+v1823,superlativo,превъзходна степен,noun,,common,,superlativo,,,,,,3,general,A1,,,,general,false,1
+v1824,tacos,такос,noun,,common,,tacos,,,,,,7,general,A1,,,,general,false,1
+v1825,Tailandia,Тайланд,proper noun,,,,Tailandia,,,,,,3,general,A1,,,,general,false,1
+v1826,tamal,тамал,noun,,common,,tamal,,,,,,3,general,A1,,,,general,false,1
+v1827,tamalería,магазин за тамалес,noun,,common,,tamalería,,,,,,7,general,A1,,,,general,false,1
+v1828,tan solo,само,expression,,,,tan solo,,,,,,9,general,A1,,,,general,false,1
+v1829,taquería,такерия; заведение за такос,noun,,common,,taquería,,,,,,7,general,A1,,,,general,false,1
+v1830,te amo,обичам те,expression,,,,te amo,,,,,,2,general,A1,,,,general,false,1
+v1831,te quiero,обичам те,expression,,,,te quiero,,,,,,9,general,A1,,,,general,false,1
+v1832,telenovela,телевизионна сапунена опера,noun,,common,,telenovela,,,,,,2,general,A1,,,,general,false,1
+v1833,templo,храм,noun,,common,,templo,,,,,,3,general,A1,,,,general,false,1
+v1834,tendencia,тенденция,noun,,common,,tendencia,,,,,,4,general,A1,,,,general,false,1
+v1835,terminación,окончание,noun,,common,,terminación,,,,,,9,general,A1,,,,general,false,1
+v1836,terminado/-a,завършен / завършена,adjective,,,,terminado/-a,,,,,,2,general,A1,,,,general,false,1
+v1837,ternera,телешко месо,noun,,common,,ternera,,,,,,7,general,A1,,,,general,false,1
+v1838,test,тест,noun,,common,,test,,,,,,6,general,A1,,,,general,false,1
+v1839,tienda de ropa,магазин за дрехи,noun,,common,,tienda de ropa,,,,,,8,general,A1,,,,general,false,1
+v1840,tirantes,презрамки,noun,,common,,tirantes,,,,,,4,general,A1,,,,general,false,1
+v1841,Titicaca,Титикака,proper noun,,,,Titicaca,,,,,,3,general,A1,,,,general,false,1
+v1842,tocar,свиря (на инструмент),verb,,,,tocar,,,,,,1,general,A1,,,,general,false,1
+v1843,todo tipo de,всякакъв вид,expression,,,,todo tipo de,,,,,,7,general,A1,,,,general,false,1
+v1844,Tokio,Токио,proper noun,,,,Tokio,,,,,,4,general,A1,,,,general,false,1
+v1845,tonelada,тон,noun,,common,,tonelada,,,,,,3,general,A1,,,,general,false,1
+v1846,tónico/-a,ударен (за сричка),adjective,,,,tónico/-a,,,,,,2,general,A1,,,,general,false,1
+v1847,torero,тореадор,noun,,common,,torero,,,,,,2,general,A1,,,,general,false,1
+v1848,tortilla de patata,испански омлет с картофи,noun,,common,,tortilla de patata,,,,,,7,general,A1,,,,general,false,1
+v1849,tortilla mexicana,мексиканска тортила,noun,,common,,tortilla mexicana,,,,,,2,general,A1,,,,general,false,1
+v1850,tostada,препечена филийка,noun,,common,,tostada,,,,,,7,general,A1,,,,general,false,1
+v1851,tráfico,трафик; движение,noun,,common,,tráfico,,,,,,8,general,A1,,,,general,false,1
+v1852,trigo,пшеница,noun,,common,,trigo,,,,,,7,general,A1,,,,general,false,1
+v1853,trompeta,тромпет,noun,,common,,trompeta,,,,,,9,general,A1,,,,general,false,1
+v1854,turístico/-a,туристически / туристическа,adjective,,,,turístico/-a,,,,,,3,general,A1,,,,general,false,1
+v1855,un poco de,малко (от),expression,,,,un poco de,,,,,,2,general,A1,,,,general,false,1
+v1856,valoración,оценка,noun,,common,,valoración,,,,,,8,general,A1,,,,general,false,1
+v1857,valorar,оценявам,verb,,,,valorar,,,,,,8,general,A1,,,,general,false,1
+v1858,vasco/-a,баски; баскиец / баскийка,adjective,,,,vasco/-a,,,,,,3,general,A1,,,,general,false,1
+v1859,vegetal,зеленчук; растителен,noun,,common,,vegetal,,,,,,7,general,A1,,,,general,false,1
+v1860,vendedor/a,продавач / продавачка,noun,,common,,vendedor/a,,,,,,4,general,A1,,,,general,false,1
+v1861,venido/-a,дошъл / дошла,adjective,,,,venido/-a,,,,,,8,general,A1,,,,general,false,1
+v1862,verbal,глаголен / глаголна,adjective,,,,verbal,,,,,,2,general,A1,,,,general,false,1
+v1863,versión original,оригинална версия,noun,,common,,versión original,,,,,,2,general,A1,,,,general,false,1
+v1864,viajado,пътувал,adjective,,,,viajado,,,,,,9,general,A1,,,,general,false,1
+v1865,vida nocturna,нощен живот,noun,,common,,vida nocturna,,,,,,2,general,A1,,,,general,false,1
+v1866,vinagre,оцет,noun,,common,,vinagre,,,,,,7,general,A1,,,,general,false,1
+v1867,vinculado/-a,свързан / свързана,adjective,,,,vinculado/-a,,,,,,6,general,A1,,,,general,false,1
+v1868,vino blanco,бяло вино,noun,,common,,vino blanco,,,,,,7,general,A1,,,,general,false,1
+v1869,vino rosado,розе,noun,,common,,vino rosado,,,,,,7,general,A1,,,,general,false,1
+v1870,vino tinto,червено вино,noun,,common,,vino tinto,,,,,,7,general,A1,,,,general,false,1
+v1871,violín,цигулка,noun,,common,,violín,,,,,,5,general,A1,,,,general,false,1
+v1872,virgen,девствен; непокътнат,adjective,,,,virgen,,,,,,8,general,A1,,,,general,false,1
+v1873,volcánico/-a,вулканичен / вулканична,adjective,,,,volcánico/-a,,,,,,4,general,A1,,,,general,false,1
+v1874,volver a,правя нещо отново,expression,,,,volver a,,,,,,9,general,A1,,,,general,false,1
+v1875,zapatillas deportivas,спортни обувки; маратонки,noun,,common,,zapatillas deportivas,,,,,,4,general,A1,,,,general,false,1
+v1876,zoo,зоопарк,noun,,common,,zoo,,,,,,1,general,A1,,,,general,false,1
+v1877,zumo,сок,noun,,common,,zumo,,,,,,1,general,A1,,,,general,false,1
