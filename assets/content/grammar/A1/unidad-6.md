@@ -8,12 +8,10 @@ _Ежедневие, навици и ритъм на деня_
 
 В испанския дните от седмицата са от мъжки род и се пишат с малка буква: el lunes, el martes… Когато говорим за конкретен ден, използваме el: El viernes tengo una reunión. Когато говорим за повтарящ се навик, използваме los: Los viernes voy al gimnasio. За да кажем кой ден е днес, не използваме член: Hoy es lunes. Забележи, че lunes, martes, miércoles, jueves и viernes не променят формата си в множествено число; el преминава в los.
 
-<details>
-<summary>Explicación en español</summary>
+### Explicación en español
 
 Los días de la semana son masculinos y se escriben con minúscula. Usamos EL para un día concreto y LOS para una actividad habitual. Para decir qué día es hoy, no usamos artículo.
 
-</details>
 
 | Форма | Употреба | Пример |
 | --- | --- | --- |
