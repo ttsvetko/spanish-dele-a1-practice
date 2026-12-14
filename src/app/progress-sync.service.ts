@@ -15,6 +15,7 @@ export class ProgressSyncService {
   private app: FirebaseApp | null = null;
   private auth: Auth | null = null;
   private db: Firestore | null = null;
+  private saveQueue: Promise<void> = Promise.resolve();
 
   get currentUser(): User | null {
     return this.auth?.currentUser ?? null;
@@ -78,11 +79,27 @@ export class ProgressSyncService {
   }
 
   async saveProgress(progress: { completed: number[]; learned: string[]; quizResults: any[]; learningTestResults?: any[] }): Promise<void> {
+    // Capture the destination account and an immutable snapshot now. A queued
+    // write must never follow a later account switch and land in another user.
     const user = this.currentUser;
-    if (!this.db || !user) return;
-    await setDoc(doc(this.db, 'users', user.uid), {
-      ...progress,
-      updatedAt: serverTimestamp()
-    }, { merge: true });
+    const db = this.db;
+    if (!db || !user) return;
+
+    const snapshot = {
+      completed: [...progress.completed],
+      learned: [...progress.learned],
+      quizResults: progress.quizResults.map(result => ({ ...result })),
+      learningTestResults: (progress.learningTestResults || []).map(result => ({ ...result }))
+    };
+
+    // Serialize writes so a slower, older request cannot overwrite newer progress.
+    const write = this.saveQueue.catch(() => undefined).then(async () => {
+      await setDoc(doc(db, 'users', user.uid), {
+        ...snapshot,
+        updatedAt: serverTimestamp()
+      }, { merge: true });
+    });
+    this.saveQueue = write;
+    await write;
   }
 }
