@@ -43,7 +43,7 @@ v0540,plantar,засаждам,verb,-ar,false,regular,,,Редовен глаг�
 v0544,poner,пускам пералнята,verb,-er,false,irregular,,irregular,Изразът poner la lavadora се спряга като poner; yo pongo.,9,general,A1,,
 v0553,reconocer,признавам,verb,-er,false,irregular,,yo irregular,Неправилен глагол в presente de indicativo.,9,general,A1,,
 v0555,recordar,помня,verb,-ar,false,irregular,o>ue,,Промяна в основата o>ue; при nosotros/as и vosotros/as няма промяна.,9,general,A1,,
-v0557,repoblar,заселвам отново,verb,-ar,true,stem_changing,o → ue,,"Промяна на коренната гласна o → ue в ударените форми: repueblo, repueblas, repuebla, repueblan.",9,general,A1,,
+v0557,repoblar,заселвам отново,verb,-ar,false,stem_changing,o → ue,,"Невъзвратен глагол repoblar; в сегашно време има промяна o → ue (repueblo, repueblas, repuebla, repoblamos, repobláis, repueblan).",9,general,A1,,
 v0561,sentirse bien,чувствам се добре,verb,-ir,true,stem_changing,e>ie,,Възвратен глагол с промяна e>ie; промяната липсва при nosotros/as и vosotros/as.,9,general,A1,,
 v0569,terminar,завършвам,verb,-ar,false,regular,,,Редовен глагол от група -ar.,9,general,A1,,
 v0577,volver,правя нещо отново,verb,-er,false,stem_changing,o>ue,,В израза volver a + infinitivo се спряга volver; промяна o>ue.,9,general,A1,,
