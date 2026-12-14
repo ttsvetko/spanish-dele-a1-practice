@@ -1069,3 +1069,57 @@ footer {
   .topbar .toolbar-sub { display: none; }
   .topbar .mat-mdc-chip { font-size: .72rem; }
 }
+
+
+/* Readability fix: strong, stable contrast in the toolbar */
+.topbar {
+  color: #ffffff !important;
+  background: linear-gradient(110deg, #54101b 0%, #861725 48%, #64111e 100%) !important;
+  background-image: linear-gradient(110deg, #54101b 0%, #861725 48%, #64111e 100%) !important;
+  text-shadow: none !important;
+  box-shadow: 0 5px 18px rgba(48, 7, 14, .22);
+}
+.topbar .brand,
+.topbar .brand > span,
+.topbar .toolbar-sub {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+.topbar .brand {
+  background: rgba(255,255,255,.10) !important;
+  border: 1px solid rgba(255,255,255,.28) !important;
+  font-weight: 800;
+}
+.topbar .brand > span {
+  color: #ffdc65 !important;
+}
+.topbar .toolbar-sub {
+  font-weight: 600 !important;
+}
+.topbar .mat-mdc-icon-button,
+.topbar .mat-mdc-icon-button .mat-icon {
+  color: #ffffff !important;
+}
+.topbar .mat-mdc-icon-button {
+  background: rgba(255,255,255,.12) !important;
+  border-color: rgba(255,255,255,.35) !important;
+}
+.topbar .mat-mdc-chip {
+  --mdc-chip-elevated-container-color: #ffdf72 !important;
+  --mdc-chip-label-text-color: #48101a !important;
+  background: #ffdf72 !important;
+  color: #48101a !important;
+  border: 1px solid #fff0b5 !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+.topbar .mat-mdc-chip .mdc-evolution-chip__text-label {
+  color: #48101a !important;
+  opacity: 1 !important;
+}
+.topbar::before { opacity: .12 !important; }
+.topbar::after { height: 6px; }
+@media (max-width: 600px) {
+  .topbar .brand { font-size: 1.12rem; }
+}
