@@ -37,7 +37,10 @@ export class AppComponent implements OnInit {
  async logoutGoogle(){this.authBusy=true;try{this.authUser=await this.progressSync.logoutGoogle();await this.progressSync.saveProgress(this.progressPayload());this.snack.open('Излезе от Google профила. Продължаваш като гост.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Не успяхме да излезем от профила. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
  async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;const local=this.progressPayload();try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,local);this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
  private applyLocation(){
-  const p=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
+  const hashParts=location.hash.replace(/^#\/?/,'').split('?');
+  const p=hashParts[0].split('/').filter(Boolean);
+  const hashQuery=new URLSearchParams(hashParts[1]||'');
+  this.dictionaryQuery=new URLSearchParams(location.search).get('q')??hashQuery.get('q')??'';
   if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}
   else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>w[3]===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
@@ -46,7 +49,16 @@ export class AppComponent implements OnInit {
     const id=p[2];
     if(id){const target=this.vocab.find((w:any)=>w[3]===id);if(target){if(!this.deck.some((w:any)=>w[3]===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>w[3]===id)}}
   }else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
- private route(path:string){const next='#/'+path;if(location.hash!==next)history.pushState({appRoute:true},'',next)}
+ private route(path:string){
+  const query=path==='dictionary'&&this.dictionaryQuery.trim()?'?q='+encodeURIComponent(this.dictionaryQuery.trim()):'';
+  const next=query+'#/'+path;
+  if(location.search+location.hash!==next)history.pushState({appRoute:true},'',next);
+ }
+ updateDictionaryQuery(value:string){
+  this.dictionaryQuery=value;
+  const query=value.trim()?'?q='+encodeURIComponent(value.trim()):'';
+  history.replaceState({appRoute:true},'',query+'#/dictionary');
+ }
  get currentUnit(){return this.units[this.current]||this.units[0]}
  get words(){return this.vocab.filter(v=>v[0]===this.current)}
  get selectedWordInfo(){
