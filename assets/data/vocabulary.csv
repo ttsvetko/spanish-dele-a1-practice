@@ -444,7 +444,7 @@ v0447,cerca de,около,expression,,,,cerca de,,,,,,9,general,A1,,,,general,tr
 v0448,campo,селска местност; провинция,noun,,masculine,el,campo,campos,,,,,9,general,A1,,,,general,true,15
 v0449,candidato/-a,кандидат,adjective,,,,candidato,,,,,,9,general,A1,,,,general,true,15
 v0450,cansado/-a,уморен / уморена,adjective,,,,cansado,,,,,,9,general,A1,,,,general,true,15
-v0451,conducir,шофирам,verb,,,,conducir,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0451,conducir,шофирам,verb,,,,conducir,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: conduzco.,9,general,A1,,,,general,true,15
 v0452,confuso/-a,объркан / объркана,adjective,,,,confuso,,,,,,9,general,A1,,,,general,true,15
 v0453,conservatorio,консерватория,noun,,masculine,el,conservatorio,conservatorios,,,,,9,general,A1,,,,general,true,15
 v0454,contigo,с теб,expression,,,,contigo,,,,,,9,general,A1,,,,general,true,15
@@ -486,7 +486,7 @@ v0489,fantástico/-a,фантастичен / фантастична,adjective,,
 v0490,generoso/-a,щедър / щедра,adjective,,,,generoso,,,,,,9,general,A1,,,,general,true,15
 v0491,flor,цвете,noun,,feminine,la,flor,flors,,,,,9,general,A1,,,,general,true,15
 v0492,formar,оформям; създавам,verb,,,,formar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
-v0493,haber,имам (спомагателен глагол),verb,,,,haber,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0493,haber,имам (спомагателен глагол),verb,,,,haber,,,,,Изцяло неправилен спомагателен глагол; безличната форма в сегашно време е hay.,9,general,A1,,,,general,true,15
 v0494,habilidad,умение,noun,,feminine,la,habilidad,habilidads,,,,,9,general,A1,,,,general,true,15
 v0495,fuera,навън,expression,,,,fuera,,,,,,9,general,A1,,,,general,true,15
 v0496,iniciativa,инициатива,noun,,feminine,la,iniciativa,iniciativas,,,,,9,general,A1,,,,general,true,15
@@ -509,7 +509,7 @@ v0512,lo,го; това (неутрално местоимение),pronoun,,,,l
 v0513,medio/-a,половин / половина,adjective,,,,medio,,,,,,9,general,A1,,,,general,true,15
 v0514,meditación,медитация,noun,,feminine,la,meditación,meditacións,,,,,9,general,A1,,,,general,true,15
 v0515,municipio,община,noun,,masculine,el,municipio,municipios,,,,,9,general,A1,,,,general,true,15
-v0516,mentir,лъжа,verb,,,,mentir,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0516,mentir,лъжа,verb,,,,mentir,,,,,"В сегашно време: e → ie в ударената основа (miento, mientes, miente, mienten); без промяна при nosotros и vosotros.",9,general,A1,,,,general,true,15
 v0517,músico/-a,музикант / музикантка,adjective,,,,músico,,,,,,9,general,A1,,,,general,true,15
 v0518,nadar,плувам,verb,,,,nadar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0519,neorural,неоселски; нов селски,adjective,,,,neorural,,,,,,9,general,A1,,,,general,true,15
@@ -548,7 +548,7 @@ v0551,rural,селски,adjective,,,,rural,,,,,,9,general,A1,,,,general,true,15
 v0552,realista,реалистичен / реалистична,adjective,,,,realista,,,,,,9,general,A1,,,,general,true,15
 v0553,reconocer,признавам,verb,,,,reconocer,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0554,¿sabías que…?,"знаеше ли, че…?",expression,,,,¿sabías que…?,,,,,,9,general,A1,,,,general,true,15
-v0555,recordar,помня,verb,,,,recordar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
+v0555,recordar,помня,verb,,,,recordar,,,,,"В сегашно време: o → ue в ударената основа (recuerdo, recuerdas, recuerda, recuerdan); без промяна при nosotros и vosotros.",9,general,A1,,,,general,true,15
 v0556,relajado/-a,спокоен / спокойна,adjective,,,,relajado,,,,,,9,general,A1,,,,general,true,15
 v0557,repoblar,заселвам отново,verb,,,,repoblar,,,,,"Инфинитив. В речника са отбелязани особености на сегашното време, когато са посочени.",9,general,A1,,,,general,true,15
 v0558,responsable,отговорен / отговорна,adjective,,,,responsable,,,,,,9,general,A1,,,,general,true,15
@@ -576,8 +576,8 @@ v0580,ver,виждам / гледам,verb,,,,ver,,,,,,1,general,A1,,,,general,t
 v0581,actividad,дейност,noun,,feminine,la,actividad,actividades,,,,,0,general,A1,,,,general,true,1
 v0582,adiós,довиждане,interjection,,,,adiós,,,,,,0,general,A1,,,,general,true,1
 v0583,página,страница,noun,,feminine,la,página,páginas,,,,,0,general,A1,,,,general,true,1
-v0584,pensar,мисля,verb,,,,pensar,,,,,,0,general,A1,,,,general,true,1
-v0585,repetir,повтарям,verb,,,,repetir,,,,,,0,general,A1,,,,general,true,1
+v0584,pensar,мисля,verb,,,,pensar,,,,,"В сегашно време: e → ie в ударената основа (pienso, piensas, piensa, piensan); без промяна при nosotros и vosotros.",0,general,A1,,,,general,true,1
+v0585,repetir,повтарям,verb,,,,repetir,,,,,"В сегашно време: e → i в ударената основа (repito, repites, repite, repiten); без промяна при nosotros и vosotros.",0,general,A1,,,,general,true,1
 v0586,ventana,прозорец,noun,,feminine,la,ventana,ventanas,,,,,0,general,A1,,,,general,true,1
 v0587,vale,добре; става,expression,,,,vale,,,,,,0,general,A1,,,,general,true,1
 v0588,abecedario,азбука,noun,,masculine,el,abecedario,abecedarios,,,,,1,general,A1,,,,general,true,1
@@ -732,13 +732,13 @@ v0736,grupo,група,noun,,common,,grupo,,,,,,4,general,A1,,,,general,true,1
 v0737,guapo/-a,красив / красива,adjective,,,,guapo/-a,,,,,,5,general,A1,,,,general,true,1
 v0738,guitarra,китара,noun,,common,,guitarra,,,,,,1,general,A1,,,,general,true,1
 v0739,gustar,харесвам,verb,,,,gustar,,,,,,5,general,A1,,,,general,true,1
-v0740,haber,има; спомагателен глагол haber,verb,,,,haber,,,,,,9,general,A1,,,,general,true,1
+v0740,haber,има; спомагателен глагол haber,verb,,,,haber,,,,,Изцяло неправилен спомагателен глагол; безличната форма в сегашно време е hay.,9,general,A1,,,,general,true,1
 v0741,habitación,стая,noun,,common,,habitación,,,,,,6,general,A1,,,,general,true,1
 v0742,habitante,жител / жителка,noun,,common,,habitante,,,,,,3,general,A1,,,,general,true,1
 v0743,hábito,навик,noun,,common,,hábito,,,,,,6,general,A1,,,,general,true,1
 v0744,hablar,говоря,verb,,,,hablar,,,,,,0,general,A1,,,,general,true,1
 v0745,hace sol,слънчево е,expression,,,,hace sol,,,,,,8,general,A1,,,,general,true,1
-v0746,hacer,правя,verb,,,,hacer,,,,,,2,general,A1,,,,general,true,1
+v0746,hacer,правя,verb,,,,hacer,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: hago.,2,general,A1,,,,general,true,1
 v0747,hacer fotos,снимам,expression,,,,hacer fotos,,,,,,2,general,A1,,,,general,true,1
 v0748,hasta luego,до скоро,expression,,,,hasta luego,,,,,,0,general,A1,,,,general,true,1
 v0749,hasta pronto,до скоро,expression,,,,hasta pronto,,,,,,0,general,A1,,,,general,true,1
@@ -776,7 +776,7 @@ v0780,jazz,джаз,noun,,common,,jazz,,,,,,5,general,A1,,,,general,true,1
 v0781,jefe/-a,шеф / шефка,noun,,common,,jefe/-a,,,,,,1,general,A1,,,,general,true,1
 v0782,joven,млад / млада,adjective,,,,joven,,,,,,1,general,A1,,,,general,true,1
 v0783,jueves,четвъртък,noun,,common,,jueves,,,,,,2,general,A1,,,,general,true,1
-v0784,jugar,играя,verb,,,,jugar,,,,,,1,general,A1,,,,general,true,1
+v0784,jugar,играя,verb,,,,jugar,,,,,"В сегашно време: u → ue в ударената основа (juego, juegas, juega, juegan); без промяна при nosotros и vosotros.",1,general,A1,,,,general,true,1
 v0785,julio,юли,noun,,common,,julio,,,,,,5,general,A1,,,,general,true,1
 v0786,junio,юни,noun,,common,,junio,,,,,,5,general,A1,,,,general,true,1
 v0787,kilómetro,километър,noun,,common,,kilómetro,,,,,,3,general,A1,,,,general,true,1
@@ -827,7 +827,7 @@ v0831,mejorar,подобрявам,verb,,,,mejorar,,,,,,2,general,A1,,,,general,
 v0832,melón,пъпеш,noun,,common,,melón,,,,,,2,general,A1,,,,general,true,1
 v0833,menos,по-малко,adverb,,,,menos,,,,,,6,general,A1,,,,general,true,1
 v0834,mensaje,съобщение,noun,,common,,mensaje,,,,,,5,general,A1,,,,general,true,1
-v0835,mentir,лъжа,verb,,,,mentir,,,,,,9,general,A1,,,,general,true,1
+v0835,mentir,лъжа,verb,,,,mentir,,,,,"В сегашно време: e → ie в ударената основа (miento, mientes, miente, mienten); без промяна при nosotros и vosotros.",9,general,A1,,,,general,true,1
 v0836,menú del día,обедно меню,noun,,common,,menú del día,,,,,,1,general,A1,,,,general,true,1
 v0837,mercado,пазар,noun,,common,,mercado,,,,,,3,general,A1,,,,general,true,1
 v0838,merendar,ям следобедна закуска,verb,,,,merendar,,,,,,7,general,A1,,,,general,true,1
@@ -940,7 +940,7 @@ v0944,pasión,страст,noun,,common,,pasión,,,,,,5,general,A1,,,,general,tr
 v0945,pasta,паста; макарони,noun,,common,,pasta,,,,,,7,general,A1,,,,general,true,1
 v0946,patata,картоф,noun,,common,,patata,,,,,,7,general,A1,,,,general,true,1
 v0947,patio,вътрешен двор,noun,,common,,patio,,,,,,8,general,A1,,,,general,true,1
-v0948,pedir,искам; поръчвам,verb,,,,pedir,,,,,,1,general,A1,,,,general,true,1
+v0948,pedir,искам; поръчвам,verb,,,,pedir,,,,,"В сегашно време: e → i в ударената основа (pido, pides, pide, piden); без промяна при nosotros и vosotros.",1,general,A1,,,,general,true,1
 v0949,película,филм,noun,,common,,película,,,,,,2,general,A1,,,,general,true,1
 v0950,peluquería,фризьорски салон,noun,,common,,peluquería,,,,,,6,general,A1,,,,general,true,1
 v0951,peor,по-лош; по-зле,adjective,,,,peor,,,,,,8,general,A1,,,,general,true,1
@@ -972,12 +972,12 @@ v0976,playa,плаж,noun,,common,,playa,,,,,,0,general,A1,,,,general,true,1
 v0977,plaza,площад,noun,,common,,plaza,,,,,,3,general,A1,,,,general,true,1
 v0978,plural,множествено число,noun,,common,,plural,,,,,,2,general,A1,,,,general,true,1
 v0979,poco/-a,малко,determiner,,,,poco/-a,,,,,,3,general,A1,,,,general,true,1
-v0980,poder,мога,verb,,,,poder,,,,,,0,general,A1,,,,general,true,1
+v0980,poder,мога,verb,,,,poder,,,,,"В сегашно време: o → ue в ударената основа (puedo, puedes, puede, pueden); без промяна при nosotros и vosotros.",0,general,A1,,,,general,true,1
 v0981,poema,стихотворение,noun,,common,,poema,,,,,,5,general,A1,,,,general,true,1
 v0982,policía,полицай / полицайка,noun,,common,,policía,,,,,,4,general,A1,,,,general,true,1
 v0983,política,политика,noun,,common,,política,,,,,,6,general,A1,,,,general,true,1
 v0984,pollo,пиле,noun,,common,,pollo,,,,,,7,general,A1,,,,general,true,1
-v0985,poner,слагам,verb,,,,poner,,,,,,4,general,A1,,,,general,true,1
+v0985,poner,слагам,verb,,,,poner,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: pongo.,4,general,A1,,,,general,true,1
 v0986,ponerse,обличам; слагам си,verb,,,,ponerse,,,,,,6,general,A1,,,,general,true,1
 v0987,popular,популярен / популярна,adjective,,,,popular,,,,,,3,general,A1,,,,general,true,1
 v0988,por,за; по; през,preposition,,,,por,,,,,,2,general,A1,,,,general,true,1
@@ -1000,7 +1000,7 @@ v1004,primero/-a,първи / първа,adjective,,,,primero/-a,,,,,,4,general,
 v1005,primo/-a,братовчед / братовчедка,noun,,common,,primo/-a,,,,,,5,general,A1,,,,general,true,1
 v1006,principio,начало,noun,,common,,principio,,,,,,5,general,A1,,,,general,true,1
 v1007,problema,проблем,noun,,common,,problema,,,,,,9,general,A1,,,,general,true,1
-v1008,producir,произвеждам,verb,,,,producir,,,,,,7,general,A1,,,,general,true,1
+v1008,producir,произвеждам,verb,,,,producir,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: produzco.,7,general,A1,,,,general,true,1
 v1009,producto,продукт,noun,,common,,producto,,,,,,3,general,A1,,,,general,true,1
 v1010,profesión,професия,noun,,common,,profesión,,,,,,1,general,A1,,,,general,true,1
 v1011,profesional,професионален / професионална,adjective,,,,profesional,,,,,,6,general,A1,,,,general,true,1
@@ -1020,7 +1020,7 @@ v1024,que,че,conjunction,,,,que,,,,,,0,general,A1,,,,general,true,1
 v1025,qué bien,колко хубаво,expression,,,,qué bien,,,,,,5,general,A1,,,,general,true,1
 v1026,¿qué?,какво?,pronoun,,,,¿qué?,,,,,,0,general,A1,,,,general,true,1
 v1027,quedarse,оставам,verb,,,,quedarse,,,,,,5,general,A1,,,,general,true,1
-v1028,querer,искам,verb,,,,querer,,,,,,1,general,A1,,,,general,true,1
+v1028,querer,искам,verb,,,,querer,,,,,"В сегашно време: e → ie в ударената основа (quiero, quieres, quiere, quieren); без промяна при nosotros и vosotros.",1,general,A1,,,,general,true,1
 v1029,queso,сирене,noun,,common,,queso,,,,,,7,general,A1,,,,general,true,1
 v1030,quién,кой,pronoun,,,,quién,,,,,,5,general,A1,,,,general,true,1
 v1031,¿quién es?,кой е?,expression,,,,¿quién es?,,,,,,1,general,A1,,,,general,true,1
@@ -1031,7 +1031,7 @@ v1035,rato,малко време,noun,,common,,rato,,,,,,6,general,A1,,,,general
 v1036,realizar,извършвам,verb,,,,realizar,,,,,,9,general,A1,,,,general,true,1
 v1037,recomendable,препоръчителен / препоръчителна,adjective,,,,recomendable,,,,,,7,general,A1,,,,general,true,1
 v1038,recomendar,препоръчвам,verb,,,,recomendar,,,,,,5,general,A1,,,,general,true,1
-v1039,recordar,помня,verb,,,,recordar,,,,,,9,general,A1,,,,general,true,1
+v1039,recordar,помня,verb,,,,recordar,,,,,"В сегашно време: o → ue в ударената основа (recuerdo, recuerdas, recuerda, recuerdan); без промяна при nosotros и vosotros.",9,general,A1,,,,general,true,1
 v1040,recto,направо,adverb,,,,recto,,,,,,8,general,A1,,,,general,true,1
 v1041,refresco,безалкохолна напитка,noun,,common,,refresco,,,,,,7,general,A1,,,,general,true,1
 v1042,regalo,подарък,noun,,common,,regalo,,,,,,4,general,A1,,,,general,true,1
@@ -1066,7 +1066,7 @@ v1070,saber,зная,verb,,,,saber,,,,,,1,general,A1,,,,general,true,1
 v1071,sal,сол,noun,,common,,sal,,,,,,3,general,A1,,,,general,true,1
 v1072,salado/-a,солен / солена,adjective,,,,salado/-a,,,,,,7,general,A1,,,,general,true,1
 v1073,salchichón,салам,noun,,common,,salchichón,,,,,,7,general,A1,,,,general,true,1
-v1074,salir,излизам,verb,,,,salir,,,,,,2,general,A1,,,,general,true,1
+v1074,salir,излизам,verb,,,,salir,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: salgo.,2,general,A1,,,,general,true,1
 v1075,salir de noche,излизам вечер,expression,,,,salir de noche,,,,,,2,general,A1,,,,general,true,1
 v1076,saludar,поздравявам,verb,,,,saludar,,,,,,1,general,A1,,,,general,true,1
 v1077,saludo,поздрав,noun,,common,,saludo,,,,,,0,general,A1,,,,general,true,1
@@ -1077,7 +1077,7 @@ v1081,satisfecho/-a,доволен / доволна,adjective,,,,satisfecho/-a,,
 v1082,secador de pelo,сешоар,noun,,common,,secador de pelo,,,,,,4,general,A1,,,,general,true,1
 v1083,seco/-a,сух / суха,adjective,,,,seco/-a,,,,,,3,general,A1,,,,general,true,1
 v1084,secreto,тайна,noun,,common,,secreto,,,,,,2,general,A1,,,,general,true,1
-v1085,seguir,продължавам,verb,,,,seguir,,,,,,8,general,A1,,,,general,true,1
+v1085,seguir,продължавам,verb,,,,seguir,,,,,"В сегашно време: e → i в ударената основа (sigo, sigues, sigue, siguen); без промяна при nosotros и vosotros.",8,general,A1,,,,general,true,1
 v1086,segundo/-a,втори / втора,adjective,,,,segundo/-a,,,,,,3,general,A1,,,,general,true,1
 v1087,seguramente,със сигурност,adverb,,,,seguramente,,,,,,6,general,A1,,,,general,true,1
 v1088,semana,седмица,noun,,common,,semana,,,,,,2,general,A1,,,,general,true,1
@@ -1085,7 +1085,7 @@ v1089,señor/a,господин / госпожа,noun,,common,,señor/a,,,,,,1,g
 v1090,sentimiento,чувство,noun,,common,,sentimiento,,,,,,9,general,A1,,,,general,true,1
 v1091,sentirse bien,чувствам се добре,expression,,,,sentirse bien,,,,,,9,general,A1,,,,general,true,1
 v1092,septiembre,септември,noun,,common,,septiembre,,,,,,5,general,A1,,,,general,true,1
-v1093,ser,съм,verb,,,,ser,,,,,,1,general,A1,,,,general,true,1
+v1093,ser,съм,verb,,,,ser,,,,,"Изцяло неправилен глагол в сегашно време: soy, eres, es, somos, sois, son.",1,general,A1,,,,general,true,1
 v1094,serio/-a,сериозен / сериозна,adjective,,,,serio/-a,,,,,,5,general,A1,,,,general,true,1
 v1095,sí,да,adverb,,,,sí,,,,,,0,general,A1,,,,general,true,1
 v1096,siempre,винаги,adverb,,,,siempre,,,,,,2,general,A1,,,,general,true,1
@@ -1131,7 +1131,7 @@ v1135,teatro,театър,noun,,common,,teatro,,,,,,1,general,A1,,,,general,true
 v1136,tele,телевизор,noun,,common,,tele,,,,,,1,general,A1,,,,general,true,1
 v1137,teléfono,телефон,noun,,common,,teléfono,,,,,,1,general,A1,,,,general,true,1
 v1138,televisión,телевизия,noun,,common,,televisión,,,,,,6,general,A1,,,,general,true,1
-v1139,tener,имам,verb,,,,tener,,,,,,1,general,A1,,,,general,true,1
+v1139,tener,имам,verb,,,,tener,,,,,"Неправилна форма в 1 л. ед. ч.: tengo; също e → ie в ударените форми (tienes, tiene, tienen).",1,general,A1,,,,general,true,1
 v1140,tenis,тенис,noun,,common,,tenis,,,,,,1,general,A1,,,,general,true,1
 v1141,terminar,завършвам,verb,,,,terminar,,,,,,9,general,A1,,,,general,true,1
 v1142,terraza,тераса,noun,,common,,terraza,,,,,,8,general,A1,,,,general,true,1
@@ -1153,7 +1153,7 @@ v1157,totalmente,напълно,adverb,,,,totalmente,,,,,,9,general,A1,,,,genera
 v1158,trabajar,работя,verb,,,,trabajar,,,,,,1,general,A1,,,,general,true,1
 v1159,trabajo,работа; работно място,noun,,common,,trabajo,,,,,,2,general,A1,,,,general,true,1
 v1160,tradicional,традиционен / традиционна,adjective,,,,tradicional,,,,,,7,general,A1,,,,general,true,1
-v1161,traer,нося; донасям,verb,,,,traer,,,,,,7,general,A1,,,,general,true,1
+v1161,traer,нося; донасям,verb,,,,traer,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: traigo.,7,general,A1,,,,general,true,1
 v1162,tranquilo/-a,спокоен / спокойна,adjective,,,,tranquilo/-a,,,,,,8,general,A1,,,,general,true,1
 v1163,transporte,транспорт,noun,,common,,transporte,,,,,,8,general,A1,,,,general,true,1
 v1164,tren,влак,noun,,common,,tren,,,,,,8,general,A1,,,,general,true,1
@@ -1201,7 +1201,7 @@ v1205,visitar,посещавам,verb,,,,visitar,,,,,,2,general,A1,,,,general,tr
 v1206,vivienda,жилище,noun,,common,,vivienda,,,,,,8,general,A1,,,,general,true,1
 v1207,vivir,живея,verb,,,,vivir,,,,,,2,general,A1,,,,general,true,1
 v1208,volcán,вулкан,noun,,common,,volcán,,,,,,3,general,A1,,,,general,true,1
-v1209,volver,връщам се,verb,,,,volver,,,,,,6,general,A1,,,,general,true,1
+v1209,volver,връщам се,verb,,,,volver,,,,,"В сегашно време: o → ue в ударената основа (vuelvo, vuelves, vuelve, vuelven); без промяна при nosotros и vosotros.",6,general,A1,,,,general,true,1
 v1210,vosotros/-as,"вие (мн.ч., неофициално)",pronoun,,,,vosotros/-as,,,,,,1,general,A1,,,,general,true,1
 v1211,vuestro/-a,ваш / ваша / ваше,determiner,,,,vuestro/-a,,,,,,5,general,A1,,,,general,true,1
 v1212,y,и,conjunction,,,,y,,,,,,0,general,A1,,,,general,true,1
@@ -1302,9 +1302,9 @@ v1306,comprar,купувам,verb,,,,comprar,,,,,,2,general,A1,,,,general,true,1
 v1307,compras,пазаруване,noun,,common,,compras,,,,,,2,general,A1,,,,general,true,1
 v1308,común,общ / обща,adjective,,,,común,,,,,,3,general,A1,,,,general,true,1
 v1309,con,с,preposition,,,,con,,,,,,0,general,A1,,,,general,true,1
-v1310,conocer,познавам,verb,,,,conocer,,,,,,2,general,A1,,,,general,true,1
+v1310,conocer,познавам,verb,,,,conocer,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: conozco.,2,general,A1,,,,general,true,1
 v1311,consejo,съвет,noun,,common,,consejo,,,,,,5,general,A1,,,,general,true,1
-v1312,contar,разказвам; броя,verb,,,,contar,,,,,,5,general,A1,,,,general,true,1
+v1312,contar,разказвам; броя,verb,,,,contar,,,,,"В сегашно време: o → ue в ударената основа (cuento, cuentas, cuenta, cuentan); без промяна при nosotros и vosotros.",5,general,A1,,,,general,true,1
 v1313,contento/-a,доволен / доволна,adjective,,,,contento/-a,,,,,,2,general,A1,,,,general,true,1
 v1314,contestar,отговарям,verb,,,,contestar,,,,,,1,general,A1,,,,general,true,1
 v1315,copa,чаша (за вино),noun,,common,,copa,,,,,,7,general,A1,,,,general,true,1
@@ -1313,7 +1313,7 @@ v1317,correcto/-a,правилен / правилна,adjective,,,,correcto/-a,,
 v1318,correr,тичам,verb,,,,correr,,,,,,9,general,A1,,,,general,true,1
 v1319,corto/-a,къс / къса,adjective,,,,corto/-a,,,,,,3,general,A1,,,,general,true,1
 v1320,cosa,нещо; вещ,noun,,common,,cosa,,,,,,2,general,A1,,,,general,true,1
-v1321,costar,струвам,verb,,,,costar,,,,,,4,general,A1,,,,general,true,1
+v1321,costar,струвам,verb,,,,costar,,,,,"В сегашно време: o → ue в ударената основа (cuesto, cuestas, cuesta, cuestan); без промяна при nosotros и vosotros.",4,general,A1,,,,general,true,1
 v1322,creer,вярвам; мисля,verb,,,,creer,,,,,,5,general,A1,,,,general,true,1
 v1323,cuál,кой / коя / кое,pronoun,,,,cuál,,,,,,1,general,A1,,,,general,true,1
 v1324,¿cuál es tu…?,кой е твоят…?,expression,,,,¿cuál es tu…?,,,,,,1,general,A1,,,,general,true,1
@@ -1331,7 +1331,7 @@ v1335,dar,давам,verb,,,,dar,,,,,,2,general,A1,,,,general,true,1
 v1336,de,от; на,preposition,,,,de,,,,,,0,general,A1,,,,general,true,1
 v1337,de nada,няма защо,expression,,,,de nada,,,,,,0,general,A1,,,,general,true,1
 v1338,debajo de,под,preposition,,,,debajo de,,,,,,8,general,A1,,,,general,true,1
-v1339,decir,казвам,verb,,,,decir,,,,,,2,general,A1,,,,general,true,1
+v1339,decir,казвам,verb,,,,decir,,,,,"Неправилна форма в 1 л. ед. ч.: digo; в ударените форми e → i (dices, dice, dicen).",2,general,A1,,,,general,true,1
 v1340,deporte,спорт,noun,,common,,deporte,,,,,,2,general,A1,,,,general,true,1
 v1341,desayuno,закуска,noun,,common,,desayuno,,,,,,7,general,A1,,,,general,true,1
 v1342,describir,описвам,verb,,,,describir,,,,,,1,general,A1,,,,general,true,1
@@ -1351,7 +1351,7 @@ v1355,divertido/-a,забавен / забавна,adjective,,,,divertido/-a,,,,
 v1356,domingo,неделя,noun,,common,,domingo,,,,,,6,general,A1,,,,general,true,1
 v1357,dónde,къде,adverb,,,,dónde,,,,,,1,general,A1,,,,general,true,1
 v1358,¿dónde está…?,къде е…?,expression,,,,¿dónde está…?,,,,,,1,general,A1,,,,general,true,1
-v1359,dormir,спя,verb,,,,dormir,,,,,,6,general,A1,,,,general,true,1
+v1359,dormir,спя,verb,,,,dormir,,,,,"В сегашно време: o → ue в ударената основа (duermo, duermes, duerme, duermen); без промяна при nosotros и vosotros.",6,general,A1,,,,general,true,1
 v1360,ducha,душ,noun,,common,,ducha,,,,,,6,general,A1,,,,general,true,1
 v1361,durante,по време на,preposition,,,,durante,,,,,,6,general,A1,,,,general,true,1
 v1362,economía,икономика,noun,,common,,economía,,,,,,3,general,A1,,,,general,true,1
@@ -1362,15 +1362,15 @@ v1366,ejemplo,пример,noun,,common,,ejemplo,,,,,,2,general,A1,,,,general,tr
 v1367,el,определителен член за м.р.,article,,,,el,,,,,,1,general,A1,,,,general,true,1
 v1368,ella,тя,pronoun,,,,ella,,,,,,1,general,A1,,,,general,true,1
 v1369,ellos/-as,те,pronoun,,,,ellos/-as,,,,,,2,general,A1,,,,general,true,1
-v1370,empezar,започвам,verb,,,,empezar,,,,,,6,general,A1,,,,general,true,1
+v1370,empezar,започвам,verb,,,,empezar,,,,,"В сегашно време: e → ie в ударената основа (empiezo, empiezas, empieza, empiezan); без промяна при nosotros и vosotros.",6,general,A1,,,,general,true,1
 v1371,empresa,фирма,noun,,common,,empresa,,,,,,4,general,A1,,,,general,true,1
 v1372,en,в; на,preposition,,,,en,,,,,,0,general,A1,,,,general,true,1
 v1373,encantar,обожавам,verb,,,,encantar,,,,,,5,general,A1,,,,general,true,1
 v1374,encima de,върху,preposition,,,,encima de,,,,,,8,general,A1,,,,general,true,1
-v1375,encontrar,намирам,verb,,,,encontrar,,,,,,3,general,A1,,,,general,true,1
+v1375,encontrar,намирам,verb,,,,encontrar,,,,,"В сегашно време: o → ue в ударената основа (encuentro, encuentras, encuentra, encuentran); без промяна при nosotros и vosotros.",3,general,A1,,,,general,true,1
 v1376,enero,януари,noun,,common,,enero,,,,,,5,general,A1,,,,general,true,1
 v1377,enfermo/-a,болен / болна,adjective,,,,enfermo/-a,,,,,,6,general,A1,,,,general,true,1
-v1378,entender,разбирам,verb,,,,entender,,,,,,2,general,A1,,,,general,true,1
+v1378,entender,разбирам,verb,,,,entender,,,,,"В сегашно време: e → ie в ударената основа (entiendo, entiendes, entiende, entienden); без промяна при nosotros и vosotros.",2,general,A1,,,,general,true,1
 v1379,entonces,тогава,adverb,,,,entonces,,,,,,2,general,A1,,,,general,true,1
 v1380,entrada,вход; билет,noun,,common,,entrada,,,,,,5,general,A1,,,,general,true,1
 v1381,entre,между,preposition,,,,entre,,,,,,8,general,A1,,,,general,true,1
@@ -1378,7 +1378,7 @@ v1382,es,е,verb,,,,es,,,,,,1,general,A1,,,,general,true,1
 v1383,escuchar,слушам,verb,,,,escuchar,,,,,,1,general,A1,,,,general,true,1
 v1384,español/-a,испански; испанец / испанка,adjective,,,,español/-a,,,,,,1,general,A1,,,,general,true,1
 v1385,España,Испания,proper noun,,,,España,,,,,,1,general,A1,,,,general,true,1
-v1386,estar,съм; намирам се,verb,,,,estar,,,,,,1,general,A1,,,,general,true,1
+v1386,estar,съм; намирам се,verb,,,,estar,,,,,Неправилна форма в 1 л. ед. ч. на сегашно време: estoy.,1,general,A1,,,,general,true,1
 v1387,este/-a,този / тази,determiner,,,,este/-a,,,,,,1,general,A1,,,,general,true,1
 v1388,estudiar,уча,verb,,,,estudiar,,,,,,1,general,A1,,,,general,true,1
 v1389,estudio,учене; студио,noun,,common,,estudio,,,,,,1,general,A1,,,,general,true,1
@@ -1387,7 +1387,7 @@ v1391,examen,изпит,noun,,common,,examen,,,,,,2,general,A1,,,,general,true,1
 v1392,fácil,лесен / лесна,adjective,,,,fácil,,,,,,2,general,A1,,,,general,true,1
 v1393,feliz,щастлив / щастлива,adjective,,,,feliz,,,,,,5,general,A1,,,,general,true,1
 v1394,forma,форма; начин,noun,,common,,forma,,,,,,2,general,A1,,,,general,true,1
-v1395,ir,отивам,verb,,,,ir,,,,,,0,general,A1,,,,general,true,1
+v1395,ir,отивам,verb,,,,ir,,,,,"Изцяло неправилен глагол в сегашно време: voy, vas, va, vamos, vais, van.",0,general,A1,,,,general,true,1
 v1396,médico/-a,лекар / лекарка,noun,,common,,médico/-a,,,,,,1,general,A1,,,,general,true,1
 v1397,número,номер,noun,,common,,número,,,,,,1,general,A1,,,,general,true,1
 v1398,papel,хартия,noun,,common,,papel,,,,,,1,general,A1,,,,general,true,1
@@ -1455,7 +1455,7 @@ v1459,egoísta,егоистичен / егоистична,adjective,,,,egoísta
 v1460,el Caribe,Карибите,proper noun,,,,el Caribe,,,,,,3,general,A1,,,,general,false,1
 v1461,elaborar,приготвям; изработвам,verb,,,,elaborar,,,,,,7,general,A1,,,,general,false,1
 v1462,elegido/-a,избран / избрана,adjective,,,,elegido/-a,,,,,,5,general,A1,,,,general,false,1
-v1463,elegir,избирам,verb,,,,elegir,,,,,,1,general,A1,,,,general,false,1
+v1463,elegir,избирам,verb,,,,elegir,,,,,В сегашно време: e → i в ударената основа; 1 л. ед. ч. е elijo.,1,general,A1,,,,general,false,1
 v1464,emblemático/-a,емблематичен / емблематична,adjective,,,,emblemático/-a,,,,,,8,general,A1,,,,general,false,1
 v1465,embutido,колбас; сушен месен продукт,noun,,common,,embutido,,,,,,7,general,A1,,,,general,false,1
 v1466,empanada,емпанада; пълнена тестена закуска,noun,,common,,empanada,,,,,,3,general,A1,,,,general,false,1
