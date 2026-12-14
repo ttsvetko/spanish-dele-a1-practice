@@ -84,6 +84,8 @@ Para hablar de la rutina usamos verbos como levantarse, desayunar, ducharse, ves
 
 ## 4. Възвратни и местоименни глаголи · Verbos pronominales
 
+> **Бележка:** Модел: INFINITIVO levantarse → YO me levanto. Ако искаш да кажеш „ставам“, не изпускай ME.
+
 Инфинитивите на тези глаголи завършват на -SE: levantarse, ducharse, llamarse, acostarse. При спрежение махаме -SE и поставяме подходящото местоимение пред спрегнатия глагол: yo me levanto, tú te levantas, ella se levanta. Местоимението се избира според подлога, не според рода: и мъж, и жена казват me ducho. Сравни: levantar algo = повдигам нещо; levantarse = ставам; lavar el coche = мия колата; lavarse = мия се. Не всеки глагол с -se се превежда буквално с „се“; някои са местоименни по речников модел и трябва да се учат така. Не изпускай местоимението.
 
 <details>
@@ -154,6 +156,8 @@ Con partes del cuerpo es frecuente usar el pronombre reflexivo y el artículo de
 - ¿Te cepillas los dientes después de comer? — Миеш ли си зъбите след хранене?
 
 ## 4C. Защо някои глаголи са с -SE, а други — без?
+
+> **Бележка:** В речника търси инфинитива с -se, когато това е формата, която трябва да използваш: levantarse → me levanto; ducharse → me ducho.
 
 Сравни значението: LEVANTAR la mano = вдигам ръка; LEVANTARSE = ставам от леглото. DUCHAR a un niño = къпя дете; DUCHARSE = взимам душ. LLAMAR a Ana = обаждам се/викам Ана; LLAMARSE Ana = казвам се Ана. В някои случаи местоименната форма има собствено значение и не е буквално „себе си“. Затова учи глагола с неговата форма и значение: levantarse, ducharse, llamarse, acostarse.
 
