@@ -3,8 +3,8 @@
   @else if (error) { <div class="state error" role="alert"><h2>Тестът не се зареди</h2><p>{{ error }}</p></div> }
   @else if (test) {
     <header class="test-header">
-      <div><p class="eyebrow">{{ test.level }} · ДЕМОНСТРАЦИЯ</p><h1>{{ test.title }}</h1><p>{{ test.description }}</p></div>
-      <span class="question-count">{{ test.questions.length }} типа задачи</span>
+      <div><p class="eyebrow">{{ test.level }} · УПРАЖНЕНИЕ</p><h1>{{ test.title }}</h1><p>{{ test.description }}</p></div>
+      <span class="question-count">{{ test.questions.length }} въпроса</span>
     </header>
     @for (question of test.questions; track question.id; let i = $index) {
       <article class="question-card" [class.correct-card]="submitted && questionScore(question) === question.points" [class.partial-card]="submitted && questionScore(question) > 0 && questionScore(question) < question.points">
