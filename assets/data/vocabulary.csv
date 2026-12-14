@@ -585,3 +585,24 @@ v0584,pensar,мисля,verb,,,,pensar,,,,,,0,general,A1,,,,general,true,1
 v0585,repetir,повтарям,verb,,,,repetir,,,,,,0,general,A1,,,,general,true,1
 v0586,ventana,прозорец,noun,,feminine,la,ventana,ventanas,,,,,0,general,A1,,,,general,true,1
 v0587,vale,добре; става,expression,,,,vale,,,,,,0,general,A1,,,,general,true,1
+v0588,abecedario,азбука,noun,,masculine,el,abecedario,abecedarios,,,,,1,general,A1,,,,general,true,1
+v0589,aeropuerto,летище,noun,,masculine,el,aeropuerto,aeropuertos,,,,,1,general,A1,,,,general,true,1
+v0590,agencia de viajes,туристическа агенция,noun,,feminine,la,agencia de viajes,agencias de viajes,,,,,1,general,A1,,,,general,true,1
+v0591,algo,нещо,pronoun,,,,algo,,,,,,1,general,A1,,,,general,true,1
+v0592,arquitectura,архитектура,noun,,feminine,la,arquitectura,arquitecturas,,,,,1,general,A1,,,,general,true,1
+v0593,arte,изкуство,noun,,masculine,el,arte,artes,,,,,1,general,A1,,,,general,true,1
+v0594,calle,улица,noun,,feminine,la,calle,calles,,,,,1,general,A1,,,,general,true,1
+v0595,camarero/-a,сервитьор / сервитьорка,noun,,common,,camarero/-a,,,,,,1,general,A1,,,,general,true,1
+v0596,cantar,пея,verb,,,,cantar,,,,,,1,general,A1,,,,general,true,1
+v0597,casa,къща,noun,,feminine,la,casa,casas,,,,,1,general,A1,,,,general,true,1
+v0598,cine,кино,noun,,masculine,el,cine,cines,,,,,1,general,A1,,,,general,true,1
+v0599,clase,клас; занятие,noun,,feminine,la,clase,clases,,,,,1,general,A1,,,,general,true,1
+v0600,bolígrafo,химикал,noun,,masculine,el,bolígrafo,bolígrafos,,,,,1,general,A1,,,,general,true,1
+v0601,amigo/-a,приятел / приятелка,noun,,common,,amigo/-a,,,,,,1,general,A1,,,,general,true,1
+v0602,apellido,фамилия,noun,,masculine,el,apellido,apellidos,,,,,1,general,A1,,,,general,true,1
+v0603,años,години,noun,,masculine,los,año,años,,,,,1,general,A1,,,,general,true,1
+v0604,bilingüe,двуезичен / двуезична,adjective,,,,bilingüe,,,,,,1,general,A1,,,,general,true,1
+v0605,brasileño/-a,бразилски; бразилец / бразилка,adjective,,,,brasileño/-a,,,,,,1,general,A1,,,,general,true,1
+v0606,argentino/-a,аржентински; аржентинец / аржентинка,adjective,,,,argentino/-a,,,,,,1,general,A1,,,,general,true,1
+v0607,alemán/-ana,немски; германец / германка,adjective,,,,alemán/-ana,,,,,,1,general,A1,,,,general,true,1
+v0608,belga,белгийски; белгиец / белгийка,adjective,,,,belga,,,,,,1,general,A1,,,,general,true,1
