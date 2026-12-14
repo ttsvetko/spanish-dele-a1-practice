@@ -42,7 +42,7 @@ test('serializes writes in invocation order', async () => {
     events.push('first-end');
   });
   const second = queue.enqueue(async () => { events.push('second'); });
-  await Promise.resolve();
+  await new Promise(resolve => setImmediate(resolve));
   assert.deepEqual(events, ['first-start']);
   releaseFirst();
   await Promise.all([first, second]);
