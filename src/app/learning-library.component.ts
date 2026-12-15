@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { ContentTestEntry, GrammarDocument, GrammarTopic, LearningContentCatalog, LearningLevel, LearningLevelEntry } from './learning-content.models';
 import { LearningContentService } from './learning-content.service';
 
@@ -25,7 +25,7 @@ export class LearningLibraryComponent implements OnInit {
   grammarLoading = false;
   error = '';
 
-  constructor(private content: LearningContentService) {}
+  constructor(private content: LearningContentService, private changeDetector: ChangeDetectorRef) {}
 
   ngOnInit(): void { void this.load(); }
 
@@ -39,7 +39,7 @@ export class LearningLibraryComponent implements OnInit {
       }
     } catch (error) {
       this.error = error instanceof Error ? error.message : 'Учебното съдържание не можа да бъде заредено.';
-    } finally { this.loading = false; }
+    } finally { this.loading = false; this.changeDetector.markForCheck(); }
   }
 
   get levels(): LearningLevelEntry[] { return this.catalog?.levels || []; }
@@ -62,7 +62,7 @@ export class LearningLibraryComponent implements OnInit {
     this.error = '';
     try { this.grammar = await this.content.loadGrammar(topic.path); }
     catch (error) { this.error = error instanceof Error ? error.message : 'Граматичният материал не можа да бъде зареден.'; }
-    finally { this.grammarLoading = false; }
+    finally { this.grammarLoading = false; this.changeDetector.markForCheck(); }
   }
 
   renderMarkdown(markdown: string): string {
