@@ -1,6 +1,6 @@
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
-import { extname, join, normalize } from 'node:path';
+import { extname, join, resolve, sep } from 'node:path';
 
 const root = join(process.cwd(), 'docs');
 const base = '/spanish-dele-a1-practice/';
@@ -10,8 +10,8 @@ createServer(async (request, response) => {
   const pathname = new URL(request.url || '/', 'http://localhost').pathname;
   if (!pathname.startsWith(base)) { response.writeHead(404); response.end('Not found'); return; }
   const relative = decodeURIComponent(pathname.slice(base.length));
-  const candidate = normalize(join(root, relative));
-  if (!candidate.startsWith(root)) { response.writeHead(400); response.end('Bad path'); return; }
+  const candidate = resolve(root, relative);
+  if (candidate !== root && !candidate.startsWith(root + sep)) { response.writeHead(400); response.end('Bad path'); return; }
   try {
     const info = await stat(candidate);
     const file = info.isDirectory() ? join(candidate, 'index.html') : candidate;
