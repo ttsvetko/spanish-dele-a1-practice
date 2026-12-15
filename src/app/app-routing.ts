@@ -15,7 +15,7 @@ export function parseAppLocation(pathname: string, search = '', basePath = '/'):
   if (routePath.startsWith(base)) {
     routePath = routePath.slice(base.length);
   } else {
-    routePath = routePath.replace(/^\\/+/, '');
+    routePath = routePath.replace(/^\/+/, '');
   }
   const segments = routePath.split('/').filter(Boolean).map(segment => {
     try { return decodeURIComponent(segment); } catch { return segment; }
@@ -45,7 +45,7 @@ export function migrateLegacyHash(hash: string, search = '', basePath = '/'): st
 }
 
 export function parseLegacyUnitIndex(segment: string | null | undefined, unitCount: number): number | null {
-  if (!/^\\d+$/.test(String(segment ?? ''))) return null;
+  if (!/^\d+$/.test(String(segment ?? ''))) return null;
   const index = Number(segment);
   return Number.isSafeInteger(index) && index >= 0 && index < unitCount ? index : null;
 }
