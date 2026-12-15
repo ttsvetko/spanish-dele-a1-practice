@@ -183,12 +183,17 @@ export async function generateContentCatalog(projectRoot = DEFAULT_ROOT) {
   const root = resolve(projectRoot);
   const catalog = await discoverContent(root);
   const output = join(root, 'assets', 'content', 'catalog.generated.json');
+  const moduleOutput = join(root, 'src', 'app', 'generated-learning-content.ts');
   await mkdir(dirname(output), { recursive: true });
+  await mkdir(dirname(moduleOutput), { recursive: true });
   await writeFile(output, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
-  return { output, catalog };
+  const moduleSource = "import type { LearningContentCatalog } from './learning-content.models';\\n\\n" +
+    'export const GENERATED_LEARNING_CONTENT_CATALOG = ' + JSON.stringify(catalog) + ' as unknown as LearningContentCatalog;\\n';
+  await writeFile(moduleOutput, moduleSource, 'utf8');
+  return { output, moduleOutput, catalog };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const { output, catalog } = await generateContentCatalog();
-  console.log('Generated ' + relative(DEFAULT_ROOT, output) + ' with ' + catalog.levels.length + ' discovered level(s).');
+  const { output, moduleOutput, catalog } = await generateContentCatalog();
+  console.log('Generated ' + relative(DEFAULT_ROOT, output) + ' and ' + relative(DEFAULT_ROOT, moduleOutput) + ' with ' + catalog.levels.length + ' discovered level(s).');
 }
