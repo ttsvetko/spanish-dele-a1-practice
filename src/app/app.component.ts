@@ -129,6 +129,8 @@ get dictionaryEntries(){
  legacyUnitIndex(unitId:string):number|null{const match=/^unidad-(\d+)$/.exec(unitId);if(!match)return null;const index=Number(match[1]);return Number.isInteger(index)&&index>=0&&index<this.units.length?index:null;}
  get legacyA1UnitCount(){return this.catalogLevels.find(entry=>entry.id==='A1')?.units.length||this.units.length;}
  get learningUnitStats(){const level=this.catalogLevels.find(entry=>entry.id===(this.selectedLevel||'A1'));return (level?.units||[]).map((unit:any)=>{const results=this.learningTestResults.filter((r:any)=>r.level===level?.id&&r.unitId===unit.id);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);const legacyIndex=level?.id==='A1'?this.legacyUnitIndex(unit.id):null;return {unitId:unit.id,title:unit.title,reviewed:this.completedUnits.includes(unitProgressKey(level?.id||'A1',unit.id)),attempts:results.length,best};});}
+ get progressUnitTotal(){return (this.selectedLevel||'A1')==='A1'?this.legacyA1UnitCount:this.learningUnitStats.length}
+ get progressUnitCompleted(){return (this.selectedLevel||'A1')==='A1'?this.completed.length:this.learningUnitStats.filter(unit=>unit.reviewed).length}
  get progress(){return Math.round(this.completed.length/Math.max(1,this.legacyA1UnitCount)*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
