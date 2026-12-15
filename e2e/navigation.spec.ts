@@ -2,9 +2,29 @@ import { test, expect } from '@playwright/test';
 
 const basePath = '/spanish-dele-a1-practice/';
 
+function attachDiagnostics(page) {
+  page.on('pageerror', error => console.log('[pageerror]', error.message));
+  page.on('console', message => {
+    if (message.type() === 'error') console.log('[console:error]', message.text());
+  });
+  page.on('requestfailed', request => console.log('[requestfailed]', request.url(), request.failure()?.errorText));
+  page.on('response', response => {
+    if (response.status() >= 400) console.log('[http:error]', response.status(), response.url());
+  });
+}
+
 async function selectA1(page) {
-  await page.goto(basePath);
-  await expect(page.locator('.level-card').first()).toBeVisible();
+  attachDiagnostics(page);
+  const response = await page.goto(basePath);
+  console.log('[navigation]', response?.status(), response?.url());
+  await expect(page.locator('.library-shell')).toBeVisible();
+  const cards = page.locator('.level-card');
+  if (await cards.count() === 0) {
+    console.log('[page-content]', (await page.locator('body').innerText()).slice(0, 3000));
+    console.log('[base-uri]', await page.evaluate(() => document.baseURI));
+    console.log('[scripts]', await page.locator('script').evaluateAll(nodes => nodes.map(node => node.getAttribute('src'))));
+  }
+  await expect(cards.first()).toBeVisible();
   await page.locator('.level-card').filter({ hasText: 'A1' }).click();
   await expect(page.locator('.level-overview')).toBeVisible();
 }
