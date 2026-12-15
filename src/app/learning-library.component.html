@@ -9,7 +9,7 @@
   @else {
     <nav class="level-grid" aria-label="Избор на езиково ниво">
       @for (level of levels; track level.id) {
-        <button type="button" class="level-card" [class.selected]="selectedLevel === level.id" [disabled]="level.status !== 'available'" (click)="selectLevel(level)">
+        <button type="button" class="level-card" [class.selected]="selectedLevel === level.id" (click)="selectLevel(level)">
           <span class="level-code">{{ level.id }}</span>
           <strong>{{ level.title }}</strong>
           <small>{{ level.subtitle }}</small>
@@ -22,10 +22,7 @@
         <div><p class="eyebrow">{{ level.id }} · CONTENIDO</p><h2>{{ level.title }}</h2><p>{{ level.subtitle }}</p></div>
         <div class="level-stats"><span>{{ level.units.length }} урока</span><span>{{ level.grammar.length }} граматични теми</span><span>{{ level.tests.length }} теста</span></div>
       </section>
-      @if (level.status === 'planned') {
-        <div class="coming-soon"><h3>Съдържанието за {{ level.id }} предстои</h3><p>Нивото е включено в структурата на платформата, но все още няма публикувани уроци, граматика или тестове.</p></div>
-      } @else {
-        <div class="library-columns">
+      <div class="library-columns">
           <aside class="library-list">
             <h3>Граматика · Gramática</h3>
             @if (level.grammar.length) {
@@ -48,8 +45,7 @@
             @else if (grammar) { <div class="markdown-content" [innerHTML]="renderMarkdown(grammar.markdown)"></div> }
             @else { <p class="empty">Избери граматична тема от списъка.</p> }
           </article>
-        </div>
-      }
+      </div>
     }
   }
 </section>
