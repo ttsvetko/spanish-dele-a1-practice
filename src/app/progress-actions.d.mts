@@ -1,5 +1,6 @@
 export declare function toggleCompletedUnit(completed: number[], unitIndex: number): number[];
 export declare function unitProgressKey(levelId: string, unitId: string): string;
+export declare function migrateCompletedUnitKeys(completedUnits: string[], units: Array<{ id: string }>, levelId?: string): string[];
 export declare function migrateLegacyUnitProgress(completedIndices: number[], units: Array<{ id: string }>, levelId?: string): string[];
 export declare function addLearnedWord(learned: string[], word: string | null | undefined): string[];
 export declare function prependQuizResult<T>(results: T[], result: T): T[];
