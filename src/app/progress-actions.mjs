@@ -4,6 +4,16 @@ export function toggleCompletedUnit(completed, unitIndex) {
     : [...completed, unitIndex];
 }
 
+export function migrateLegacyUnitProgress(completedIndices, units) {
+  const completed = new Set(Array.isArray(completedIndices) ? completedIndices : []);
+  return (Array.isArray(units) ? units : [])
+    .filter(unit => {
+      const match = /^unidad-(\\d+)$/.exec(String(unit?.id || ''));
+      return match && completed.has(Number(match[1]));
+    })
+    .map(unit => unit.id);
+}
+
 export function addLearnedWord(learned, word) {
   if (!word || learned.includes(word)) return learned;
   return [...learned, word];
