@@ -8,7 +8,8 @@
     "watch": "npm run content:generate && ng build --watch --configuration development",
     "validate:content": "node scripts/validate-learning-content.mjs",
     "test:regression": "node --test scripts/tests/*.test.mjs",
-    "content:generate": "node scripts/content-discovery.mjs"
+    "content:generate": "node scripts/content-discovery.mjs",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@angular/animations": "22.3.3",
@@ -29,6 +30,7 @@
     "@angular/build": "22.3.1",
     "@angular/cli": "22.3.1",
     "@angular/compiler-cli": "22.3.3",
-    "typescript": "~6.0.2"
+    "typescript": "~6.0.2",
+    "@playwright/test": "^1.56.1"
   }
 }
