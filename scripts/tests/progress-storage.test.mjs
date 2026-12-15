@@ -53,3 +53,23 @@ test('writes progress to the legacy A1 keys without renaming them', () => {
   assert.equal(storage.getItem('a1quiz'), '[{"id":"legacy-1","score":5}]');
   assert.equal(storage.getItem('learningTestResults'), '[{"id":"new-1","percentage":100}]');
 });
+
+
+test('persists a reset by clearing every legacy and new progress key', () => {
+  const storage = createStorage({
+    a1done: '[0,1,2]',
+    a1words: '["hola","ser"]',
+    a1quiz: '[{"score":7}]',
+    learningTestResults: '[{"percentage":80}]'
+  });
+  writeProgress(storage, {
+    completed: [],
+    learned: [],
+    quizResults: [],
+    learningTestResults: []
+  });
+  assert.equal(storage.getItem('a1done'), '[]');
+  assert.equal(storage.getItem('a1words'), '[]');
+  assert.equal(storage.getItem('a1quiz'), '[]');
+  assert.equal(storage.getItem('learningTestResults'), '[]');
+});
