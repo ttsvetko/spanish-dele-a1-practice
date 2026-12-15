@@ -8,8 +8,19 @@ function attachDiagnostics(page) {
     if (message.type() === 'error') console.log('[console:error]', message.text());
   });
   page.on('requestfailed', request => console.log('[requestfailed]', request.url(), request.failure()?.errorText));
-  page.on('response', response => {
+  page.on('request', request => {
+    if (request.url().includes('catalog.generated.json')) console.log('[catalog:request]', request.method(), request.url());
+  });
+  page.on('requestfinished', request => {
+    if (request.url().includes('catalog.generated.json')) console.log('[catalog:finished]', request.url());
+  });
+  page.on('response', async response => {
     if (response.status() >= 400) console.log('[http:error]', response.status(), response.url());
+    if (response.url().includes('catalog.generated.json')) {
+      console.log('[catalog:response]', response.status(), response.headers()['content-type'], response.url());
+      try { console.log('[catalog:body]', (await response.text()).slice(0, 1200)); }
+      catch (error) { console.log('[catalog:body-error]', String(error)); }
+    }
   });
 }
 
@@ -18,6 +29,7 @@ async function selectA1(page) {
   const response = await page.goto(basePath);
   console.log('[navigation]', response?.status(), response?.url());
   await expect(page.locator('.library-shell')).toBeVisible();
+  await page.waitForTimeout(1000);
   const cards = page.locator('.level-card');
   if (await cards.count() === 0) {
     console.log('[page-content]', (await page.locator('body').innerText()).slice(0, 3000));
