@@ -19,7 +19,7 @@ import {ProgressSyncService} from './progress-sync.service';
 import {mergeProgress} from './progress-data.mjs';
 import {readProgress,writeProgress} from './progress-storage.mjs';
 import {toggleCompletedUnit,addLearnedWord,prependQuizResult,prependLearningTestResult,migrateLegacyUnitProgress,migrateCompletedUnitKeys,unitProgressKey,emptyProgress} from './progress-actions.mjs';
-import {buildAppLocation,parseAppLocation,migrateLegacyHash} from './app-routing.mjs';
+import {buildAppLocation,parseAppLocation,migrateLegacyHash,parseLegacyUnitIndex} from './app-routing.mjs';
 import {createFlashcardDeck,restoreFlashcardDeck} from './flashcard-data.mjs';
 import {LearningTestPlayerComponent} from './learning-test-player.component';
 import {LearningLibraryComponent} from './learning-library.component';
@@ -54,7 +54,7 @@ export class AppComponent implements OnInit {
   if(p[0]!=='grammar')this.activeGrammarTopicId=null;
   if(p[0]==='grammar'){const entry=this.catalogLevels.flatMap(level=>level.grammar.map(topic=>({level,topic}))).find(item=>item.topic.id===p[1]);if(entry){this.selectedLevel=entry.level.id;this.activeGrammarTopicId=entry.topic.id;this.view='levels';}else{this.activeGrammarTopicId=null;this.view='levels';}}
   else if(p[0]==='learning-test'){const entry=this.catalogLevels.flatMap(level=>level.tests.map(test=>({level,test}))).find(item=>item.test.id===p[1]);if(entry){this.selectedLevel=entry.level.id;this.activeLearningTestPath=entry.test.path;this.view='new-test';}else{this.view='levels';}}
-  else if(p[0]==='unit'){const index=/^\\d+$/.test(p[1]||'')?Number(p[1]):-1;if(this.selectedLevel==='A1'&&Number.isInteger(index)&&index>=0&&index<this.units.length){this.current=index;this.view='unit'}else{this.view='levels';if(this.selectedLevel!=='A1'){this.selectedLevel=null;localStorage.removeItem('selectedLearningLevel');}}}
+  else if(p[0]==='unit'){const index=parseLegacyUnitIndex(p[1],this.units.length);if(this.selectedLevel==='A1'&&index!==null){this.current=index;this.view='unit'}else{this.view='levels';if(this.selectedLevel!=='A1'){this.selectedLevel=null;localStorage.removeItem('selectedLearningLevel');}}}
   else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
     this.learnedReviewMode=p[1]==='learned';
