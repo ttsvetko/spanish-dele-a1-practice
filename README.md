@@ -1,28 +1,41 @@
-# Español A1 — Aula Internacional Plus 1
+# Español — Spanish learning practice
 
-A Bulgarian-language study companion for Castilian Spanish A1, organized around Units 0–8.
+A Bulgarian-language study companion for Castilian Spanish, organized by CEFR level and lesson. The current published learning content is A1; the content architecture supports adding further levels without changing Angular application code.
 
 ## Technology
 
-- Angular 22.3.3 with standalone components and TypeScript
-- Angular Material 22.3.3 for navigation, cards, buttons, chips, expansion panels, forms, progress bars and dialogs/feedback
-- Angular CLI application builder
-- Responsive layout and GitHub Pages deployment workflow
-- Browser localStorage for lesson and vocabulary progress
+- Angular 22 with standalone components and Angular Material
+- TypeScript, RxJS and Firebase
+- Build-time content discovery and compilation with Node.js
+- Playwright browser tests and Node regression tests
+- Static deployment to GitHub Pages
 
-The lesson and exercise content is retained in `assets/js/lessons.js` and `assets/js/practice.js` and loaded into the Angular application. The Angular UI renders the same course material and practice collections.
+## Learning content
+
+Authoritative content sources live under `assets/content/`:
+
+- `grammar/<LEVEL>/*.md` — grammar lessons with JSON front matter and Markdown body.
+- `tests/<LEVEL>/*.md` — tests with exactly one fenced JSON block (`schemaVersion: 1`).
+- `levels/<LEVEL>.json` — optional level display metadata.
+- `catalog.generated.json` — generated build artifact; never edit manually.
+
+The build script `scripts/content-discovery.mjs` discovers and compiles source files into the catalogue. Angular loads the generated catalogue; the browser does not scan directories or parse Markdown/JSON source files. Legacy A1 lessons, quizzes and vocabulary data remain in their existing source files where still used for compatibility.
+
+See:
+- [AI content authoring guide](docs/AI-CONTENT-AUTHORING.md)
+- [Content contract](docs/CONTENT-CONTRACT.md)
+- [AI prompt library](docs/prompts/)
+- [A1 regression checklist](docs/A1-REGRESSION-CHECKLIST.md)
+- [Development roadmap](ROADMAP.md)
 
 ## Features
 
-- Bulgarian explanations and beginner-friendly Spanish explanations for grammar topics
-- Conjugation tables, Spanish examples and Bulgarian translations
-- Translated vocabulary section embedded in every unit, reusing the 275-word curated flashcard collection
-- Unit navigation, unit-specific practice quizzes, six cumulative A1 tests, vocabulary flashcards grouped by unit
-- Local progress tracking in the browser
-
-## Course alignment
-
-The lesson sequence follows the unit headings and grammar/communication sections in *Aula Internacional Plus 1*. The content has been expanded using the uploaded coursebook pages and relevant grammar reference material. The flashcard collection is a curated study selection, not a word-for-word transcription of every item or exercise in the book.
+- Bulgarian explanations and Spanish examples for grammar topics
+- Grammar grouped by CEFR level and unit
+- Structured tests with nine supported question types
+- Vocabulary, flashcards and conjugation data
+- Local progress tracking and optional Firebase synchronization
+- Responsive Angular interface and direct lesson/test routes
 
 ## Development
 
@@ -33,60 +46,36 @@ npm ci
 npm start
 ```
 
-Production build:
+Useful checks:
 
 ```bash
+npm run validate:content
+npm run test:regression
 npm run build
+npm run test:e2e
 ```
 
-The production build is generated in `docs/browser`.
+The build generates `assets/content/catalog.generated.json` before Angular compilation. The production output is generated under `docs/browser`.
 
 ## GitHub Pages
 
-A GitHub Actions workflow builds Angular and deploys the contents of `docs/browser` to GitHub Pages on pushes to `main`. In repository settings, set **Settings → Pages → Build and deployment → Source: GitHub Actions** if it is not already selected.
+The GitHub Actions workflow builds and deploys `docs/browser` to GitHub Pages. Configure **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-The expected site URL is:
+Expected site URL:
 https://ttsvetko.github.io/spanish-dele-a1-practice/
-
-## Content note
-
-This is an evolving personal study aid, not an official DELE exam or a replacement for the textbook. It is not affiliated with Difusión.
-
 
 ## Firebase accounts and cloud progress
 
-The app is designed to work immediately as a local guest and optionally sync progress to Firebase after configuration.
+The app is designed to work locally as a guest and optionally sync progress to Firebase.
 
-### 1. Create a Firebase project
+1. Create a Firebase project and add a Web app.
+2. Enable Anonymous and Google sign-in providers.
+3. Add `ttsvetko.github.io` and `localhost` to authorized domains as appropriate.
+4. Create Cloud Firestore and publish the rules from `firestore.rules`.
+5. Configure the web-app values in `src/app/firebase-config.ts` if using a different Firebase project.
 
-1. Create a project at https://console.firebase.google.com/.
-2. Add a **Web app** and copy its Firebase configuration.
-3. In **Authentication → Sign-in method**, enable **Anonymous** and **Google** providers.
-4. In **Authentication → Settings → Authorized domains**, add `ttsvetko.github.io`.
-5. Create a **Cloud Firestore** database (production mode).
+The Firebase web configuration is intended for browser use, not as a server secret. Firestore Security Rules are essential before relying on cloud sync. Local browser progress remains available independently.
 
-### 2. Add the web configuration
+## Scope
 
-The current branch already contains a Firebase web-app configuration in `src/app/firebase-config.ts`. If you intend to use a different Firebase project, replace all six values (`apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, and `appId`) with that project's web-app configuration.
-
-The Firebase web configuration is intended to be included in a browser app; it is not a server secret. The app considers Firebase configured when all six values are non-empty. Firestore Security Rules are essential: publish the rules below in the matching Firebase project before relying on cloud sync. Until then, local browser progress remains available, but cloud operations may fail.
-
-### 3. Apply Firestore rules
-
-Publish the contents of `firestore.rules` in **Firestore Database → Rules**. Each signed-in user can read and write only the document whose ID matches their Firebase Authentication UID.
-
-### Guest-to-Google flow
-
-- Before Firebase is configured, the app works as a local guest using browser storage.
-- After configuration, the app automatically creates an anonymous Firebase session for a guest.
-- **Запази прогреса с Google** links a Google identity to the anonymous account when possible.
-- If that Google identity already has an account, the app signs in to it and merges the current device's local lesson, vocabulary, and quiz progress with cloud progress.
-- Progress is stored in `users/{uid}` in Firestore. No passwords are collected by this app.
-
-### Local development
-
-Use the GitHub Pages host above as an authorized domain for production. For local development, also add `localhost` to Firebase Authentication's authorized domains.
-
-### Browser regression tests
-
-The project uses Playwright for real-browser smoke tests against the production build. After `npm install` and `npm run build`, run `npm run test:e2e`. The preview server emulates the GitHub Pages base path and `404.html` deep-link fallback. CI installs Chromium and checks grammar/test deep links and legacy A1 unit navigation; failure screenshots and traces are retained by Playwright.
+This is an evolving personal study aid, not an official DELE exam or a replacement for the textbook. It is not affiliated with Difusión.
