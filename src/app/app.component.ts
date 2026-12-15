@@ -33,7 +33,7 @@ declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENE
 })
 export class AppComponent implements OnInit {
  catalogLevels:LearningLevelEntry[]=[]; units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[]; verbs=window.VERBS||[]; verbConjugations=window.VERB_CONJUGATIONS||[];
- view='levels'; selectedLevel:string|null=null; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; activeGrammarTopicId:string|null=null; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
+ view='levels'; selectedLevel:string|null=null; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; activeGrammarTopicId:string|null=null; activeGrammarTopicId:string|null=null; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[]; learnedReviewMode=false;
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; learningTestResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; private cloudSaveWarningShown=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone,private content:LearningContentService){}
@@ -51,7 +51,9 @@ export class AppComponent implements OnInit {
  private applyLocation(){
   const {segments:p,query}=parseAppLocation(location.pathname,location.search,this.basePath);
   this.dictionaryQuery=query.get('q')??'';
-  if(p[0]==='unit'){const index=/^\\d+$/.test(p[1]||'')?Number(p[1]):-1;if(this.selectedLevel==='A1'&&Number.isInteger(index)&&index>=0&&index<this.units.length){this.current=index;this.view='unit'}else{this.view='levels';if(this.selectedLevel!=='A1'){this.selectedLevel=null;localStorage.removeItem('selectedLearningLevel');}}}
+  if(p[0]==='grammar'){const entry=this.catalogLevels.flatMap(level=>level.grammar.map(topic=>({level,topic}))).find(item=>item.topic.id===p[1]);if(entry){this.selectedLevel=entry.level.id;this.activeGrammarTopicId=entry.topic.id;this.view='levels';}else{this.activeGrammarTopicId=null;this.view='levels';}}
+  else if(p[0]==='learning-test'){const entry=this.catalogLevels.flatMap(level=>level.tests.map(test=>({level,test}))).find(item=>item.test.id===p[1]);if(entry){this.selectedLevel=entry.level.id;this.activeLearningTestPath=entry.test.path;this.view='new-test';}else{this.view='levels';}}
+  else if(p[0]==='unit'){const index=/^\\d+$/.test(p[1]||'')?Number(p[1]):-1;if(this.selectedLevel==='A1'&&Number.isInteger(index)&&index>=0&&index<this.units.length){this.current=index;this.view='unit'}else{this.view='levels';if(this.selectedLevel!=='A1'){this.selectedLevel=null;localStorage.removeItem('selectedLearningLevel');}}}
   else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
     this.learnedReviewMode=p[1]==='learned';
@@ -172,7 +174,8 @@ jumpToLetter(letter:string){
  nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults=prependQuizResult(this.quizResults,{id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
- openManifestTest(test:{path:string}){this.activeLearningTestPath=test.path;this.view='new-test';this.mobileOpen=false;this.route('new-test');}
+ onGrammarSelected(topicId:string){this.activeGrammarTopicId=topicId;this.route('grammar/'+topicId);}
+ openManifestTest(test:{id:string;path:string}){this.activeLearningTestPath=test.path;this.view='new-test';this.mobileOpen=false;this.route('learning-test/'+test.id);}
  onLearningTestCompleted(result:{testId:string;level:string;unitId?:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults=prependLearningTestResult(this.learningTestResults,{...result,id:result.testId+':'+Date.now()});this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
  resetProgress(){if(confirm('Сигурен ли си, че искаш да нулираш напредъка? Това ще изтрие локалните данни и ще синхронизира празен прогрес със свързания профил, ако има такъв.')){const empty=emptyProgress();this.completed=empty.completed;this.learned=empty.learned;this.quizResults=empty.quizResults;this.learningTestResults=empty.learningTestResults;this.save();this.snack.open('Напредъкът е нулиран','OK',{duration:2000})}}
 }
