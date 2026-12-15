@@ -20,7 +20,7 @@ export function parseAppLocation(pathname, search = '', basePath = '/') {
 
 export function buildAppLocation(basePath, routePath = '', query = '') {
   const base = normalizeBasePath(basePath);
-  const route = String(routePath || '').split('/').filter(Boolean).map(segment => encodeURIComponent(segment)).join('/');
+  const route = String(routePath || '').split('/').filter(Boolean).map(segment => { try { return encodeURIComponent(decodeURIComponent(segment)); } catch { return encodeURIComponent(segment); } }).join('/');
   const pathname = route ? base + route : base;
   const normalizedQuery = query ? (query.startsWith('?') ? query : '?' + query) : '';
   return pathname + normalizedQuery;
