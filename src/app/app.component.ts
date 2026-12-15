@@ -19,7 +19,7 @@ import {ProgressSyncService} from './progress-sync.service';
 import {mergeProgress} from './progress-data.mjs';
 import {readProgress,writeProgress} from './progress-storage.mjs';
 import {toggleCompletedUnit,addLearnedWord,prependQuizResult,prependLearningTestResult,emptyProgress} from './progress-actions.mjs';
-import {buildAppLocation,parseAppLocation} from './app-routing.mjs';
+import {buildAppLocation,parseAppLocation,migrateLegacyHash} from './app-routing.mjs';
 import {LearningTestPlayerComponent} from './learning-test-player.component';
 import {LearningLibraryComponent} from './learning-library.component';
 
@@ -43,7 +43,7 @@ export class AppComponent implements OnInit {
  async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;const local=this.progressPayload();try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,local);this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
  private get basePath(){const href=document.querySelector('base')?.getAttribute('href')||'/';return href.endsWith('/')?href:href+'/';}
  private restorePendingRoute(){try{const pending=sessionStorage.getItem('__spanish_spa_path');if(pending){sessionStorage.removeItem('__spanish_spa_path');if(pending.startsWith(this.basePath)){history.replaceState({appRoute:true},'',pending);}}}catch(error){console.warn('Could not restore deep link from session storage.',error);}}
- private restoreLegacyHashRoute(){if(!location.hash.startsWith('#/'))return;const legacy=location.hash.slice(2);const separator=legacy.indexOf('?');const routePath=separator<0?legacy:legacy.slice(0,separator);const hashQuery=separator<0?'':legacy.slice(separator+1);const query=location.search||(hashQuery?'?'+hashQuery:'');history.replaceState({appRoute:true},'',buildAppLocation(this.basePath,routePath,query));}
+ private restoreLegacyHashRoute(){const migrated=migrateLegacyHash(location.hash,location.search,this.basePath);if(migrated)history.replaceState({appRoute:true},'',migrated);}
  private applyLocation(){
   const {segments:p,query}=parseAppLocation(location.pathname,location.search,this.basePath);
   this.dictionaryQuery=query.get('q')??'';
