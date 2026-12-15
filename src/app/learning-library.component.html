@@ -22,29 +22,11 @@
         <div><p class="eyebrow">{{ level.id }} · CONTENIDO</p><h2>{{ level.title }}</h2><p>{{ level.subtitle }}</p></div>
         <div class="level-stats"><span>{{ level.units.length }} урока</span><span>{{ level.grammar.length }} граматични теми</span><span>{{ level.tests.length }} теста</span></div>
       </section>
-      <div class="library-columns">
-          <aside class="library-list">
-            <h3>Граматика · Gramática</h3>
-            @if (level.grammar.length) {
-              @for (topic of level.grammar; track topic.id) {
-                <button type="button" class="topic-link" [class.active]="selectedTopic?.id === topic.id" (click)="selectGrammar(topic)">
-                  <span>{{ topic.title }}</span><small>{{ topic.unitId || level.id }}</small>
-                </button>
-              }
-            } @else { <p class="empty">Все още няма добавени граматични теми.</p> }
-            <h3 class="tests-heading">Тестове · Práctica</h3>
-            @if (level.tests.length) {
-              @for (test of level.tests; track test.id) {
-                <article class="test-link"><strong>{{ test.title }}</strong><p>{{ test.description }}</p><button type="button" (click)="openTest.emit(test)">Отвори тест →</button></article>
-              }
-            } @else { <p class="empty">Все още няма публикувани тестове.</p> }
-          </aside>
-          <article class="grammar-panel">
-            @if (error) { <p class="state error" role="alert">{{ error }}</p> }
-            @else if (grammarHtml) { <div class="markdown-content" [innerHTML]="grammarHtml"></div> }
-            @else { <p class="empty">Избери граматична тема от списъка.</p> }
-          </article>
-      </div>
+      <article class="grammar-panel">
+        @if (error) { <p class="state error" role="alert">{{ error }}</p> }
+        @else if (grammarHtml) { <div class="markdown-content" [innerHTML]="grammarHtml"></div> }
+        @else { <p class="empty">Избери урок от менюто „Каталог“.</p> }
+      </article>
     }
   }
 </section>
