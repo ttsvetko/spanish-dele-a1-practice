@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import { readFile } from 'node:fs/promises';
-import { createFlashcardDeck, restoreFlashcardDeck } from '../../src/app/flashcard-data.mjs';
+import { createFlashcardDeck, restoreFlashcardDeck } from '../../src/app/flashcard-data.ts';
 const root = new URL('../../', import.meta.url);
 async function loadLegacyPracticeData() { const source = await readFile(new URL('assets/js/practice.js', root), 'utf8'); const window = {}; vm.runInNewContext(source, { window }); return window; }
 
