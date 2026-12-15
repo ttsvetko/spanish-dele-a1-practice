@@ -1,3 +1,12 @@
+---
+{
+  "id": "a1-unidad-8",
+  "title": "El barrio ideal",
+  "unitId": "unidad-8",
+  "order": 100
+}
+---
+
 # El barrio ideal · Unidad 8
 
 _Квартал и посоки_
