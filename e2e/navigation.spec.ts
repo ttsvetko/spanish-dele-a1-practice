@@ -72,3 +72,40 @@ test('legacy A1 unit route opens after selecting A1', async ({ page }) => {
   await expect(page.locator('.page-head h1')).toBeVisible();
   await expect(page.locator('.page-head h1')).not.toBeEmpty();
 });
+
+test('all nine learning question types render and can be submitted in the browser', async ({ page }) => {
+  attachDiagnostics(page);
+  await page.goto(basePath + 'learning-test/a1-question-types-demo');
+
+  const questions = page.locator('.test-shell .question-card');
+  await expect(page.locator('.test-shell h1')).toHaveText('Демонстрация на типовете въпроси');
+  await expect(questions).toHaveCount(9);
+
+  // single-choice and multiple-choice
+  await expect(questions.nth(0).locator('input[type="radio"]')).toHaveCount(3);
+  await expect(questions.nth(1).locator('input[type="checkbox"]')).toHaveCount(4);
+
+  // short-answer and fill-in-the-blanks
+  await expect(questions.nth(2).locator('input.text-answer')).toHaveCount(1);
+  await expect(questions.nth(3).locator('.blank-list input')).toHaveCount(2);
+
+  // matching and ordering
+  await expect(questions.nth(4).locator('.match-row select')).toHaveCount(2);
+  await expect(questions.nth(5).locator('.ordering-list button')).toHaveCount(6);
+
+  // true/false, dropdown and categorization
+  await expect(questions.nth(6).locator('input[type="radio"]')).toHaveCount(2);
+  await expect(questions.nth(7).locator('select.text-answer')).toHaveCount(1);
+  await expect(questions.nth(8).locator('.match-row select')).toHaveCount(4);
+
+  await questions.nth(0).getByRole('button', { name: 'Покажи подсказката' }).click();
+  await expect(questions.nth(0).locator('.hint-text')).toBeVisible();
+
+  await page.locator('.test-actions .primary-action').click();
+  await expect(questions.locator('.feedback')).toHaveCount(9);
+  await expect(page.locator('.final-score')).toBeVisible();
+
+  await page.locator('.test-actions .primary-action').click();
+  await expect(questions.locator('.feedback')).toHaveCount(0);
+  await expect(questions.nth(0).locator('input[type="radio"]').first()).toBeEnabled();
+});
