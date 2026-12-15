@@ -26,12 +26,12 @@ test('reads the original A1 localStorage keys and the learning-test history', ()
   });
 });
 
-test('falls back to empty arrays for missing or malformed stored values', () => {
-  const storage = createStorage({ a1done: '{broken', a1quiz: 'null' });
+test('falls back to empty arrays for missing, malformed or non-array stored values', () => {
+  const storage = createStorage({ a1done: '{broken', a1quiz: 'null', a1words: '{"unexpected":true}' });
   assert.deepEqual(readProgress(storage), {
     completed: [],
     learned: [],
-    quizResults: null,
+    quizResults: [],
     learningTestResults: []
   });
 });
