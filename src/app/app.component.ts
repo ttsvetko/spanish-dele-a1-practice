@@ -33,7 +33,7 @@ declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENE
 })
 export class AppComponent implements OnInit {
  catalogLevels:LearningLevelEntry[]=[]; units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[]; verbs=window.VERBS||[]; verbConjugations=window.VERB_CONJUGATIONS||[];
- view='levels'; selectedLevel:string|null=null; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; activeGrammarTopicId:string|null=null; activeGrammarTopicId:string|null=null; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
+ view='levels'; selectedLevel:string|null=null; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; activeGrammarTopicId:string|null=null; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[]; learnedReviewMode=false;
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; learningTestResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; private cloudSaveWarningShown=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone,private content:LearningContentService){}
@@ -51,6 +51,7 @@ export class AppComponent implements OnInit {
  private applyLocation(){
   const {segments:p,query}=parseAppLocation(location.pathname,location.search,this.basePath);
   this.dictionaryQuery=query.get('q')??'';
+  if(p[0]!=='grammar')this.activeGrammarTopicId=null;
   if(p[0]==='grammar'){const entry=this.catalogLevels.flatMap(level=>level.grammar.map(topic=>({level,topic}))).find(item=>item.topic.id===p[1]);if(entry){this.selectedLevel=entry.level.id;this.activeGrammarTopicId=entry.topic.id;this.view='levels';}else{this.activeGrammarTopicId=null;this.view='levels';}}
   else if(p[0]==='learning-test'){const entry=this.catalogLevels.flatMap(level=>level.tests.map(test=>({level,test}))).find(item=>item.test.id===p[1]);if(entry){this.selectedLevel=entry.level.id;this.activeLearningTestPath=entry.test.path;this.view='new-test';}else{this.view='levels';}}
   else if(p[0]==='unit'){const index=/^\\d+$/.test(p[1]||'')?Number(p[1]):-1;if(this.selectedLevel==='A1'&&Number.isInteger(index)&&index>=0&&index<this.units.length){this.current=index;this.view='unit'}else{this.view='levels';if(this.selectedLevel!=='A1'){this.selectedLevel=null;localStorage.removeItem('selectedLearningLevel');}}}
