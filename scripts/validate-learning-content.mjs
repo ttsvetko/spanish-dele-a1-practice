@@ -41,7 +41,7 @@ let questionCount = 0;
 for (const level of manifest.levels) {
   if (!level.id || level.status !== 'available') fail('Невалидно открито ниво: ' + level.id);
   for (const [collection, prefix] of [
-    ['grammar', 'assets/content/grammar/' + level.id + '/'],
+    ['grammar', 'assets/content/lessons/' + level.id + '/'],
     ['tests', 'assets/content/tests/' + level.id + '/']
   ]) {
     if (!Array.isArray(level[collection])) fail(level.id + '.' + collection + ' трябва да е масив.');
