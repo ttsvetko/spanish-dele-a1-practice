@@ -28,7 +28,8 @@ npm run build
 - [x] Cloud/local progress merge retains both sides and deduplicates identified results.
 - [x] Cloud write queue preserves invocation order and recovers after a failed write.
 - [x] Firebase auth/persistence fallback behavior has regression coverage.
-- [x] A1 demo covers all nine exercise types; the player has a grading branch for each type.
+- [x] A1 demo covers all nine exercise types; the player has a grading branch and a rendered template branch for each type.
+- [x] Ordering exercises restart in a scrambled state rather than revealing the correct order.
 - [x] CI runs regression tests, content validation, and production build.
 
 ## Manual browser checks still required
