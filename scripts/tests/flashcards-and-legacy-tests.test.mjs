@@ -25,7 +25,7 @@ test('direct flashcard URL restores the requested card, including a learned card
  assert.equal(restored.deck[restored.index][3], 'hola');
 });
 
-test('learned-card review restores the complete learned deck after direct navigation', () => {\n const vocab = [[0,'hola','здравей','hola'],[0,'adiós','довиждане','adios'],[1,'casa','къща','casa']];\n const restored = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'adios', () => 0, true);\n assert.deepEqual(restored.deck.map(word=>word[3]), ['hola','adios']);\n assert.equal(restored.deck[restored.index][3], 'adios');\n});\n\ntest('learned-card review restores the complete learned deck after direct navigation', () => {
+test('learned-card review restores the complete learned deck after direct navigation', () => {
  const vocab = [[0,'hola','здравей','hola'],[0,'adiós','довиждане','adios'],[1,'casa','къща','casa']];
  const restored = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'adios', () => 0, true);
  assert.deepEqual(restored.deck.map(word=>word[3]), ['hola','adios']);
@@ -80,5 +80,7 @@ test('browser back and forward re-apply the route and clear stale quiz results',
   assert.match(source, /addEventListener\('popstate',[\s\S]*applyLocation\(\)/);
   assert.match(source, /addEventListener\('pageshow',[\s\S]*applyLocation\(\)/);
   assert.match(source, /this\.answers=\{\};this\.resultShown=false/);
-  assert.match(source, /restoreFlashcardDeck\(this\.vocab,this\.cardUnit,this\.learned,p\[2\]\?\?null\)/);
+  assert.match(source, /restoreFlashcardDeck\(this\.vocab,this\.cardUnit,this\.learned,targetSegment\?\?null,Math\.random,this\.learnedReviewMode\)/);
+  assert.match(source, /this\.learnedReviewMode=true;this\.deck=createFlashcardDeck/);
+  assert.match(source, /const prefix=this\.learnedReviewMode\?'flashcards\/learned\/'/);
 });
