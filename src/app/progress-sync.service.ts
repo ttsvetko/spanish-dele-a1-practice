@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import {
-  Auth, GoogleAuthProvider, User, indexedDBLocalPersistence, getAuth, linkWithPopup,
+  Auth, GoogleAuthProvider, User, browserLocalPersistence, indexedDBLocalPersistence, inMemoryPersistence, getAuth, linkWithPopup,
   setPersistence, signInAnonymously, signInWithPopup, signOut
 } from 'firebase/auth';
 import {
@@ -31,7 +31,18 @@ export class ProgressSyncService {
 
     // Persist auth state in IndexedDB (Firebase's preferred durable browser store).
     // Configure it before waiting for restoration to avoid a guest-session race.
-    await setPersistence(this.auth, indexedDBLocalPersistence);
+    try {
+      await setPersistence(this.auth, indexedDBLocalPersistence);
+    } catch (error) {
+      // Some browsers or privacy settings block IndexedDB. Fall back to local
+      // storage, then in-memory auth, instead of disabling cloud progress.
+      try {
+        await setPersistence(this.auth, browserLocalPersistence);
+      } catch {
+        await setPersistence(this.auth, inMemoryPersistence);
+      }
+      console.warn('Firebase IndexedDB persistence is unavailable; using a fallback.', error);
+    }
 
     // Do not create a guest account until the persisted Google session is restored.
     await this.auth.authStateReady();
