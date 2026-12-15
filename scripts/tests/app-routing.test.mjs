@@ -103,3 +103,12 @@ test('app resolves catalogue deep links and clears stale grammar selection', asy
   assert.match(source, /if\(p\[0\]!=='grammar'\)this\.activeGrammarTopicId=null/);
   assert.match(source, /route\('learning-test\/'\+test\.id\)/);
 });
+
+test('primary sidebar routes practice through the dynamic catalogue', async () => {
+  const template = await readFile(new URL('../../src/app/app.component.html', import.meta.url), 'utf8');
+  const sidebar = template.split('<mat-sidenav-content>')[0];
+  assert.ok(sidebar.includes('Учебен каталог · граматика и тестове'));
+  assert.ok(sidebar.includes("open('levels')"));
+  assert.ok(!sidebar.includes("open('quiz')"));
+  assert.ok(!sidebar.includes("open('new-test')"));
+});
