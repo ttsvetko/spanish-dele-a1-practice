@@ -48,7 +48,7 @@ export class AppComponent implements OnInit {
  private applyLocation(){
   const {segments:p,query}=parseAppLocation(location.pathname,location.search,this.basePath);
   this.dictionaryQuery=query.get('q')??'';
-  if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}
+  if(p[0]==='unit'){if(this.selectedLevel==='A1'){this.current=+p[1]||0;this.view='unit'}else{this.view='levels'}}
   else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
     this.learnedReviewMode=p[1]==='learned';
