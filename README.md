@@ -14,7 +14,7 @@ A Bulgarian-language study companion for Castilian Spanish, organized by CEFR le
 
 Authoritative content sources live under `assets/content/`:
 
-- `grammar/<LEVEL>/*.md` — grammar lessons with JSON front matter and Markdown body.
+- `lessons/<LEVEL>/*.md` — grammar lessons with JSON front matter and Markdown body.
 - `tests/<LEVEL>/*.md` — tests with exactly one fenced JSON block (`schemaVersion: 1`).
 - `levels/<LEVEL>.json` — optional level display metadata.
 - `catalog.generated.json` — generated build artifact; never edit manually.
