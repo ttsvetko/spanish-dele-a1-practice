@@ -44,3 +44,9 @@ test('A1 demo questions have unique IDs and positive point values', async () => 
   assert.equal(new Set(ids).size, ids.length);
   assert.ok(demo.questions.every(question => Number.isFinite(question.points) && question.points > 0));
 });
+
+test('retry restores the scrambled starting order for ordering questions', async () => {
+  const component = await readFile(new URL('src/app/learning-test-player.component.ts', root), 'utf8');
+  assert.match(component, /private initializeAnswers\(\): void[\s\S]*?question\.items\.map\(item => item\.id\)\.reverse\(\)/);
+  assert.match(component, /restart\(\): void \{\s*this\.initializeAnswers\(\);/);
+});
