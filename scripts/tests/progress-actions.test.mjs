@@ -76,3 +76,31 @@ test('reset creates empty legacy and new progress collections', () => {
     completedUnits: []
   });
 });
+
+test('legacy A1 migration is idempotent and preserves already-scoped progress', () => {
+  const units = [{ id: 'unidad-0' }, { id: 'unidad-1' }, { id: 'unidad-2' }];
+  const firstPass = [
+    ...migrateCompletedUnitKeys(['unidad-1', 'A2/unidad-1', 'legacy/custom'], units, 'A1'),
+    ...migrateLegacyUnitProgress([0, 1, 1, 99], units, 'A1')
+  ];
+  const secondPass = migrateCompletedUnitKeys(firstPass, units, 'A1');
+  assert.deepEqual(secondPass, [
+    'A1/unidad-0',
+    'A1/unidad-1',
+    'A2/unidad-1',
+    'legacy/custom'
+  ]);
+});
+
+test('legacy numeric migration ignores malformed indexes and unknown unit shapes', () => {
+  const units = [
+    { id: 'unidad-0' },
+    { id: 'unidad-2' },
+    { id: 'custom-unit' },
+    { id: 'unidad-not-a-number' }
+  ];
+  assert.deepEqual(
+    migrateLegacyUnitProgress([0, '2', -1, 1.5, 99, null], units),
+    ['A1/unidad-0']
+  );
+});
