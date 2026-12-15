@@ -7,9 +7,9 @@ import { discoverContent } from '../content-discovery.mjs';
 
 async function fixture() {
   const root = await mkdtemp(join(tmpdir(), 'spanish-content-'));
-  await mkdir(join(root, 'assets/content/grammar/C1'), { recursive: true });
+  await mkdir(join(root, 'assets/content/lessons/C1'), { recursive: true });
   await mkdir(join(root, 'assets/content/tests/C1'), { recursive: true });
-  await writeFile(join(root, 'assets/content/grammar/C1/first-lesson.md'), [
+  await writeFile(join(root, 'assets/content/lessons/C1/first-lesson.md'), [
     '---',
     JSON.stringify({ id: 'c1-first-lesson', title: 'First lesson', unitId: 'unidad-1', order: 10 }, null, 2),
     '---',
@@ -46,7 +46,7 @@ test('discovers a new level, grammar file and test without a manifest', async ()
 test('ignores empty level directories', async () => {
   const root = await mkdtemp(join(tmpdir(), 'spanish-content-empty-'));
   try {
-    await mkdir(join(root, 'assets/content/grammar/A2'), { recursive: true });
+    await mkdir(join(root, 'assets/content/lessons/A2'), { recursive: true });
     const catalog = await discoverContent(root);
     assert.deepEqual(catalog.levels, []);
   } finally { await rm(root, { recursive: true, force: true }); }
@@ -55,7 +55,7 @@ test('ignores empty level directories', async () => {
 test('rejects duplicate IDs across discovered content', async () => {
   const root = await fixture();
   try {
-    await writeFile(join(root, 'assets/content/grammar/C1/second-lesson.md'), [
+    await writeFile(join(root, 'assets/content/lessons/C1/second-lesson.md'), [
       '---',
       JSON.stringify({ id: 'c1-first-lesson', title: 'Duplicate', unitId: 'unidad-2' }),
       '---',
