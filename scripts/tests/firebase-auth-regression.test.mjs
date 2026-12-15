@@ -10,6 +10,8 @@ test('restores persisted Firebase auth before creating an anonymous session', ()
   const guest = service.indexOf('await signInAnonymously(this.auth)');
   assert.ok(ready >= 0 && guest > ready);
   assert.match(service, /await setPersistence\(this\.auth, indexedDBLocalPersistence\)/);
+  assert.match(service, /await setPersistence\(this\.auth, browserLocalPersistence\)/);
+  assert.match(service, /await setPersistence\(this\.auth, inMemoryPersistence\)/);
 });
 
 test('links an anonymous account to Google and falls back only for an existing identity', () => {
