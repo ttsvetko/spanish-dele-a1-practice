@@ -7,7 +7,8 @@ const STORAGE_KEYS = {
 
 function readArray(storage, key) {
   try {
-    return JSON.parse(storage.getItem(key) || '[]');
+    const value = JSON.parse(storage.getItem(key) || '[]');
+    return Array.isArray(value) ? value : [];
   } catch {
     return [];
   }
