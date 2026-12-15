@@ -55,7 +55,10 @@ test('sidebar catalogue lists lessons, tests and available vocabulary by level',
 
 test('grammar topic survives direct URL reload through the Pages 404 fallback', async ({ page }) => {
   await selectA1(page);
-  await page.locator('.topic-link').first().click();
+  const level = page.locator('.catalog-level').filter({ hasText: 'A1' });
+  await expect(level).toBeVisible();
+  await level.locator('.mat-expansion-panel-header').click();
+  await level.locator('.catalog-menu-section').first().locator('.catalog-menu-link').first().click();
   await expect.poll(() => page.url()).toContain('/grammar/');
   await expect(page.locator('.markdown-content')).toBeVisible();
   const deepLink = new URL(page.url());
@@ -67,7 +70,10 @@ test('grammar topic survives direct URL reload through the Pages 404 fallback', 
 
 test('learning test survives direct URL reload', async ({ page }) => {
   await selectA1(page);
-  await page.locator('.test-link button').first().click();
+  const level = page.locator('.catalog-level').filter({ hasText: 'A1' });
+  await expect(level).toBeVisible();
+  await level.locator('.mat-expansion-panel-header').click();
+  await level.locator('.catalog-menu-section').nth(1).locator('.catalog-menu-link').first().click();
   await expect.poll(() => page.url()).toContain('/learning-test/');
   await expect(page.locator('.test-shell h1')).toBeVisible();
   await expect(page.locator('.question-card').first()).toBeVisible();
