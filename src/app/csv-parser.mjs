@@ -1,4 +1,4 @@
-export function parseCsv(text: string): string[][] {
+export function parseCsv(text) {
   const rows: string[][] = [];
   let row: string[] = [], cell = '', quoted = false;
   for (let i = 0; i < text.length; i++) {
