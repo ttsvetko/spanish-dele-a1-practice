@@ -86,3 +86,7 @@ Publish the contents of `firestore.rules` in **Firestore Database → Rules**. E
 ### Local development
 
 Use the GitHub Pages host above as an authorized domain for production. For local development, also add `localhost` to Firebase Authentication's authorized domains.
+
+### Browser regression tests
+
+The project uses Playwright for real-browser smoke tests against the production build. After `npm install` and `npm run build`, run `npm run test:e2e`. The preview server emulates the GitHub Pages base path and `404.html` deep-link fallback. CI installs Chromium and checks grammar/test deep links and legacy A1 unit navigation; failure screenshots and traces are retained by Playwright.
