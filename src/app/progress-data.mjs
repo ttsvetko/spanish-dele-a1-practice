@@ -8,9 +8,13 @@ export class SerializedWriteQueue {
   }
 }
 
+function asArray(value) {
+  return Array.isArray(value) ? value : [];
+}
+
 function mergeResults(remote = [], local = []) {
   const unique = new Map();
-  for (const result of [...remote, ...local]) {
+  for (const result of [...asArray(remote), ...asArray(local)]) {
     const key = result?.id == null ? Symbol('legacy-result') : String(result.id);
     unique.set(key, result);
   }
@@ -23,9 +27,9 @@ export function mergeProgress(cloud, local) {
   const remote = cloud ?? {};
   const current = local ?? {};
   return {
-    completed: [...new Set([...(remote.completed ?? []), ...(current.completed ?? [])])]
+    completed: [...new Set([...asArray(remote.completed), ...asArray(current.completed)])]
       .sort((a, b) => a - b),
-    learned: [...new Set([...(remote.learned ?? []), ...(current.learned ?? [])])],
+    learned: [...new Set([...asArray(remote.learned), ...asArray(current.learned)])],
     quizResults: mergeResults(remote.quizResults, current.quizResults),
     learningTestResults: mergeResults(remote.learningTestResults, current.learningTestResults)
   };
