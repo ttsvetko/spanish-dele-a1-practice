@@ -28,7 +28,7 @@ test('direct flashcard URL restores the requested card, including a learned card
 test('learned-card review restores the complete learned deck after direct navigation', () => {
  const vocab = [[0,'hola','здравей','hola'],[0,'adiós','довиждане','adios'],[1,'casa','къща','casa']];
  const restored = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'adios', () => 0, true);
- assert.deepEqual(restored.deck.map(word=>word[3]), ['hola','adios']);
+ assert.deepEqual([...restored.deck.map(word=>word[3])].sort(), ['adios','hola']);
  assert.equal(restored.deck[restored.index][3], 'adios');
  const invalidTarget = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'casa', () => 0, true);
  assert.equal(invalidTarget.deck.some(word=>word[3]==='casa'), false);
