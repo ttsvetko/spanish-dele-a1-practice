@@ -50,3 +50,10 @@ test('retry restores the scrambled starting order for ordering questions', async
   assert.match(component, /private initializeAnswers\(\): void[\s\S]*?question\.items\.map\(item => item\.id\)\.reverse\(\)/);
   assert.match(component, /restart\(\): void \{\s*this\.initializeAnswers\(\);/);
 });
+
+test('learning test template renders a UI branch for every supported exercise type', async () => {
+  const template = await readFile(new URL('src/app/learning-test-player.component.html', root), 'utf8');
+  for (const type of supportedTypes) {
+    assert.ok(template.includes(`@case ('${type}')`), 'missing UI branch for ' + type);
+  }
+});
