@@ -18,7 +18,7 @@ function validateTest(value: unknown): LearningTest {
   if (!isRecord(value)) throw new Error('Данните на теста трябва да са JSON обект.');
   if (value['schemaVersion'] !== 1) throw new Error('Неподдържана версия на схемата на теста.');
   const level = requireString(value['level'], 'level');
-  if (!['A1', 'A2', 'B1', 'B2'].includes(level)) throw new Error('Непознато CEFR ниво: ' + level);
+  if (!/^[A-Z][A-Z0-9-]*$/.test(level)) throw new Error('Непознато CEFR ниво: ' + level);
   requireString(value['id'], 'id');
   requireString(value['title'], 'title');
   const questions = value['questions'];
