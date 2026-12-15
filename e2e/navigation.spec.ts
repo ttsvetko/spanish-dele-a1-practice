@@ -41,6 +41,18 @@ async function selectA1(page) {
   await expect(page.locator('.level-overview')).toBeVisible();
 }
 
+
+test('sidebar catalogue lists lessons, tests and available vocabulary by level', async ({ page }) => {
+  await page.goto(basePath);
+  const level = page.locator('.catalog-level').filter({ hasText: 'A1' });
+  await expect(level).toBeVisible();
+  await level.locator('.mat-expansion-panel-header').click();
+  await expect(level.getByText('Уроци')).toBeVisible();
+  await expect(level.getByText('Тестове')).toBeVisible();
+  await expect(level.getByRole('button', { name: /Речник/ })).toBeVisible();
+  await expect(level.locator('.catalog-menu-link').filter({ hasText: 'Тест' }).first()).toBeVisible();
+});
+
 test('grammar topic survives direct URL reload through the Pages 404 fallback', async ({ page }) => {
   await selectA1(page);
   await page.locator('.topic-link').first().click();
