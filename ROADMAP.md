@@ -243,6 +243,7 @@
 - [x] Добавени са регресионни тестове за откриване на съдържание, маршрутизация, flashcards/legacy тестове, progress actions/storage/merge и Firebase auth persistence fallback.
 - [x] Прогресът има ключове по ниво/урок (`levelId/unitId`), helper-и за миграция на старите A1 отметки и сериализирана опашка за cloud writes.
 - [x] CI за head `3cfe3e1` е със статус success; workflow включва regression tests, content validation, production build и Playwright Chromium smoke tests.
+- [x] Последните content commits включват редакции и корекции на испанския материал: семейна лексика, форми на presente и възвратни глаголи, употреба на `poner/traer`, `llevar/llevarse/quedarse`, `quedar con/para`, `ser/estar/hay`, прилагателни със `ser/estar`, предлози за местоположение и премахване на дублирани думи. Това е отчетено като извършена редакторска работа, но не замества пълната педагогическа проверка.
 
 ### Частично завършено / остава за проверка
 - [ ] Генерализирането на основния legacy A1 home/unit flow не е завършено; PR #2 изрично го посочва като оставаща задача.
