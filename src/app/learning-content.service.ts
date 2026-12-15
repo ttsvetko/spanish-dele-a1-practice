@@ -2,7 +2,7 @@ import { Injectable } from '@angular/core';
 import { GrammarDocument, LearningContentCatalog, LearningTest } from './learning-content.models';
 
 const TESTS_ROOT = 'assets/content/tests/';
-const GRAMMAR_ROOT = 'assets/content/grammar/';
+const GRAMMAR_ROOT = 'assets/content/lessons/';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
