@@ -12,8 +12,10 @@ import { LearningContentService } from './learning-content.service';
 })
 export class LearningLibraryComponent implements OnInit {
   @Input() initialLevel: string | null = null;
+  @Input() initialTopicId: string | null = null;
   @Output() openTest = new EventEmitter<ContentTestEntry>();
   @Output() levelSelected = new EventEmitter<string>();
+  @Output() topicSelected = new EventEmitter<string>();
   @Output() levelUnavailable = new EventEmitter<void>();
   catalog: LearningContentCatalog | null = null;
   selectedLevel: LearningLevel | null = null;
@@ -32,7 +34,7 @@ export class LearningLibraryComponent implements OnInit {
       this.catalog = await this.content.loadCatalog();
       if (this.initialLevel) {
         const saved = this.levels.find(level => level.id === this.initialLevel && level.status === 'available');
-        if (saved) await this.selectLevel(saved, false);
+        if (saved) { await this.selectLevel(saved, false); if (this.initialTopicId) { const topic = saved.grammar.find(item => item.id === this.initialTopicId); if (topic) await this.selectGrammar(topic, false); else this.levelUnavailable.emit(); } }
         else this.levelUnavailable.emit();
       }
     } catch (error) {
@@ -53,8 +55,9 @@ export class LearningLibraryComponent implements OnInit {
     if (level.grammar.length) await this.selectGrammar(level.grammar[0]);
   }
 
-  async selectGrammar(topic: GrammarTopic): Promise<void> {
+  async selectGrammar(topic: GrammarTopic, notify = true): Promise<void> {
     this.selectedTopic = topic;
+    if (notify) this.topicSelected.emit(topic.id);
     this.grammarLoading = true;
     this.error = '';
     try { this.grammar = await this.content.loadGrammar(topic.path); }
