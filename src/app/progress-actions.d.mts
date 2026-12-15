@@ -1,4 +1,5 @@
 export declare function toggleCompletedUnit(completed: number[], unitIndex: number): number[];
+export declare function migrateLegacyUnitProgress(completedIndices: number[], units: Array<{ id: string }>): string[];
 export declare function addLearnedWord(learned: string[], word: string | null | undefined): string[];
 export declare function prependQuizResult<T>(results: T[], result: T): T[];
 export declare function prependLearningTestResult<T>(results: T[], result: T, limit?: number): T[];
@@ -7,4 +8,5 @@ export declare function emptyProgress(): {
   learned: string[];
   quizResults: any[];
   learningTestResults: any[];
+  completedUnits: string[];
 };
