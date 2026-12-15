@@ -12,3 +12,5 @@ export declare function emptyProgress(): {
   learningTestResults: any[];
   completedUnits: string[];
 };
+
+export declare function migrateA1Progress<T extends { completed?: number[]; completedUnits?: string[] }>(progress: T | null | undefined, units: Array<{ id: string }>): T & { completedUnits: string[] };
