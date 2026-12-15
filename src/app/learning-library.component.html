@@ -20,7 +20,7 @@
     @if (activeLevel; as level) {
       <section class="level-overview">
         <div><p class="eyebrow">{{ level.id }} · CONTENIDO</p><h2>{{ level.title }}</h2><p>{{ level.subtitle }}</p></div>
-        <div class="level-stats"><span>{{ level.units }} урока</span><span>{{ level.grammar.length }} граматични теми</span><span>{{ level.tests.length }} теста</span></div>
+        <div class="level-stats"><span>{{ level.units.length }} урока</span><span>{{ level.grammar.length }} граматични теми</span><span>{{ level.tests.length }} теста</span></div>
       </section>
       @if (level.status === 'planned') {
         <div class="coming-soon"><h3>Съдържанието за {{ level.id }} предстои</h3><p>Нивото е включено в структурата на платформата, но все още няма публикувани уроци, граматика или тестове.</p></div>
