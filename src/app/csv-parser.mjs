@@ -1,5 +1,5 @@
 export function parseCsv(text) {
-  const rows: string[][] = [];
+  const rows = [];
   let row = [], cell = '', quoted = false;
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
