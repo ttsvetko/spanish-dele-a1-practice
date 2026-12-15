@@ -108,6 +108,8 @@ test('primary sidebar routes practice through the dynamic catalogue', async () =
   const template = await readFile(new URL('../../src/app/app.component.html', import.meta.url), 'utf8');
   const sidebar = template.split('<mat-sidenav-content>')[0];
   assert.ok(sidebar.includes('Каталог'));
+  assert.ok(!sidebar.includes('Всички нива'));
+  assert.ok(!template.includes('library-columns'));
   assert.ok(sidebar.includes('@for(level of catalogLevels;track level.id)'));
   assert.ok(sidebar.includes('Уроци'));
   assert.ok(sidebar.includes('Тестове'));
