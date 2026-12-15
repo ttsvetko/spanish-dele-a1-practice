@@ -30,9 +30,7 @@ export class LearningTestPlayerComponent implements OnInit {
   private async loadTest(): Promise<void> {
     try {
       this.test = await this.content.loadTest(this.testPath);
-      for (const question of this.test.questions) {
-        if (question.type === 'ordering') this.answers[question.id] = [...question.items].map(item => item.id).reverse();
-      }
+      this.initializeAnswers();
     }
     catch (error) { this.error = error instanceof Error ? error.message : 'Тестът не можа да бъде зареден.'; }
     finally { this.loading = false; }
@@ -169,5 +167,20 @@ export class LearningTestPlayerComponent implements OnInit {
     return Math.round(this.gradeQuestion(question) * 100) / 100;
   }
 
-  restart(): void { this.answers = {}; this.visibleHints = {}; this.submitted = false; this.score = 0; this.maxScore = 0; }
+  private initializeAnswers(): void {
+    this.answers = {};
+    for (const question of this.test?.questions ?? []) {
+      if (question.type === 'ordering') {
+        this.answers[question.id] = question.items.map(item => item.id).reverse();
+      }
+    }
+  }
+
+  restart(): void {
+    this.initializeAnswers();
+    this.visibleHints = {};
+    this.submitted = false;
+    this.score = 0;
+    this.maxScore = 0;
+  }
 }
