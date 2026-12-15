@@ -24,6 +24,8 @@ npm run build
 - [x] New learning-test history is capped at 100 results.
 - [x] Flashcard deck creation/restoration and legacy test data are covered by regression tests.
 - [x] Existing route parsing, legacy hash migration, and route building are covered.
+- [x] Build-time content compilation is covered: generated lessons contain rendered HTML without front matter; generated tests include parsed JSON objects.
+- [x] Angular learning components consume compiled content and do not fetch/parse individual Markdown files at runtime.
 - [x] Vocabulary parsing and level metadata are covered.
 - [x] Cloud/local progress merge retains both sides and deduplicates identified results.
 - [x] The production A1 migration function is exercised after a real cloud/local merge in regression tests, including idempotency.
@@ -44,6 +46,8 @@ These checks require a real browser session and cannot be established by Node un
 - [ ] Open flashcards for all words and for an individual unit; flip, mark known, and navigate back/forward.
 - [ ] Search the dictionary, open a word detail, and return using browser navigation.
 - [ ] Open a nested URL directly and reload it; confirm the correct view is restored.
+- [ ] Use browser Back/Forward between grammar topics and confirm both URL and displayed lesson change.
+- [ ] Confirm grammar front matter (ID, title, unit ID, order) is not visible in the lesson body.
 - [ ] Confirm A2/B1/B2 remain visibly unavailable where no content is published.
 - [ ] Reset progress and confirm all local A1 progress is cleared after reload.
 - [ ] In a Firebase-enabled browser, verify guest progress sync, Google sign-in/linking, sign-out to guest, and persistence after reload.
