@@ -18,6 +18,7 @@ import {MatFormFieldModule} from '@angular/material/form-field';
 import {ProgressSyncService} from './progress-sync.service';
 import {mergeProgress} from './progress-data.mjs';
 import {readProgress,writeProgress} from './progress-storage.mjs';
+import {toggleCompletedUnit,addLearnedWord,prependQuizResult,prependLearningTestResult,emptyProgress} from './progress-actions.mjs';
 import {LearningTestPlayerComponent} from './learning-test-player.component';
 import {LearningLibraryComponent} from './learning-library.component';
 
@@ -137,13 +138,13 @@ jumpToLetter(letter:string){
  }
  openDictionaryWord(word:any){this.openWord(word)}
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
- markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
+ markDone(){this.completed=toggleCompletedUnit(this.completed,this.current);this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
  private shuffle(){this.deck=this.vocab.filter(v=>(this.cardUnit===null||v[0]===this.cardUnit)&&!this.learned.includes(v[1])).slice().sort(()=>Math.random()-.5)}
  flip(){this.revealed=!this.revealed}
  previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false;this.syncCardRoute()}
  nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false;this.syncCardRoute()}
- known(){const word=this.card?.[1];if(!word)return;if(!this.learned.includes(word)){this.learned.push(word);this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;this.syncCardRoute();}
+ known(){const word=this.card?.[1];if(!word)return;const updated=addLearnedWord(this.learned,word);if(updated!==this.learned){this.learned=updated;this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;this.syncCardRoute();}
  get card(){return this.deck[this.cardIndex]}
  get cardsInSelection(){return this.vocab.filter((w:any)=>this.cardUnit===null||w[0]===this.cardUnit)}
  get learnedInSelection(){return this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).length}
@@ -153,10 +154,10 @@ jumpToLetter(letter:string){
 
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
- nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults.unshift({id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
+ nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults=prependQuizResult(this.quizResults,{id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
  openManifestTest(test:{path:string}){this.activeLearningTestPath=test.path;this.view='new-test';this.mobileOpen=false;this.route('new-test');}
- onLearningTestCompleted(result:{testId:string;level:string;unitId?:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults.unshift({...result,id:result.testId+':'+Date.now()});this.learningTestResults=this.learningTestResults.slice(0,100);this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
- resetProgress(){if(confirm('Сигурен ли си, че искаш да нулираш напредъка? Това ще изтрие локалните данни и ще синхронизира празен прогрес със свързания профил, ако има такъв.')){this.completed=[];this.learned=[];this.quizResults=[];this.learningTestResults=[];this.save();this.snack.open('Напредъкът е нулиран','OK',{duration:2000})}}
+ onLearningTestCompleted(result:{testId:string;level:string;unitId?:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults=prependLearningTestResult(this.learningTestResults,{...result,id:result.testId+':'+Date.now()});this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
+ resetProgress(){if(confirm('Сигурен ли си, че искаш да нулираш напредъка? Това ще изтрие локалните данни и ще синхронизира празен прогрес със свързания профил, ако има такъв.')){const empty=emptyProgress();this.completed=empty.completed;this.learned=empty.learned;this.quizResults=empty.quizResults;this.learningTestResults=empty.learningTestResults;this.save();this.snack.open('Напредъкът е нулиран','OK',{duration:2000})}}
 }
