@@ -112,3 +112,13 @@ test('primary sidebar routes practice through the dynamic catalogue', async () =
   assert.ok(!sidebar.includes("open('quiz')"));
   assert.ok(!sidebar.includes("open('new-test')"));
 });
+
+test('progress summary uses level-scoped unit counts instead of fixed legacy A1 totals', async () => {
+  const source = await readFile(new URL('../../src/app/app.component.ts', import.meta.url), 'utf8');
+  const template = await readFile(new URL('../../src/app/app.component.html', import.meta.url), 'utf8');
+  assert.match(source, /get progressUnitTotal\(\)[\s\S]*?this\.selectedLevel\|\|'A1'[\s\S]*?this\.learningUnitStats\.length/);
+  assert.match(source, /get progressUnitCompleted\(\)[\s\S]*?this\.learningUnitStats\.filter\(unit=>unit\.reviewed\)\.length/);
+  const progress = template.slice(template.indexOf("@if(view==='progress')"));
+  assert.ok(progress.includes('{{progressUnitCompleted}} / {{progressUnitTotal}}'));
+  assert.ok(progress.includes('РЕЧНИК · ОБЩО'));
+});
