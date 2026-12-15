@@ -123,7 +123,7 @@ function validateTest(value: unknown): LearningTest {
 @Injectable({ providedIn: 'root' })
 export class LearningContentService {
   async loadManifest(): Promise<LearningContentManifest> {
-    const response = await fetch('assets/content/manifest.json');
+    const response = await fetch(new URL('assets/content/manifest.json', document.baseURI));
     if (!response.ok) throw new Error('Индексът на учебното съдържание не можа да бъде зареден (' + response.status + ').');
     const raw: unknown = await response.json();
     if (!isRecord(raw) || raw['schemaVersion'] !== 1 || !Array.isArray(raw['levels'])) {
@@ -158,7 +158,7 @@ export class LearningContentService {
     if (!path.startsWith('assets/content/grammar/') || !/^assets\/content\/grammar\/(A1|A2|B1|B2)\/[a-zA-Z0-9._-]+\.md$/.test(path) || path.includes('..')) {
       throw new Error('Невалиден път към граматичен материал.');
     }
-    const response = await fetch(path);
+    const response = await fetch(new URL(path, document.baseURI));
     if (!response.ok) throw new Error('Граматичният материал не можа да бъде зареден (' + response.status + ').');
     const markdown = await response.text();
     const title = markdown.match(/^#\s+(.+)$/m)?.[1]?.trim() || 'Граматика';
