@@ -1,59 +1,60 @@
-# Content authoring contract
+# Content contract
 
 **Schema version:** 1  
-**Source of truth:** files under `assets/content/`. The generated catalogue is not edited manually.
+**Source of truth:** authored files under `assets/content/`. The generated catalogue is a build artifact and must not be edited manually.
 
-## Directory layout
+## Directory layout and discovery
 
 ```text
 assets/content/
   grammar/<LEVEL>/*.md
   tests/<LEVEL>/*.md
-  catalog.generated.json  # build output only
+  levels/<LEVEL>.json
+  catalog.generated.json
 ```
 
-The folder name is the `levelId`. Discovery is based on actual files, not a hard-coded list of A1/A2/B1/B2. The initial implementation scans files directly inside each level directory; nested folders are not supported until their URL and ordering rules are explicitly added.
+The level ID comes from the directory name and must match `[A-Z][A-Z0-9-]*`. Discovery scans Markdown files directly inside each level directory; nested directories are not supported. Symlinks are rejected. A level is discovered when at least one grammar or test Markdown file exists. Empty folders are ignored.
 
-A level is available when at least one valid grammar or test file is discovered. Empty directories are ignored. A level may initially contain only grammar or only tests; the UI must show only the content types that exist.
+Optional level metadata is stored at `assets/content/levels/<LEVEL>.json` and may contain `title`, `subtitle` and integer `order`. It does not enumerate content.
 
-## Grammar Markdown metadata
+## Grammar Markdown
 
-Grammar files use a JSON front matter block. JSON is intentionally chosen over YAML so the Node build script can parse it without adding a dependency or implementing a partial YAML parser.
+Every grammar file starts with a JSON front matter block, followed by Markdown:
 
-```markdown
+```md
 ---
 {
   "id": "a1-ser-identidad",
   "title": "SER: идентичност, произход, националност и професия",
   "unitId": "unidad-1",
-  "order": 20
+  "order": 20,
+  "description": "Кратко описание."
 }
 ---
 
 # SER: идентичност, произход, националност и професия
 
-Markdown lesson content...
+Lesson content...
 ```
 
 Required fields:
-- `id`: globally unique, stable content identifier. Do not derive it from a translated title.
-- `title`: display title.
-- `unitId`: stable unit identifier within the level.
+- `id`: stable, globally unique lowercase kebab-case content ID.
+- `title`: non-empty display title.
+- `unitId`: stable lowercase kebab-case unit ID.
 
 Optional fields:
-- `order`: non-negative integer used for deterministic ordering. When omitted, the generator sorts by unitId and filename.
+- `order`: non-negative integer.
 - `description`: short display description.
-- `tags`: array of non-empty strings.
 
-The Markdown body remains unchanged and is rendered by the existing restricted renderer. The H1 should agree with the metadata title; mismatch is a validation warning initially, not a build failure, to avoid unnecessary content breakage.
+The body must contain an H1. The build renderer supports H1–H4, paragraphs, hyphen unordered lists, Markdown tables, bold, italic and inline code. HTML is escaped rather than executed. Do not rely on images, links, embedded HTML or other unsupported Markdown features.
 
-Several grammar files may share a `unitId`. Their `id` values must remain unique.
+Several grammar files may share a `unitId`. Unit records are derived from the grammar files in that level.
 
-## Test Markdown metadata
+## Test Markdown
 
-Test files keep the existing format: exactly one fenced JSON block. No conversion of the question content is required.
+A test file must contain exactly one fenced `json` block:
 
-```markdown
+```md
 # Test title
 
 Short description.
@@ -64,55 +65,56 @@ Short description.
   "id": "a1-general-easy",
   "level": "A1",
   "title": "Старт на A1",
-  "description": "Основни думи и конструкции.",
-  "order": 10,
   "questions": []
 }
 \`\`\`
 ```
 
-Required:
-- `schemaVersion`: currently 1.
-- `id`: globally unique test ID.
+Required fields:
+- `schemaVersion`: integer `1`.
+- `id`: stable, globally unique lowercase kebab-case test ID.
 - `level`: must match the parent directory.
-- `title`: display title.
-- `questions`: non-empty array validated against the existing nine question types.
+- `title`: non-empty display title.
+- `questions`: non-empty array.
 
-Optional:
-- `unitId`: if present, references a unit in the same level. Omit for general/cumulative tests.
-- `order`: non-negative integer for sorting.
+Optional fields:
+- `unitId`: references a unit derived from grammar files in the same level. Omit for level-wide tests.
+- `order`: non-negative integer.
 - `description`: short display description.
 
-Question IDs must be unique within a test. Any persisted test result must be keyed by test ID as well as question ID, so different tests may reuse local question IDs safely.
+Every question requires a unique `id`, supported `type`, non-empty `prompt`, positive numeric `points` and non-empty `feedback`. `hint` is optional.
 
-## Level metadata
+## Supported question types
 
-A `level.json` file is optional and may contain:
-- `title`
-- `subtitle`
-- `order`
+| Type | Required type-specific fields |
+|---|---|
+| `single-choice` | `options[]` with unique IDs and text; `correctOptionId` referencing an option |
+| `dropdown` | `options[]` with unique IDs and text; `correctOptionId` referencing an option |
+| `multiple-choice` | `options[]`; non-empty `correctOptionIds[]` referencing unique option IDs |
+| `short-answer` | non-empty `acceptedAnswers[]` |
+| `fill-in-the-blanks` | non-empty `text`; `blanks[]` with unique IDs and non-empty `acceptedAnswers[]`; each blank ID appears once as a `{{blankId}}` placeholder |
+| `matching` | `pairs[]` with unique IDs and non-empty `left` and `right` |
+| `ordering` | `items[]` with unique IDs and text; `correctOrder[]` contains every item ID exactly once |
+| `true-false` | boolean `correctValue` |
+| `categorization` | `categories[]` with unique IDs and labels; `items[]` with unique IDs, text and a valid `correctCategoryId` |
 
-It must not enumerate lessons or tests. Without it, the UI uses the folder ID as the title and a neutral subtitle. A valid content file is sufficient to discover a level.
+Question IDs must be unique within a test. Persisted results must be scoped by test ID as well as question ID.
 
-## IDs and ordering
+## IDs, ordering and compatibility
 
-- `levelId` comes from the folder name.
-- `unitId` groups materials within a level and is stable across file renames.
-- Grammar and test IDs are globally unique across the catalogue.
-- `order` sorts within each collection; ties are broken by ID and then path for deterministic output.
-- The generator derives the unit list from discovered `unitId` values. No manual unit count or lesson list is maintained.
-- Removing or renaming an ID is a content migration because saved progress and deep links may refer to it.
+- Grammar and test IDs share a global uniqueness namespace.
+- Question IDs are unique within each test.
+- `order` is optional; ties and missing values are sorted deterministically by ID and then path.
+- Changing a published content ID or unit ID can break saved progress and deep links; treat such changes as migrations.
+- Do not invent A2/B1/B2 content merely to populate the catalogue.
 
-## Path and safety rules
+## Commands
 
-- Only supported Markdown files are discovered.
-- Paths in the generated catalogue are project-relative asset paths.
-- Absolute paths, URL schemes, backslashes, traversal segments and symlinks escaping the content root are rejected.
-- The browser loads only paths included in the generated catalogue.
-- Browser fetches resolve paths against `document.baseURI` to support the GitHub Pages base path.
+```bash
+npm run validate:content
+npm run content:generate
+npm run build
+npm run test:regression
+```
 
-## Migration policy
-
-The former `assets/content/manifest.json` was used as the migration reference for the A1 grammar and test metadata. The IDs, titles, unit IDs and paths were transferred into the files; CI now discovers 10 grammar files and 8 tests (102 questions) and validates them successfully. The manifest has been removed. The generated catalogue is now the only index consumed by the Angular application.
-
-A2/B1/B2 content is not fabricated. A folder becomes available only when it contains valid authored material.
+The authoritative implementation is `scripts/content-discovery.mjs` and `scripts/validate-learning-content.mjs`. Update this document when either implementation or the supported schema changes.
