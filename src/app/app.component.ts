@@ -32,7 +32,7 @@ declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENE
 export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[]; verbs=window.VERBS||[]; verbConjugations=window.VERB_CONJUGATIONS||[];
  view='home'; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
- cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
+ cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[]; learnedReviewMode=false;
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; learningTestResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; private cloudSaveWarningShown=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone){}
  ngOnInit(){this.firebaseConfigured=this.progressSync.configured;const stored=readProgress(localStorage);this.completed=stored.completed;this.learned=stored.learned;this.quizResults=stored.quizResults;this.learningTestResults=stored.learningTestResults;this.restorePendingRoute();this.restoreLegacyHashRoute();this.applyLocation();window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('pageshow',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
@@ -119,14 +119,14 @@ get dictionaryEntries(){
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
- open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='new-test')this.route('new-test');if(view==='levels')this.route('levels');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.syncCardRoute()}}
+ open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='new-test')this.route('new-test');if(view==='levels')this.route('levels');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.learnedReviewMode=false;this.shuffle();this.syncCardRoute()}}
  openWord(word:any){
   if(!word)return;this.selectedWord=word;this.view='word';this.mobileOpen=false;
   this.route('word/'+word[3]);
 }
 studySelectedWord(){
   const word=this.selectedWord;if(!word)return;
-  this.cardUnit=null;this.deck=[word];this.cardIndex=0;this.revealed=false;this.view='cards';
+  this.cardUnit=null;this.learnedReviewMode=false;this.deck=[word];this.cardIndex=0;this.revealed=false;this.view='cards';
   this.route('flashcards/all/'+word[3]);
 }
 private syncCardRoute(){
@@ -140,7 +140,7 @@ jumpToLetter(letter:string){
  openDictionaryWord(word:any){this.openWord(word)}
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=toggleCompletedUnit(this.completed,this.current);this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
- openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
+ openCards(unit:number|null){this.learnedReviewMode=false;this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
  private shuffle(){this.deck=createFlashcardDeck(this.vocab,this.cardUnit,this.learned)}
  flip(){this.revealed=!this.revealed}
  previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false;this.syncCardRoute()}
@@ -151,7 +151,7 @@ jumpToLetter(letter:string){
  get learnedInSelection(){return this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).length}
  get remainingInSelection(){return Math.max(0,this.cardsInSelection.length-this.learnedInSelection)}
  get selectionLearnedPct(){return this.cardsInSelection.length?Math.round(this.learnedInSelection/this.cardsInSelection.length*100):0}
- reviewLearned(){this.deck=this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).slice().sort(()=>Math.random()-.5);this.cardIndex=0;this.revealed=false;this.syncCardRoute()}
+ reviewLearned(){this.learnedReviewMode=true;this.deck=createFlashcardDeck(this.vocab,this.cardUnit,this.learned,Math.random,true);this.cardIndex=0;this.revealed=false;this.syncCardRoute()}
 
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
