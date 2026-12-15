@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mergeProgress, SerializedWriteQueue } from '../../src/app/progress-data.mjs';
+import { mergeProgress, SerializedWriteQueue } from '../../src/app/progress-data.ts';
 
 test('merges local and cloud progress without losing entries', () => {
   const merged = mergeProgress(
