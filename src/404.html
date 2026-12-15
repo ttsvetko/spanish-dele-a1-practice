@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Español · Redirecting</title>
+  <script>
+    (function () {
+      var base = '/spanish-dele-a1-practice/';
+      try {
+        sessionStorage.setItem('__spanish_spa_path', location.pathname + location.search);
+      } catch (error) {
+        // If session storage is unavailable, the app still opens at its home page.
+      }
+      location.replace(base);
+    })();
+  </script>
+</head>
+<body>
+  <p>Отваряне на Español…</p>
+  <a href="/spanish-dele-a1-practice/">Към началната страница</a>
+</body>
+</html>

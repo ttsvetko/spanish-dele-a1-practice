@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "A1",
+      "title": "Начално ниво",
+      "subtitle": "Aula Internacional Plus 1 · Unidad 0–8",
+      "status": "available",
+      "units": 9,
+      "grammar": [
+        {
+          "id": "a1-unidad-0",
+          "title": "En el aula",
+          "unitId": "unidad-0",
+          "path": "assets/content/grammar/A1/unidad-0.md"
+        },
+        {
+          "id": "a1-ser-identidad",
+          "title": "SER: идентичност, произход, националност и професия",
+          "unitId": "unidad-1",
+          "path": "assets/content/grammar/A1/ser-identidad.md"
+        },
+        {
+          "id": "a1-informacion-personal",
+          "title": "Лична информация · TENER, LLAMARSE и лични данни",
+          "unitId": "unidad-1",
+          "path": "assets/content/grammar/A1/informacion-personal.md"
+        },
+        {
+          "id": "a1-unidad-2",
+          "title": "Quiero aprender español",
+          "unitId": "unidad-2",
+          "path": "assets/content/grammar/A1/unidad-2.md"
+        },
+        {
+          "id": "a1-unidad-3",
+          "title": "¿Dónde está Santiago?",
+          "unitId": "unidad-3",
+          "path": "assets/content/grammar/A1/unidad-3.md"
+        },
+        {
+          "id": "a1-unidad-4",
+          "title": "¿Cuál prefieres?",
+          "unitId": "unidad-4",
+          "path": "assets/content/grammar/A1/unidad-4.md"
+        },
+        {
+          "id": "a1-unidad-5",
+          "title": "Tus amigos son mis amigos",
+          "unitId": "unidad-5",
+          "path": "assets/content/grammar/A1/unidad-5.md"
+        },
+        {
+          "id": "a1-unidad-6",
+          "title": "Día a día",
+          "unitId": "unidad-6",
+          "path": "assets/content/grammar/A1/unidad-6.md"
+        },
+        {
+          "id": "a1-unidad-7",
+          "title": "¡A comer!",
+          "unitId": "unidad-7",
+          "path": "assets/content/grammar/A1/unidad-7.md"
+        },
+        {
+          "id": "a1-unidad-8",
+          "title": "El barrio ideal",
+          "unitId": "unidad-8",
+          "path": "assets/content/grammar/A1/unidad-8.md"
+        }
+      ],
+      "tests": [
+        {
+          "id": "a1-question-types-demo",
+          "title": "Демонстрация на 9 типа задачи",
+          "description": "Технически демонстрационен тест за проверка на формата.",
+          "path": "assets/content/tests/A1/question-types-demo.md"
+        },
+        {
+          "id": "a1-core-quiz",
+          "title": "Проверка на знанията A1",
+          "description": "33 въпроса от съществуващата практика за Unidad 0–8.",
+          "path": "assets/content/tests/A1/a1-core-quiz.md"
+        },
+        {
+          "id": "a1-general-easy",
+          "title": "Старт на A1",
+          "description": "Лесно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-easy.md"
+        },
+        {
+          "id": "a1-general-medium",
+          "title": "Вече говориш",
+          "description": "Средно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-medium.md"
+        },
+        {
+          "id": "a1-general-hot",
+          "title": "Пиперлив A1",
+          "description": "Предизвикателно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-hot.md"
+        },
+        {
+          "id": "a1-general-easy2",
+          "title": "Основи без колебание",
+          "description": "Лесно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-easy2.md"
+        },
+        {
+          "id": "a1-general-medium2",
+          "title": "Граматика в действие",
+          "description": "Средно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-medium2.md"
+        },
+        {
+          "id": "a1-general-hot2",
+          "title": "A1 с внимание към детайла",
+          "description": "Предизвикателно · 10 въпроса",
+          "path": "assets/content/tests/A1/a1-general-hot2.md"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Елементарно ниво",
+      "subtitle": "Съдържанието предстои",
+      "status": "planned",
+      "units": 0,
+      "grammar": [],
+      "tests": []
+    },
+    {
+      "id": "B1",
+      "title": "Средно ниво",
+      "subtitle": "Съдържанието предстои",
+      "status": "planned",
+      "units": 0,
+      "grammar": [],
+      "tests": []
+    },
+    {
+      "id": "B2",
+      "title": "Над средно ниво",
+      "subtitle": "Съдържанието предстои",
+      "status": "planned",
+      "units": 0,
+      "grammar": [],
+      "tests": []
+    }
+  ]
+}

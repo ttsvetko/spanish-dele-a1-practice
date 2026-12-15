@@ -16,51 +16,59 @@ import {MatSnackBar,MatSnackBarModule} from '@angular/material/snack-bar';
 import {MatSelectModule} from '@angular/material/select';
 import {MatFormFieldModule} from '@angular/material/form-field';
 import {ProgressSyncService} from './progress-sync.service';
+import {mergeProgress} from './progress-data.mjs';
+import {readProgress,writeProgress} from './progress-storage.mjs';
+import {toggleCompletedUnit,addLearnedWord,prependQuizResult,prependLearningTestResult,emptyProgress} from './progress-actions.mjs';
+import {buildAppLocation,parseAppLocation,migrateLegacyHash} from './app-routing.mjs';
+import {createFlashcardDeck,restoreFlashcardDeck} from './flashcard-data.mjs';
+import {LearningTestPlayerComponent} from './learning-test-player.component';
+import {LearningLibraryComponent} from './learning-library.component';
 
 declare global { interface Window { LESSONS:any[]; QUIZ:any[]; VOCAB:any[]; GENERAL_TESTS:any[]; VERBS:any[]; VERB_CONJUGATIONS:any[]; } }
 @Component({
- selector:'app-root',standalone:true,imports:[CommonModule,MatToolbarModule,MatSidenavModule,MatListModule,MatButtonModule,MatCardModule,MatChipsModule,MatTabsModule,MatProgressBarModule,MatRadioModule,MatIconModule,MatDividerModule,MatExpansionModule,MatSnackBarModule,MatSelectModule,MatFormFieldModule],
+ selector:'app-root',standalone:true,imports:[CommonModule,LearningTestPlayerComponent,LearningLibraryComponent,MatToolbarModule,MatSidenavModule,MatListModule,MatButtonModule,MatCardModule,MatChipsModule,MatTabsModule,MatProgressBarModule,MatRadioModule,MatIconModule,MatDividerModule,MatExpansionModule,MatSnackBarModule,MatSelectModule,MatFormFieldModule],
  templateUrl:'./app.component.html'
 })
 export class AppComponent implements OnInit {
  units=window.LESSONS||[]; quiz=window.QUIZ||[]; vocab=window.VOCAB||[]; tests=window.GENERAL_TESTS||[]; verbs=window.VERBS||[]; verbConjugations=window.VERB_CONJUGATIONS||[];
- view='home'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
- cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
- completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
+ view='home'; activeLearningTestPath='assets/content/tests/A1/question-types-demo.md'; dictionaryQuery=''; activeLetter='A'; selectedWord:any=null; current=0; quizUnit:number|null=null; selectedTest:any=null; qIndex=0; answers:Record<number,number>={}; resultShown=false;
+ cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[]; learnedReviewMode=false;
+ completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; learningTestResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; private cloudSaveWarningShown=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone){}
- ngOnInit(){this.firebaseConfigured=this.progressSync.configured;this.completed=this.read('a1done');this.learned=this.read('a1words');this.quizResults=this.read('a1quiz');this.applyLocation();window.addEventListener('hashchange',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('pageshow',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
- private read(key:string):any[]{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}
- private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults};}
- private save(){localStorage.setItem('a1done',JSON.stringify(this.completed));localStorage.setItem('a1words',JSON.stringify(this.learned));localStorage.setItem('a1quiz',JSON.stringify(this.quizResults));void this.progressSync.saveProgress(this.progressPayload());}
- private mergeProgress(cloud:any,local:any){const remote=cloud||{};this.completed=[...new Set([...(remote.completed||[]),...(local.completed||[])])].sort((a,b)=>a-b);this.learned=[...new Set([...(remote.learned||[]),...(local.learned||[])])];const results=[...(remote.quizResults||[]),...(local.quizResults||[])];const unique=new Map(results.map((r:any)=>[r.id,r]));this.quizResults=[...unique.values()].sort((a:any,b:any)=>String(b.date).localeCompare(String(a.date))).slice(0,100);}
+ ngOnInit(){this.firebaseConfigured=this.progressSync.configured;const stored=readProgress(localStorage);this.completed=stored.completed;this.learned=stored.learned;this.quizResults=stored.quizResults;this.learningTestResults=stored.learningTestResults;this.restorePendingRoute();this.restoreLegacyHashRoute();this.applyLocation();window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('pageshow',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
+  private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults,learningTestResults:this.learningTestResults};}
+ private save(){writeProgress(localStorage,this.progressPayload());void this.progressSync.saveProgress(this.progressPayload()).then(()=>{this.cloudSaveWarningShown=false;}).catch(error=>{console.error('Cloud progress save failed; local progress remains saved.',error);if(!this.cloudSaveWarningShown){this.cloudSaveWarningShown=true;this.snack.open('Локалният напредък е запазен, но облачната синхронизация не успя. Провери връзката си.','OK',{duration:5000});}});}
+ private mergeProgress(cloud:any,local:any){const merged=mergeProgress(cloud,local);this.completed=merged.completed;this.learned=merged.learned;this.quizResults=merged.quizResults;this.learningTestResults=merged.learningTestResults;}
  private async initializeCloudSync(){if(!this.firebaseConfigured)return;try{this.authUser=await this.progressSync.initialize();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,this.progressPayload());this.save();}catch(error){console.error(error);this.snack.open('Не успяхме да синхронизираме прогреса. Локалните данни са запазени.','OK',{duration:3500});}}
  async logoutGoogle(){this.authBusy=true;try{this.authUser=await this.progressSync.logoutGoogle();await this.progressSync.saveProgress(this.progressPayload());this.snack.open('Излезе от Google профила. Продължаваш като гост.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Не успяхме да излезем от профила. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
- async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;const local=this.progressPayload();try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,local);this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
+ async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,this.progressPayload());this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
+ private get basePath(){const href=document.querySelector('base')?.getAttribute('href')||'/';return href.endsWith('/')?href:href+'/';}
+ private restorePendingRoute(){try{const pending=sessionStorage.getItem('__spanish_spa_path');if(pending){sessionStorage.removeItem('__spanish_spa_path');if(pending.startsWith(this.basePath)){history.replaceState({appRoute:true},'',pending);}}}catch(error){console.warn('Could not restore deep link from session storage.',error);}}
+ private restoreLegacyHashRoute(){const migrated=migrateLegacyHash(location.hash,location.search,this.basePath);if(migrated)history.replaceState({appRoute:true},'',migrated);}
  private applyLocation(){
-  const hashParts=location.hash.replace(/^#\/?/,'').split('?');
-  const p=hashParts[0].split('/').filter(Boolean);
-  const hashQuery=new URLSearchParams(hashParts[1]||'');
-  this.dictionaryQuery=new URLSearchParams(location.search).get('q')??hashQuery.get('q')??'';
+  const {segments:p,query}=parseAppLocation(location.pathname,location.search,this.basePath);
+  this.dictionaryQuery=query.get('q')??'';
   if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}
-  else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>w[3]===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
+  else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
-    this.cardUnit=p[1]&&p[1]!=='all'?Number(p[1]):null;
-    this.view='cards';this.shuffle();
-    const id=p[2];
-    if(id){const target=this.vocab.find((w:any)=>w[3]===id);if(target){if(!this.deck.some((w:any)=>w[3]===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>w[3]===id)}}
-  }else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
+    this.learnedReviewMode=p[1]==='learned';
+    const unitSegment=this.learnedReviewMode?p[2]:p[1];
+    this.cardUnit=unitSegment&&unitSegment!=='all'?Number(unitSegment):null;
+    this.view='cards';
+    const targetSegment=this.learnedReviewMode?p[3]:p[2];
+    const restored=restoreFlashcardDeck(this.vocab,this.cardUnit,this.learned,targetSegment??null,Math.random,this.learnedReviewMode);
+    this.deck=restored.deck;this.cardIndex=restored.index;this.revealed=false;
+  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={};this.resultShown=false}else{this.view='home'}
+ }
  private route(path:string){
   const query=path==='dictionary'&&this.dictionaryQuery.trim()?'?q='+encodeURIComponent(this.dictionaryQuery.trim()):'';
-  const targetHash='#/'+path;
-  const currentQuery=location.search;
-  if(currentQuery!==query)history.replaceState(history.state,'',location.pathname+query+location.hash);
-  if(location.hash!==targetHash)location.hash=targetHash;
-  else this.applyLocation();
+  const target=buildAppLocation(this.basePath,path,query);
+  if(location.pathname+location.search!==target)history.pushState({appRoute:true},'',target);
  }
  updateDictionaryQuery(value:string){
   this.dictionaryQuery=value;
   const query=value.trim()?'?q='+encodeURIComponent(value.trim()):'';
-  history.replaceState({appRoute:true},'',query+'#/dictionary');
+  history.replaceState({appRoute:true},'',buildAppLocation(this.basePath,'dictionary',query));
  }
  get currentUnit(){return this.units[this.current]||this.units[0]}
  get words(){return this.vocab.filter(v=>v[0]===this.current)}
@@ -109,22 +117,25 @@ get dictionaryEntries(){
  get questions(){if(this.selectedTest)return this.selectedTest.questions||[];return this.quiz.filter(q=>this.quizUnit===null||q.unit===this.quizUnit)}
  get activeQuestion(){return this.questions[this.qIndex]}
  get score(){return this.questions.filter((q:any,i:number)=>this.answers[i]===q.c).length}
+ get learningLevelStats(){return (['A1','A2','B1','B2'] as const).map(level=>{const results=this.learningTestResults.filter((r:any)=>r.level===level);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);const average=results.length?Math.round(results.reduce((sum:number,r:any)=>sum+(Number(r.percentage)||0),0)/results.length):0;return {level,attempts:results.length,best,average,available:level==='A1'};});}
+ get learningUnitStats(){return this.units.map((unit:any,index:number)=>{const unitId='unidad-'+index;const results=this.learningTestResults.filter((r:any)=>r.level==='A1'&&r.unitId===unitId);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);return {unitId,title:unit.title,reviewed:this.completed.includes(index),attempts:results.length,best};});}
  get progress(){return Math.round(this.completed.length/9*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
- open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.shuffle();this.syncCardRoute()}}
+ open(view:string){this.view=view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='new-test')this.route('new-test');if(view==='levels')this.route('levels');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.learnedReviewMode=false;this.shuffle();this.syncCardRoute()}}
  openWord(word:any){
   if(!word)return;this.selectedWord=word;this.view='word';this.mobileOpen=false;
   this.route('word/'+word[3]);
 }
 studySelectedWord(){
   const word=this.selectedWord;if(!word)return;
-  this.cardUnit=null;this.deck=[word];this.cardIndex=0;this.revealed=false;this.view='cards';
+  this.cardUnit=null;this.learnedReviewMode=false;this.deck=[word];this.cardIndex=0;this.revealed=false;this.view='cards';
   this.route('flashcards/all/'+word[3]);
 }
 private syncCardRoute(){
   const id=this.card?.[3];const unit=this.cardUnit===null?'all':String(this.cardUnit);
-  this.route(id?'flashcards/'+unit+'/'+id:'flashcards/'+unit);
+  const prefix=this.learnedReviewMode?'flashcards/learned/':'flashcards/';
+  this.route(id?prefix+unit+'/'+id:prefix+unit);
 }
 jumpToLetter(letter:string){
   this.activeLetter=letter;
@@ -132,24 +143,26 @@ jumpToLetter(letter:string){
  }
  openDictionaryWord(word:any){this.openWord(word)}
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
- markDone(){this.completed=this.completed.includes(this.current)?this.completed.filter(x=>x!==this.current):[...this.completed,this.current];this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
- openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
- private shuffle(){this.deck=this.vocab.filter(v=>(this.cardUnit===null||v[0]===this.cardUnit)&&!this.learned.includes(v[1])).slice().sort(()=>Math.random()-.5)}
+ markDone(){this.completed=toggleCompletedUnit(this.completed,this.current);this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
+ openCards(unit:number|null){this.learnedReviewMode=false;this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
+ private shuffle(){this.deck=createFlashcardDeck(this.vocab,this.cardUnit,this.learned)}
  flip(){this.revealed=!this.revealed}
  previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false;this.syncCardRoute()}
  nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false;this.syncCardRoute()}
- known(){const word=this.card?.[1];if(!word)return;if(!this.learned.includes(word)){this.learned.push(word);this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;this.syncCardRoute();}
+ known(){const word=this.card?.[1];if(!word)return;const updated=addLearnedWord(this.learned,word);if(updated!==this.learned){this.learned=updated;this.save()}this.deck.splice(this.cardIndex,1);if(this.cardIndex>=this.deck.length)this.cardIndex=0;this.revealed=false;this.syncCardRoute();}
  get card(){return this.deck[this.cardIndex]}
  get cardsInSelection(){return this.vocab.filter((w:any)=>this.cardUnit===null||w[0]===this.cardUnit)}
  get learnedInSelection(){return this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).length}
  get remainingInSelection(){return Math.max(0,this.cardsInSelection.length-this.learnedInSelection)}
  get selectionLearnedPct(){return this.cardsInSelection.length?Math.round(this.learnedInSelection/this.cardsInSelection.length*100):0}
- reviewLearned(){this.deck=this.cardsInSelection.filter((w:any)=>this.learned.includes(w[1])).slice().sort(()=>Math.random()-.5);this.cardIndex=0;this.revealed=false;this.syncCardRoute()}
+ reviewLearned(){this.learnedReviewMode=true;this.deck=createFlashcardDeck(this.vocab,this.cardUnit,this.learned,Math.random,true);this.cardIndex=0;this.revealed=false;this.syncCardRoute()}
 
  startTest(test:any=null,unit:number|null=null){this.selectedTest=test;this.quizUnit=unit;this.qIndex=0;this.answers={};this.resultShown=false;this.view='quiz';this.route(test?'tests/general/'+test.id:unit===null?'tests':'tests/unit/'+unit)}
  chooseAnswer(i:number){this.answers[this.qIndex]=i}
- nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults.unshift({id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
+ nextQuestion(){if(this.answers[this.qIndex]===undefined){this.snack.open('Избери отговор, за да продължиш.','OK',{duration:2000});return}if(this.qIndex<this.questions.length-1)this.qIndex++;else{this.resultShown=true;const title=this.selectedTest?.title||(this.quizUnit===null?'Общ тест A1':'Unidad '+this.quizUnit);this.quizResults=prependQuizResult(this.quizResults,{id:Date.now().toString(),title,score:this.score,total:this.questions.length,date:new Date().toISOString()});this.save();}}
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
- resetProgress(){if(confirm('Сигурен ли си, че искаш да изтриеш напредъка в този браузър?')){this.completed=[];this.learned=[];this.quizResults=[];this.save();this.snack.open('Локалният напредък е нулиран','OK',{duration:2000})}}
+ openManifestTest(test:{path:string}){this.activeLearningTestPath=test.path;this.view='new-test';this.mobileOpen=false;this.route('new-test');}
+ onLearningTestCompleted(result:{testId:string;level:string;unitId?:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults=prependLearningTestResult(this.learningTestResults,{...result,id:result.testId+':'+Date.now()});this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
+ resetProgress(){if(confirm('Сигурен ли си, че искаш да нулираш напредъка? Това ще изтрие локалните данни и ще синхронизира празен прогрес със свързания профил, ако има такъв.')){const empty=emptyProgress();this.completed=empty.completed;this.learned=empty.learned;this.quizResults=empty.quizResults;this.learningTestResults=empty.learningTestResults;this.save();this.snack.open('Напредъкът е нулиран','OK',{duration:2000})}}
 }
