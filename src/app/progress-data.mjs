@@ -31,6 +31,7 @@ export function mergeProgress(cloud, local) {
       .sort((a, b) => a - b),
     learned: [...new Set([...asArray(remote.learned), ...asArray(current.learned)])],
     quizResults: mergeResults(remote.quizResults, current.quizResults),
-    learningTestResults: mergeResults(remote.learningTestResults, current.learningTestResults)
+    learningTestResults: mergeResults(remote.learningTestResults, current.learningTestResults),
+    completedUnits: [...new Set([...asArray(remote.completedUnits), ...asArray(current.completedUnits)].filter(value => typeof value === 'string'))].sort()
   };
 }
