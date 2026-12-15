@@ -12,8 +12,9 @@ import { LearningContentService } from './learning-content.service';
 })
 export class LearningLibraryComponent implements OnInit {
   @Output() openTest = new EventEmitter<ContentTestEntry>();
+  @Output() levelSelected = new EventEmitter<string>();
   manifest: LearningContentManifest | null = null;
-  selectedLevel: LearningLevel = 'A1';
+  selectedLevel: LearningLevel | null = null;
   selectedTopic: GrammarTopic | null = null;
   grammar: GrammarDocument | null = null;
   loading = true;
@@ -27,18 +28,19 @@ export class LearningLibraryComponent implements OnInit {
   private async load(): Promise<void> {
     try {
       this.manifest = await this.content.loadManifest();
-      const level = this.activeLevel;
-      if (level?.grammar.length) await this.selectGrammar(level.grammar[0]);
+
     } catch (error) {
       this.error = error instanceof Error ? error.message : 'Учебното съдържание не можа да бъде заредено.';
     } finally { this.loading = false; }
   }
 
   get levels(): LearningLevelEntry[] { return this.manifest?.levels || []; }
-  get activeLevel(): LearningLevelEntry | undefined { return this.levels.find(level => level.id === this.selectedLevel); }
+  get activeLevel(): LearningLevelEntry | undefined { return this.selectedLevel ? this.levels.find(level => level.id === this.selectedLevel) : undefined; }
 
   async selectLevel(level: LearningLevelEntry): Promise<void> {
+    if (level.status !== 'available') return;
     this.selectedLevel = level.id;
+    this.levelSelected.emit(level.id);
     this.selectedTopic = null;
     this.grammar = null;
     this.error = '';
