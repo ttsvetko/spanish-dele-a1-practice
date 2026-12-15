@@ -7,7 +7,7 @@
 
 ```text
 assets/content/
-  grammar/<LEVEL>/*.md
+  lessons/<LEVEL>/*.md
   tests/<LEVEL>/*.md
   levels/<LEVEL>.json
   catalog.generated.json
@@ -19,7 +19,7 @@ Optional level metadata is stored at `assets/content/levels/<LEVEL>.json` and ma
 
 ## Grammar Markdown
 
-Every grammar file starts with a JSON front matter block, followed by Markdown:
+Every lesson file starts with a JSON front matter block, followed by Markdown:
 
 ```md
 ---
@@ -48,7 +48,7 @@ Optional fields:
 
 The body must contain an H1. The build renderer supports H1–H4, paragraphs, hyphen unordered lists, Markdown tables, bold, italic and inline code. HTML is escaped rather than executed. Do not rely on images, links, embedded HTML or other unsupported Markdown features.
 
-Several grammar files may share a `unitId`. Unit records are derived from the grammar files in that level.
+Several lesson files may share a `unitId`. Unit records are derived from the lesson files in that level.
 
 ## Test Markdown
 
@@ -78,7 +78,7 @@ Required fields:
 - `questions`: non-empty array.
 
 Optional fields:
-- `unitId`: references a unit derived from grammar files in the same level. Omit for level-wide tests.
+- `unitId`: references a unit derived from lesson files in the same level. Omit for level-wide tests.
 - `order`: non-negative integer.
 - `description`: short display description.
 
