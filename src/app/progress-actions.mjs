@@ -4,14 +4,18 @@ export function toggleCompletedUnit(completed, unitIndex) {
     : [...completed, unitIndex];
 }
 
-export function migrateLegacyUnitProgress(completedIndices, units) {
+export function unitProgressKey(levelId, unitId) {
+  return `${levelId}/${unitId}`;
+}
+
+export function migrateLegacyUnitProgress(completedIndices, units, levelId = 'A1') {
   const completed = new Set(Array.isArray(completedIndices) ? completedIndices : []);
   return (Array.isArray(units) ? units : [])
     .filter(unit => {
       const match = /^unidad-(\d+)$/.exec(String(unit?.id || ''));
       return match && completed.has(Number(match[1]));
     })
-    .map(unit => unit.id);
+    .map(unit => unitProgressKey(levelId, unit.id));
 }
 
 export function addLearnedWord(learned, word) {
