@@ -38,6 +38,10 @@ test('builds clean URLs for nested routes and query strings', () => {
     '/spanish-dele-a1-practice/dictionary?q=hola%20mundo'
   );
   assert.equal(
+    buildAppLocation('/spanish-dele-a1-practice/', 'word/estar:verb'),
+    '/spanish-dele-a1-practice/word/estar%3Averb'
+  );
+  assert.equal(
     buildAppLocation('/', 'progress'),
     '/progress'
   );
