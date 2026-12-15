@@ -95,7 +95,8 @@ function parseGrammar(markdown, file) {
   if (typeof meta.unitId !== 'string' || !CONTENT_ID.test(meta.unitId)) fail(file, 'липсва валидно unitId.');
   const order = validateOrder(meta.order, file);
   if (!/^#\s+.+/m.test(markdown.slice(match[0].length))) fail(file, 'липсва H1 заглавие в Markdown тялото.');
-  const body = markdown.slice(match[0].length).trim();\n  return { id: meta.id, title: meta.title.trim(), unitId: meta.unitId, ...(order === undefined ? {} : { order }), ...(meta.description ? { description: meta.description } : {}), html: renderMarkdown(body), path: file };
+  const body = markdown.slice(match[0].length).trim();
+  return { id: meta.id, title: meta.title.trim(), unitId: meta.unitId, ...(order === undefined ? {} : { order }), ...(meta.description ? { description: meta.description } : {}), html: renderMarkdown(body), path: file };
 }
 
 function parseTest(markdown, levelId, file) {
