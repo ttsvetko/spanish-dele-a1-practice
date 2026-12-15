@@ -187,8 +187,8 @@ export async function generateContentCatalog(projectRoot = DEFAULT_ROOT) {
   await mkdir(dirname(output), { recursive: true });
   await mkdir(dirname(moduleOutput), { recursive: true });
   await writeFile(output, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
-  const moduleSource = "import type { LearningContentCatalog } from './learning-content.models';\\n\\n" +
-    'export const GENERATED_LEARNING_CONTENT_CATALOG = ' + JSON.stringify(catalog) + ' as unknown as LearningContentCatalog;\\n';
+  const moduleSource = "import type { LearningContentCatalog } from './learning-content.models';\n\n" +
+    'export const GENERATED_LEARNING_CONTENT_CATALOG = ' + JSON.stringify(catalog) + ' as unknown as LearningContentCatalog;\n';
   await writeFile(moduleOutput, moduleSource, 'utf8');
   return { output, moduleOutput, catalog };
 }
