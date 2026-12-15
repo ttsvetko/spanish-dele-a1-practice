@@ -10,7 +10,7 @@ export function createFlashcardDeck(vocab = [], unit = null, learned = [], rando
 export function restoreFlashcardDeck(vocab = [], unit = null, learned = [], targetId = null, random = Math.random, includeLearned = false) {
   const deck = createFlashcardDeck(vocab, unit, learned, random, includeLearned);
   if (targetId !== null && targetId !== undefined) {
-    const target = vocab.find(word => String(word[3]) === String(targetId) && (unit === null || word[0] === unit));
+    const target = vocab.find(word => String(word[3]) === String(targetId) && (unit === null || word[0] === unit) && (!includeLearned || learned.includes(word[1])));
     if (target && !deck.some(word => String(word[3]) === String(targetId))) deck.unshift(target);
     const index = deck.findIndex(word => String(word[3]) === String(targetId));
     if (index >= 0) return { deck, index };
