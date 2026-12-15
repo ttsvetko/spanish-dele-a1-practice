@@ -9,6 +9,16 @@ test('merges local and cloud progress without losing entries', () => {
   );
   assert.deepEqual(merged.completed, [0, 1, 2]);
   assert.deepEqual(merged.learned, ['hola', 'gracias']);
+  assert.deepEqual(merged.completedUnits, []);
+});
+
+
+test('merges stable completed unit IDs from cloud and local progress', () => {
+  const merged = mergeProgress(
+    { completedUnits: ['unidad-1', 'unidad-2'] },
+    { completedUnits: ['unidad-2', 'unidad-3'] }
+  );
+  assert.deepEqual(merged.completedUnits, ['unidad-1', 'unidad-2', 'unidad-3']);
 });
 
 test('deduplicates identified results, keeps newest first and caps history at 100', () => {
