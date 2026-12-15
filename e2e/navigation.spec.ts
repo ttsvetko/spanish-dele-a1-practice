@@ -50,7 +50,7 @@ test('sidebar catalogue lists lessons, tests and available vocabulary by level',
   await expect(level.getByText('Уроци')).toBeVisible();
   await expect(level.getByText('Тестове')).toBeVisible();
   await expect(level.getByRole('button', { name: /Речник/ })).toBeVisible();
-  await expect(level.locator('.catalog-menu-link').filter({ hasText: 'Тест' }).first()).toBeVisible();
+  await expect(level.locator('.catalog-menu-section').nth(1).locator('.catalog-menu-link').first()).toBeVisible();
 });
 
 test('grammar topic survives direct URL reload through the Pages 404 fallback', async ({ page }) => {
