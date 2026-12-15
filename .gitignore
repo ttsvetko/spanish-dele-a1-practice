@@ -1,0 +1,48 @@
+# Dependencies
+/node_modules/
+/.pnp
+.pnp.*
+/bower_components/
+
+# Angular and build caches
+/.angular/
+/.cache/
+/.parcel-cache/
+/.sass-cache/
+/tmp/
+/temp/
+/dist/
+/out-tsc/
+/coverage/
+/build/
+
+# Test and browser artifacts
+/playwright-report/
+/test-results/
+/blob-report/
+/playwright/.cache/
+/.nyc_output/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# TypeScript build metadata
+*.tsbuildinfo
