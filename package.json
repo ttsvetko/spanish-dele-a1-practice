@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "start": "ng serve",
-    "build": "ng build",
+    "build": "npm run content:generate && ng build",
     "watch": "ng build --watch --configuration development",
     "validate:content": "node scripts/validate-learning-content.mjs",
-    "test:regression": "node --test scripts/tests/*.test.mjs"
+    "test:regression": "node --test scripts/tests/*.test.mjs",
+    "content:generate": "node scripts/content-discovery.mjs"
   },
   "dependencies": {
     "@angular/animations": "22.3.3",
