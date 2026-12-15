@@ -47,7 +47,7 @@ test('all legacy general A1 tests retain their IDs and valid ten-question sets',
  const data = await loadLegacyPracticeData();
  assert.ok(Array.isArray(data.GENERAL_TESTS));
  assert.equal(data.GENERAL_TESTS.length, 6);
- assert.deepEqual(data.GENERAL_TESTS.map(item=>item.id), ['easy','medium','hot','easy2','medium2','hot2']);
+ assert.deepEqual(Array.from(data.GENERAL_TESTS, item=>item.id), ['easy','medium','hot','easy2','medium2','hot2']);
  for (const testData of data.GENERAL_TESTS) {
   assert.ok(Array.isArray(testData.questions), testData.id+' questions');
   assert.equal(testData.questions.length, 10, testData.id+' question count');
