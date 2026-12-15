@@ -1,6 +1,6 @@
 export function parseCsv(text) {
   const rows: string[][] = [];
-  let row: string[] = [], cell = '', quoted = false;
+  let row = [], cell = '', quoted = false;
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
     if (quoted) {
