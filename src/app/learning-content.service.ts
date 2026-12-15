@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
 import { GrammarDocument, LearningContentCatalog, LearningTest } from './learning-content.models';
+import { GENERATED_LEARNING_CONTENT_CATALOG } from './generated-learning-content';
 
 const TESTS_ROOT = 'assets/content/tests/';
 const GRAMMAR_ROOT = 'assets/content/lessons/';
@@ -16,9 +17,7 @@ function requireString(value: unknown, field: string): string {
 @Injectable({ providedIn: 'root' })
 export class LearningContentService {
   async loadCatalog(): Promise<LearningContentCatalog> {
-    const response = await fetch(new URL('assets/content/catalog.generated.json', document.baseURI));
-    if (!response.ok) throw new Error('Генерираният учебен каталог не можа да бъде зареден (' + response.status + ').');
-    const raw: unknown = await response.json();
+    const raw: unknown = GENERATED_LEARNING_CONTENT_CATALOG;
     if (!isRecord(raw) || raw['schemaVersion'] !== 1 || !Array.isArray(raw['levels'])) {
       throw new Error('Генерираният учебен каталог е с невалидна структура.');
     }
