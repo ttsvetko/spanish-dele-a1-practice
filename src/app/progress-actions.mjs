@@ -51,3 +51,15 @@ export function emptyProgress() {
     completedUnits: []
   };
 }
+
+export function migrateA1Progress(progress, units) {
+  const current = progress ?? {};
+  const completedUnits = [
+    ...migrateCompletedUnitKeys(current.completedUnits, units, 'A1'),
+    ...migrateLegacyUnitProgress(current.completed, units, 'A1')
+  ];
+  return {
+    ...current,
+    completedUnits: [...new Set(completedUnits)].sort()
+  };
+}
