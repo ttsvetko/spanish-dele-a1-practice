@@ -171,7 +171,7 @@ export class LearningContentService {
   }
 
   async loadGrammar(path: string): Promise<GrammarDocument> {
-    if (!path.startsWith('assets/content/grammar/') || !/^assets\/content\/grammar\/(A1|A2|B1|B2)\/[a-zA-Z0-9._-]+\.md$/.test(path) || path.includes('..')) {
+    if (!path.startsWith(GRAMMAR_ROOT) || !/^assets\/content\/grammar\/[A-Z][A-Z0-9-]*\/[a-z0-9][a-z0-9.-]*\.md$/.test(path) || path.includes('..')) {
       throw new Error('Невалиден път към граматичен материал.');
     }
     const response = await fetch(new URL(path, document.baseURI));
@@ -183,7 +183,7 @@ export class LearningContentService {
 
   /** Loads a Markdown test containing exactly one fenced JSON block. */
   async loadTest(path: string): Promise<LearningTest> {
-    if (!path.startsWith(TESTS_ROOT) || !/^assets\\/content\\/tests\\/[A-Z][A-Z0-9-]*\\/[a-z0-9][a-z0-9.-]*\\.md$/.test(path) || path.includes('..')) {
+    if (!path.startsWith(TESTS_ROOT) || !/^assets\/content\/tests\/[A-Z][A-Z0-9-]*\/[a-z0-9][a-z0-9.-]*\.md$/.test(path) || path.includes('..')) {
       throw new Error('Невалиден път към тестово съдържание.');
     }
     const response = await fetch(new URL(path, document.baseURI));
