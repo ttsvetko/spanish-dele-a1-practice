@@ -90,7 +90,7 @@ export class ProgressSyncService {
     return snapshot.exists() ? snapshot.data() : null;
   }
 
-  async saveProgress(progress: { completed: number[]; learned: string[]; quizResults: any[]; learningTestResults?: any[] }): Promise<void> {
+  async saveProgress(progress: { completed: number[]; completedUnits?: string[]; learned: string[]; quizResults: any[]; learningTestResults?: any[] }): Promise<void> {
     // Capture the destination account and an immutable snapshot now. A queued
     // write must never follow a later account switch and land in another user.
     const user = this.currentUser;
@@ -99,6 +99,7 @@ export class ProgressSyncService {
 
     const snapshot = {
       completed: [...progress.completed],
+      completedUnits: [...(progress.completedUnits || [])],
       learned: [...progress.learned],
       quizResults: progress.quizResults.map(result => ({ ...result })),
       learningTestResults: (progress.learningTestResults || []).map(result => ({ ...result }))
