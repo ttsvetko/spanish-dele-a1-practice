@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeBasePath, parseAppLocation, buildAppLocation, migrateLegacyHash } from '../../src/app/app-routing.mjs';
+import { normalizeBasePath, parseAppLocation, buildAppLocation, migrateLegacyHash, parseLegacyUnitIndex } from '../../src/app/app-routing.mjs';
 import { readFile } from 'node:fs/promises';
 
 test('normalizes GitHub Pages base paths', () => {
@@ -121,4 +121,14 @@ test('progress summary uses level-scoped unit counts instead of fixed legacy A1 
   const progress = template.slice(template.indexOf("@if(view==='progress')"));
   assert.ok(progress.includes('{{progressUnitCompleted}} / {{progressUnitTotal}}'));
   assert.ok(progress.includes('РЕЧНИК · ОБЩО'));
+});
+
+test('validates legacy A1 unit deep-link indexes', () => {
+  assert.equal(parseLegacyUnitIndex('0', 9), 0);
+  assert.equal(parseLegacyUnitIndex('8', 9), 8);
+  assert.equal(parseLegacyUnitIndex('9', 9), null);
+  assert.equal(parseLegacyUnitIndex('-1', 9), null);
+  assert.equal(parseLegacyUnitIndex('1.5', 9), null);
+  assert.equal(parseLegacyUnitIndex('unit-1', 9), null);
+  assert.equal(parseLegacyUnitIndex('', 9), null);
 });
