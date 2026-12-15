@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeBasePath, parseAppLocation, buildAppLocation, migrateLegacyHash, parseLegacyUnitIndex } from '../../src/app/app-routing.mjs';
+import { normalizeBasePath, parseAppLocation, buildAppLocation, migrateLegacyHash, parseLegacyUnitIndex } from '../../src/app/app-routing.ts';
 import { readFile } from 'node:fs/promises';
 
 test('normalizes GitHub Pages base paths', () => {
