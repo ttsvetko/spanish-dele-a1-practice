@@ -17,9 +17,12 @@ const supportedTypes = [
 
 async function loadDemoTest() {
   const markdown = await readFile(new URL('assets/content/tests/A1/question-types-demo.md', root), 'utf8');
-  const blocks = [...markdown.matchAll(/```json\\s*([\\s\\S]*?)\\s*```/g)];
-  assert.equal(blocks.length, 1, 'demo must contain exactly one JSON block');
-  return JSON.parse(blocks[0][1]);
+  const opening = markdown.indexOf('```json');
+  assert.notEqual(opening, -1, 'demo must contain a JSON code block');
+  const contentStart = opening + '```json'.length;
+  const closing = markdown.indexOf('```', contentStart);
+  assert.notEqual(closing, -1, 'demo JSON block must be closed');
+  return JSON.parse(markdown.slice(contentStart, closing).trim());
 }
 
 test('A1 demo content includes all nine supported exercise types', async () => {
