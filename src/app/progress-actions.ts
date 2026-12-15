@@ -41,7 +41,7 @@ export function migrateLegacyUnitProgress(
   const completed = new Set(Array.isArray(completedIndices) ? completedIndices : []);
   return (Array.isArray(units) ? units : [])
     .filter(unit => {
-      const match = /^unidad-(\\d+)$/.exec(String(unit?.id || ''));
+      const match = /^unidad-(\d+)$/.exec(String(unit?.id || ''));
       return match && completed.has(Number(match[1]));
     })
     .map(unit => unitProgressKey(levelId, unit.id));
