@@ -90,7 +90,7 @@ Explicación breve y adecuada al nivel.
 ### Изход
 
 Върни:
-1. Предложен път: `assets/content/grammar/[LEVEL]/[slug].md`.
+1. Предложен път: `assets/content/lessons/[LEVEL]/[slug].md`.
 2. Пълното съдържание на файла в един Markdown code block.
 3. Кратък списък на използваните източници и евентуални неясноти/твърдения, които изискват проверка.
 
