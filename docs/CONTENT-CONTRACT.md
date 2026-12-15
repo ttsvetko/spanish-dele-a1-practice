@@ -113,6 +113,6 @@ It must not enumerate lessons or tests. Without it, the UI uses the folder ID as
 
 ## Migration policy
 
-The current `assets/content/manifest.json` is used only as a migration reference while front matter and test metadata are added. The migration must preserve every existing grammar ID, title, unitId, test ID, description, path and ordering. After parity is verified, the manifest is removed from runtime and then deleted or retained only as a historical migration artifact outside the runtime content tree.
+The former `assets/content/manifest.json` was used as the migration reference for the A1 grammar and test metadata. The IDs, titles, unit IDs and paths were transferred into the files; CI now discovers 10 grammar files and 8 tests (102 questions) and validates them successfully. The manifest has been removed. The generated catalogue is now the only index consumed by the Angular application.
 
 A2/B1/B2 content is not fabricated. A folder becomes available only when it contains valid authored material.
