@@ -22,6 +22,7 @@ export function emptyProgress() {
     completed: [],
     learned: [],
     quizResults: [],
-    learningTestResults: []
+    learningTestResults: [],
+    completedUnits: []
   };
 }
