@@ -2,26 +2,10 @@ import { bootstrapApplication } from '@angular/platform-browser';
 import { provideAnimations } from '@angular/platform-browser/animations';
 import { provideRouter } from '@angular/router';
 import { AppComponent } from './app/app.component';
+import { parseCsv } from './app/csv-parser';
 
 declare global { interface Window { VOCAB: any[]; VERBS: any[]; VERB_CONJUGATIONS: any[]; } }
 
-function parseCsv(text: string): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [], cell = '', quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (quoted) {
-      if (ch === '"' && text[i + 1] === '"') { cell += '"'; i++; }
-      else if (ch === '"') quoted = false;
-      else cell += ch;
-    } else if (ch === '"' && cell.length === 0) quoted = true;
-    else if (ch === ',') { row.push(cell); cell = ''; }
-    else if (ch === '\n') { row.push(cell.replace(/\r$/, '')); if (row.some(v => v.length)) rows.push(row); row = []; cell = ''; }
-    else cell += ch;
-  }
-  if (cell.length || row.length) { row.push(cell); rows.push(row); }
-  return rows;
-}
 
 async function loadVocabulary(): Promise<void> {
   const response = await fetch('assets/data/vocabulary.csv');

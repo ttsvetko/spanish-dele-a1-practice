@@ -1,0 +1,32 @@
+<section class="library-shell">
+  <header class="library-header">
+    <p class="eyebrow">PLAN DE ESTUDIOS · CEFR</p>
+    <h1>Налични учебни нива</h1>
+    <p>Отвори директно урок или тест от менюто. Тук можеш да разгледаш съдържанието по нива.</p>
+  </header>
+  @if (loading) { <p class="state">Зареждам учебния каталог…</p> }
+  @else if (error && !catalog) { <div class="state error" role="alert">{{ error }}</div> }
+  @else {
+    <nav class="level-grid" aria-label="Избор на езиково ниво">
+      @for (level of levels; track level.id) {
+        <button type="button" class="level-card" [class.selected]="selectedLevel === level.id" (click)="selectLevel(level)">
+          <span class="level-code">{{ level.id }}</span>
+          <strong>{{ level.title }}</strong>
+          <small>{{ level.subtitle }}</small>
+          <span class="level-status">Налично</span>
+        </button>
+      }
+    </nav>
+    @if (activeLevel; as level) {
+      <section class="level-overview">
+        <div><p class="eyebrow">{{ level.id }} · CONTENIDO</p><h2>{{ level.title }}</h2><p>{{ level.subtitle }}</p></div>
+        <div class="level-stats"><span>{{ level.units.length }} урока</span><span>{{ level.grammar.length }} граматични теми</span><span>{{ level.tests.length }} теста</span></div>
+      </section>
+      <article class="grammar-panel">
+        @if (error) { <p class="state error" role="alert">{{ error }}</p> }
+        @else if (grammarHtml) { <div class="markdown-content" [innerHTML]="grammarHtml"></div> }
+        @else { <p class="empty">Избери урок от менюто „Каталог“.</p> }
+      </article>
+    }
+  }
+</section>

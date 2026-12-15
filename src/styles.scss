@@ -1629,3 +1629,16 @@ footer {
   .vocab-grid { grid-template-columns: 1fr; }
   .vocab-panel .vocab-item { min-height: 108px; }
 }
+
+
+/* Dynamic CEFR catalogue in the main navigation */
+.catalog-menu { padding: 0 8px 12px; }
+.catalog-level { margin: 5px 0; border-radius: 10px !important; box-shadow: none !important; background: var(--mat-sys-surface-container-low, #f7f8f8) !important; }
+.catalog-level .mat-expansion-panel-header { min-height: 42px; padding: 0 10px; }
+.catalog-level .mat-expansion-panel-body { padding: 0 10px 12px; }
+.catalog-level-code { display: inline-flex; min-width: 32px; font-weight: 800; color: var(--mat-sys-primary); }
+.catalog-menu-section { padding-top: 10px; }
+.catalog-menu-heading { padding: 0 4px 5px; font-size: .68rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--mat-sys-on-surface-variant, #667085); }
+.catalog-menu-link { display: block; width: 100%; padding: 7px 8px; border: 0; border-radius: 7px; background: transparent; color: inherit; text-align: left; font: inherit; font-size: .8rem; line-height: 1.35; cursor: pointer; }
+.catalog-menu-link:hover, .catalog-menu-link.active { background: var(--mat-sys-primary-container, #e8f2ef); color: var(--mat-sys-on-surface, #202124); }
+.catalog-menu-empty { display: block; padding: 5px 8px; color: var(--mat-sys-on-surface-variant, #667085); font-size: .75rem; }
