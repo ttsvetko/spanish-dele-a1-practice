@@ -51,9 +51,12 @@ export class AppComponent implements OnInit {
   if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}
   else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
-    this.cardUnit=p[1]&&p[1]!=='all'?Number(p[1]):null;
+    this.learnedReviewMode=p[1]==='learned';
+    const unitSegment=this.learnedReviewMode?p[2]:p[1];
+    this.cardUnit=unitSegment&&unitSegment!=='all'?Number(unitSegment):null;
     this.view='cards';
-    const restored=restoreFlashcardDeck(this.vocab,this.cardUnit,this.learned,p[2]??null);
+    const targetSegment=this.learnedReviewMode?p[3]:p[2];
+    const restored=restoreFlashcardDeck(this.vocab,this.cardUnit,this.learned,targetSegment??null,Math.random,this.learnedReviewMode);
     this.deck=restored.deck;this.cardIndex=restored.index;this.revealed=false;
   }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={};this.resultShown=false}else{this.view='home'}
  }
@@ -131,7 +134,8 @@ studySelectedWord(){
 }
 private syncCardRoute(){
   const id=this.card?.[3];const unit=this.cardUnit===null?'all':String(this.cardUnit);
-  this.route(id?'flashcards/'+unit+'/'+id:'flashcards/'+unit);
+  const prefix=this.learnedReviewMode?'flashcards/learned/':'flashcards/';
+  this.route(id?prefix+unit+'/'+id:prefix+unit);
 }
 jumpToLetter(letter:string){
   this.activeLetter=letter;
