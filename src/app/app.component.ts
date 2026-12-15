@@ -179,7 +179,10 @@ jumpToLetter(letter:string){
  previousQuestion(){this.qIndex=Math.max(0,this.qIndex-1)}
  restartTest(){this.qIndex=0;this.answers={};this.resultShown=false}
  onGrammarSelected(topicId:string){this.activeGrammarTopicId=topicId;this.route('grammar/'+topicId);}
- openManifestTest(test:ContentTestEntry){this.activeLearningTest=test.content;this.view='new-test';this.mobileOpen=false;this.route('learning-test/'+test.id);}
+ openCatalogGrammar(levelId:string,topicId:string){this.selectedLevel=levelId;localStorage.setItem('selectedLearningLevel',levelId);this.activeGrammarTopicId=topicId;this.view='levels';this.mobileOpen=false;this.route('grammar/'+topicId);}
+ openCatalogTest(levelId:string,test:ContentTestEntry){this.selectedLevel=levelId;localStorage.setItem('selectedLearningLevel',levelId);this.openManifestTest(test);}
+ openCatalogDictionary(levelId:string){if(levelId!=='A1'||!this.vocab.length)return;this.selectedLevel=levelId;localStorage.setItem('selectedLearningLevel',levelId);this.dictionaryQuery='';this.view='dictionary';this.mobileOpen=false;this.route('dictionary');}
+ openManifestTest(test:ContentTestEntry){const level=this.catalogLevels.find(item=>item.tests.some(entry=>entry.id===test.id));if(level){this.selectedLevel=level.id;localStorage.setItem('selectedLearningLevel',level.id);}this.activeLearningTest=test.content;this.view='new-test';this.mobileOpen=false;this.route('learning-test/'+test.id);}
  onLearningTestCompleted(result:{testId:string;level:string;unitId?:string;title:string;score:number;maxScore:number;percentage:number;date:string}){this.learningTestResults=prependLearningTestResult(this.learningTestResults,{...result,id:result.testId+':'+Date.now()});this.save();this.snack.open('Резултатът от теста е запазен','OK',{duration:2200});}
  resetProgress(){if(confirm('Сигурен ли си, че искаш да нулираш напредъка? Това ще изтрие локалните данни и ще синхронизира празен прогрес със свързания профил, ако има такъв.')){const empty=emptyProgress();this.completed=empty.completed;this.completedUnits=empty.completedUnits;this.learned=empty.learned;this.quizResults=empty.quizResults;this.learningTestResults=empty.learningTestResults;this.save();this.snack.open('Напредъкът е нулиран','OK',{duration:2000})}}
 }
