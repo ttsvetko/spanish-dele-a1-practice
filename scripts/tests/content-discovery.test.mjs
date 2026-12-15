@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { discoverContent } from '../content-discovery.mjs';
+import { discoverContent, generateContentCatalog } from '../content-discovery.mjs';
 
 async function fixture() {
   const root = await mkdtemp(join(tmpdir(), 'spanish-content-'));
@@ -73,5 +73,18 @@ test('rejects a test whose level does not match its directory', async () => {
     const source = await text(path, 'utf8');
     await writeFile(path, source.replace('"level": "C1"', '"level": "A1"'));
     await assert.rejects(() => discoverContent(root), /test.level трябва да съвпада/);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test('generates both the JSON asset and the TypeScript module for bundling', async () => {
+  const root = await fixture();
+  try {
+    const { output, moduleOutput, catalog } = await generateContentCatalog(root);
+    const json = JSON.parse(await readFile(output, 'utf8'));
+    const moduleSource = await readFile(moduleOutput, 'utf8');
+    assert.deepEqual(json, catalog);
+    assert.match(moduleSource, /GENERATED_LEARNING_CONTENT_CATALOG/);
+    assert.match(moduleSource, /c1-first-lesson/);
+    assert.match(moduleSource, /c1-first-test/);
   } finally { await rm(root, { recursive: true, force: true }); }
 });
