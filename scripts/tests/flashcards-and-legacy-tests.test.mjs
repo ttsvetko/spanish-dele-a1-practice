@@ -30,6 +30,8 @@ test('learned-card review restores the complete learned deck after direct naviga
  const restored = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'adios', () => 0, true);
  assert.deepEqual(restored.deck.map(word=>word[3]), ['hola','adios']);
  assert.equal(restored.deck[restored.index][3], 'adios');
+ const invalidTarget = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'casa', () => 0, true);
+ assert.equal(invalidTarget.deck.some(word=>word[3]==='casa'), false);
 });
 
 test('flashcard URL cannot inject a word from another unit into the selected unit', () => {
