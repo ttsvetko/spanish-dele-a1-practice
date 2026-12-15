@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { parseCsv } from '../../src/app/csv-parser.mjs';
+import { parseCsv } from '../../src/app/csv-parser.ts';
 
 const root = new URL('../../', import.meta.url);
 
