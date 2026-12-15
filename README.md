@@ -67,9 +67,9 @@ The app is designed to work immediately as a local guest and optionally sync pro
 
 ### 2. Add the web configuration
 
-Copy the web app configuration into `src/app/firebase-config.ts`, replacing the empty values for `apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, and `appId`.
+The current branch already contains a Firebase web-app configuration in `src/app/firebase-config.ts`. If you intend to use a different Firebase project, replace all six values (`apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, and `appId`) with that project's web-app configuration.
 
-The Firebase web configuration is intended to be included in a browser app; it is not a server secret. Firestore Security Rules are essential and must be deployed before enabling cloud sync.
+The Firebase web configuration is intended to be included in a browser app; it is not a server secret. The app considers Firebase configured when all six values are non-empty. Firestore Security Rules are essential: publish the rules below in the matching Firebase project before relying on cloud sync. Until then, local browser progress remains available, but cloud operations may fail.
 
 ### 3. Apply Firestore rules
 
