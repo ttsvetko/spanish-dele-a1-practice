@@ -6,5 +6,6 @@ export interface LearningProgress {
   learned: string[];
   quizResults: any[];
   learningTestResults: any[];
+  completedUnits: string[];
 }
 export declare function mergeProgress(cloud: Partial<LearningProgress> | null | undefined, local: Partial<LearningProgress>): LearningProgress;
