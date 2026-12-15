@@ -2,7 +2,7 @@ import { bootstrapApplication } from '@angular/platform-browser';
 import { provideAnimations } from '@angular/platform-browser/animations';
 import { provideRouter } from '@angular/router';
 import { AppComponent } from './app/app.component';
-import { parseCsv } from './app/csv-parser.mjs';
+import { parseCsv } from './app/csv-parser';
 
 declare global { interface Window { VOCAB: any[]; VERBS: any[]; VERB_CONJUGATIONS: any[]; } }
 
