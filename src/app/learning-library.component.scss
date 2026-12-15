@@ -16,17 +16,8 @@
 .level-overview h2 { margin: 4px 0; }
 .level-stats { display: flex; flex-wrap: wrap; gap: 8px; }
 .level-stats span { padding: 7px 10px; border-radius: 999px; background: var(--mat-sys-surface-container, #f1f3f4); font-size: .8rem; }
-.library-columns { display: grid; grid-template-columns: minmax(230px, .75fr) minmax(0, 1.8fr); gap: 20px; align-items: start; }
-.library-list, .grammar-panel, .coming-soon { border: 1px solid var(--mat-sys-outline-variant, #d6d9dc); border-radius: 16px; padding: 20px; background: var(--mat-sys-surface, #fff); }
-.library-list h3 { margin: 0 0 12px; font-size: 1rem; }
-.topic-link { display: flex; flex-direction: column; gap: 5px; width: 100%; padding: 12px; margin-bottom: 7px; text-align: left; border: 1px solid transparent; border-radius: 10px; background: transparent; color: inherit; cursor: pointer; }
-.topic-link.active { border-color: var(--mat-sys-primary, #356b62); background: var(--mat-sys-primary-container, #e8f2ef); }
-.topic-link small, .empty, .test-link p { color: var(--mat-sys-on-surface-variant, #667085); }
-.tests-heading { margin-top: 24px !important; }
-.test-link { padding: 12px 0; border-top: 1px solid var(--mat-sys-outline-variant, #d6d9dc); }
-.test-link p { font-size: .85rem; }
-.test-link button { border: 0; background: none; color: var(--mat-sys-primary, #356b62); font: inherit; font-weight: 700; cursor: pointer; padding: 5px 0; }
-.grammar-panel { min-height: 300px; }
+ .grammar-panel, .coming-soon { border: 1px solid var(--mat-sys-outline-variant, #d6d9dc); border-radius: 16px; padding: 20px; background: var(--mat-sys-surface, #fff); }
+ .grammar-panel { min-height: 300px; }
 .markdown-content { line-height: 1.75; overflow-wrap: anywhere; }
 .markdown-content h1 { font-size: 1.7rem; line-height: 1.25; }
 .markdown-content h2 { margin-top: 28px; font-size: 1.25rem; }
@@ -43,11 +34,10 @@
 .coming-soon { padding: 28px; }
 @media (max-width: 850px) {
   .level-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .library-columns { grid-template-columns: 1fr; }
   .level-overview { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 480px) {
   .level-card { padding: 13px; min-height: 145px; }
   .level-card.selected { padding: 12px; }
-  .library-list, .grammar-panel, .coming-soon { padding: 15px; }
+  .grammar-panel, .coming-soon { padding: 15px; }
 }
