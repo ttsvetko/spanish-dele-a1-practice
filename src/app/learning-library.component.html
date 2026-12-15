@@ -40,9 +40,9 @@
             } @else { <p class="empty">Все още няма публикувани тестове.</p> }
           </aside>
           <article class="grammar-panel">
-            @if (grammarLoading) { <p class="state">Зареждам граматиката…</p> }
+            
             @else if (error) { <p class="state error" role="alert">{{ error }}</p> }
-            @else if (grammar) { <div class="markdown-content" [innerHTML]="renderMarkdown(grammar.markdown)"></div> }
+            @else if (grammarHtml) { <div class="markdown-content" [innerHTML]="grammarHtml"></div> }
             @else { <p class="empty">Избери граматична тема от списъка.</p> }
           </article>
       </div>
