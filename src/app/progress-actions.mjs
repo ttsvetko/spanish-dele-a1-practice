@@ -8,6 +8,17 @@ export function unitProgressKey(levelId, unitId) {
   return `${levelId}/${unitId}`;
 }
 
+export function migrateCompletedUnitKeys(completedUnits, units, levelId = 'A1') {
+  const knownIds = new Set((Array.isArray(units) ? units : []).map(unit => String(unit?.id || '')));
+  return [...new Set((Array.isArray(completedUnits) ? completedUnits : [])
+    .filter(value => typeof value === 'string')
+    .map(value => {
+      if (value.includes('/')) return value;
+      if (knownIds.has(value)) return unitProgressKey(levelId, value);
+      return `legacy/${value}`;
+    }))].sort();
+}
+
 export function migrateLegacyUnitProgress(completedIndices, units, levelId = 'A1') {
   const completed = new Set(Array.isArray(completedIndices) ? completedIndices : []);
   return (Array.isArray(units) ? units : [])
