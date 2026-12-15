@@ -42,6 +42,7 @@ test('reset creates empty legacy and new progress collections', () => {
     completed: [],
     learned: [],
     quizResults: [],
-    learningTestResults: []
+    learningTestResults: [],
+    completedUnits: []
   });
 });
