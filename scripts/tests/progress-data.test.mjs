@@ -31,6 +31,17 @@ test('does not collapse legacy results that have no id', () => {
   assert.equal(merged.quizResults.length, 3);
 });
 
+test('ignores malformed cloud and local progress collections safely', () => {
+  const merged = mergeProgress(
+    { completed: '0,1', learned: null, quizResults: {}, learningTestResults: 'invalid' },
+    { completed: [2], learned: ['hola'], quizResults: [{ id: 'local', date: '2026-01-01' }], learningTestResults: null }
+  );
+  assert.deepEqual(merged.completed, [2]);
+  assert.deepEqual(merged.learned, ['hola']);
+  assert.deepEqual(merged.quizResults.map(item => item.id), ['local']);
+  assert.deepEqual(merged.learningTestResults, []);
+});
+
 test('serializes writes in invocation order', async () => {
   const queue = new SerializedWriteQueue();
   const events = [];
