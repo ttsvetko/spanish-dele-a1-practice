@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readProgress, writeProgress } from '../../src/app/progress-storage.mjs';
+import { readProgress, writeProgress } from '../../src/app/progress-storage.ts';
 
 function createStorage(initial = {}) {
   const values = new Map(Object.entries(initial));
