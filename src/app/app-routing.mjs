@@ -35,3 +35,9 @@ export function migrateLegacyHash(hash, search = '', basePath = '/') {
   const query = search || (hashQuery ? '?' + hashQuery : '');
   return buildAppLocation(basePath, routePath, query);
 }
+
+export function parseLegacyUnitIndex(segment, unitCount) {
+  if (!/^\d+$/.test(String(segment ?? ''))) return null;
+  const index = Number(segment);
+  return Number.isSafeInteger(index) && index >= 0 && index < unitCount ? index : null;
+}
