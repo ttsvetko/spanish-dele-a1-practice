@@ -1,3 +1,12 @@
+---
+{
+  "id": "a1-unidad-6",
+  "title": "Día a día",
+  "unitId": "unidad-6",
+  "order": 80
+}
+---
+
 # Día a día · Unidad 6
 
 _Ежедневие, навици и ритъм на деня_
