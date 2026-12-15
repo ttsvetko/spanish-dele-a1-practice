@@ -122,7 +122,7 @@ function sortEntries(entries) {
 
 export async function discoverContent(projectRoot = DEFAULT_ROOT) {
   const root = resolve(projectRoot);
-  const [grammarFiles, testFiles] = await Promise.all([listLevelFiles(root, 'grammar'), listLevelFiles(root, 'tests')]);
+  const [grammarFiles, testFiles] = await Promise.all([listLevelFiles(root, 'lessons'), listLevelFiles(root, 'tests')]);
   const levelIds = [...new Set([...grammarFiles, ...testFiles].map(file => file.levelId))].sort();
   const globalIds = new Map();
   const levels = [];
