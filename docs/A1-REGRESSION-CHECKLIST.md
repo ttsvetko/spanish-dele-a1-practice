@@ -26,6 +26,7 @@ npm run build
 - [x] Existing route parsing, legacy hash migration, and route building are covered.
 - [x] Vocabulary parsing and level metadata are covered.
 - [x] Cloud/local progress merge retains both sides and deduplicates identified results.
+- [x] The production A1 migration function is exercised after a real cloud/local merge in regression tests, including idempotency.
 - [x] Cloud write queue preserves invocation order and recovers after a failed write.
 - [x] Firebase auth/persistence fallback behavior has regression coverage.
 - [x] A1 demo covers all nine exercise types; the player has a grading branch and a rendered template branch for each type.
