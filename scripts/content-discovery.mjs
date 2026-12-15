@@ -43,6 +43,46 @@ async function listLevelFiles(root, category) {
   return result;
 }
 
+
+function escapeHtml(value) {
+  return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function renderMarkdown(markdown) {
+  const inline = value => escapeHtml(value)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  const lines = markdown.split(/\r?\n/);
+  const html = [];
+  let paragraph = [];
+  let listOpen = false;
+  const flushParagraph = () => { if (paragraph.length) { html.push('<p>' + inline(paragraph.join(' ')) + '</p>'); paragraph = []; } };
+  const closeList = () => { if (listOpen) { html.push('</ul>'); listOpen = false; } };
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    if (!line) { flushParagraph(); closeList(); continue; }
+    if (/^\|.*\|$/.test(line)) {
+      flushParagraph(); closeList();
+      const rows = [];
+      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) {
+        const cells = lines[i].trim().slice(1, -1).split('|').map(cell => cell.trim());
+        if (!cells.every(cell => /^:?-{3,}:?$/.test(cell))) rows.push(cells);
+        i++;
+      }
+      i--;
+      if (rows.length) html.push('<div class="markdown-table-wrap"><table><thead><tr>' + rows[0].map(cell => '<th>' + inline(cell) + '</th>').join('') + '</tr></thead><tbody>' + rows.slice(1).map(row => '<tr>' + row.map(cell => '<td>' + inline(cell) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>');
+      continue;
+    }
+    const heading = line.match(/^(#{1,4})\s+(.+)$/);
+    if (heading) { flushParagraph(); closeList(); const level = heading[1].length; html.push('<h' + level + '>' + inline(heading[2]) + '</h' + level + '>'); continue; }
+    if (/^-\s+/.test(line)) { flushParagraph(); if (!listOpen) { html.push('<ul>'); listOpen = true; } html.push('<li>' + inline(line.replace(/^-\s+/, '')) + '</li>'); continue; }
+    closeList(); paragraph.push(line);
+  }
+  flushParagraph(); closeList();
+  return html.join('');
+}
+
 function parseGrammar(markdown, file) {
   const match = markdown.match(/^---\s*\n([\s\S]*?)\n---\s*(?:\r?\n|$)/);
   if (!match) fail(file, 'липсва JSON front matter блок.');
@@ -55,7 +95,7 @@ function parseGrammar(markdown, file) {
   if (typeof meta.unitId !== 'string' || !CONTENT_ID.test(meta.unitId)) fail(file, 'липсва валидно unitId.');
   const order = validateOrder(meta.order, file);
   if (!/^#\s+.+/m.test(markdown.slice(match[0].length))) fail(file, 'липсва H1 заглавие в Markdown тялото.');
-  return { id: meta.id, title: meta.title.trim(), unitId: meta.unitId, ...(order === undefined ? {} : { order }), ...(meta.description ? { description: meta.description } : {}), path: file };
+  const body = markdown.slice(match[0].length).trim();\n  return { id: meta.id, title: meta.title.trim(), unitId: meta.unitId, ...(order === undefined ? {} : { order }), ...(meta.description ? { description: meta.description } : {}), html: renderMarkdown(body), path: file };
 }
 
 function parseTest(markdown, levelId, file) {
@@ -72,7 +112,7 @@ function parseTest(markdown, levelId, file) {
   if (!Array.isArray(test.questions) || test.questions.length === 0) fail(file, 'questions трябва да е непразен масив.');
   if (test.unitId !== undefined && (typeof test.unitId !== 'string' || !CONTENT_ID.test(test.unitId))) fail(file, 'unitId е невалиден.');
   const order = validateOrder(test.order, file);
-  return { id: test.id, title: test.title.trim(), ...(test.description ? { description: test.description } : {}), ...(test.unitId ? { unitId: test.unitId } : {}), ...(order === undefined ? {} : { order }), path: file };
+  return { id: test.id, title: test.title.trim(), ...(test.description ? { description: test.description } : {}), ...(test.unitId ? { unitId: test.unitId } : {}), ...(order === undefined ? {} : { order }), content: test, path: file };
 }
 
 function sortEntries(entries) {
