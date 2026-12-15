@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { LearningContentService } from './learning-content.service';
 import { LearningQuestion, LearningTest } from './learning-content.models';
@@ -23,7 +23,7 @@ export class LearningTestPlayerComponent implements OnInit {
   score = 0;
   maxScore = 0;
 
-  constructor(private content: LearningContentService) {}
+  constructor(private content: LearningContentService, private changeDetector: ChangeDetectorRef) {}
 
   ngOnInit(): void { void this.loadTest(); }
 
@@ -33,7 +33,10 @@ export class LearningTestPlayerComponent implements OnInit {
       this.initializeAnswers();
     }
     catch (error) { this.error = error instanceof Error ? error.message : 'Тестът не можа да бъде зареден.'; }
-    finally { this.loading = false; }
+    finally {
+      this.loading = false;
+      this.changeDetector.markForCheck();
+    }
   }
 
   getQuestion(id: string): LearningQuestion | undefined {
@@ -50,7 +53,7 @@ export class LearningTestPlayerComponent implements OnInit {
     this.answers[questionId] = { ...(this.answers[questionId] || {}), [blankId]: value };
   }
 
-  fillPrompt(text: string): string { return text.replace(/\{\{[^}]+\}\}/g, '_____'); }
+  fillPrompt(text: string): string { return text.replace(/\\{\\{[^}]+\\}\\}/g, '_____'); }
 
   toggleHint(questionId: string): void { this.visibleHints[questionId] = !this.visibleHints[questionId]; }
 
@@ -131,9 +134,9 @@ export class LearningTestPlayerComponent implements OnInit {
         const normalize = (value: string) => {
           let result = value;
           if (!question.normalization?.caseSensitive) result = result.toLocaleLowerCase('es');
-          if (question.normalization?.accentSensitive === false) result = result.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+          if (question.normalization?.accentSensitive === false) result = result.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
           if (question.normalization?.trimWhitespace !== false) result = result.trim();
-          if (question.normalization?.ignoreRepeatedWhitespace) result = result.replace(/\s+/g, ' ');
+          if (question.normalization?.ignoreRepeatedWhitespace) result = result.replace(/\\s+/g, ' ');
           if (question.normalization?.ignoreFinalPunctuation) result = result.replace(/[.!?¿¡]+$/, '');
           return result;
         };
