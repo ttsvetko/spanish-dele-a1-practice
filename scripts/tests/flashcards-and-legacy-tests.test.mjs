@@ -68,3 +68,10 @@ test('legacy quiz navigation and result rendering hooks remain wired', async () 
  assert.match(template, /Повтори теста/);
  assert.match(template, /Правилен отговор/);
 });
+test('browser back and forward re-apply the route and clear stale quiz results', async () => {
+  const source = await readFile(new URL('src/app/app.component.ts', root), 'utf8');
+  assert.match(source, /addEventListener\('popstate',[\s\S]*applyLocation\(\)/);
+  assert.match(source, /addEventListener\('pageshow',[\s\S]*applyLocation\(\)/);
+  assert.match(source, /this\.answers=\{\};this\.resultShown=false/);
+  assert.match(source, /restoreFlashcardDeck\(this\.vocab,this\.cardUnit,this\.learned,p\[2\]\?\?null\)/);
+});
