@@ -5,12 +5,24 @@ import {
   addLearnedWord,
   prependQuizResult,
   prependLearningTestResult,
-  emptyProgress
+  emptyProgress,
+  migrateLegacyUnitProgress
 } from '../../src/app/progress-actions.mjs';
 
 test('marks an A1 unit complete and toggles it back off', () => {
   assert.deepEqual(toggleCompletedUnit([0, 2], 1), [0, 2, 1]);
   assert.deepEqual(toggleCompletedUnit([0, 1, 2], 1), [0, 2]);
+});
+
+
+test('migrates legacy A1 numeric completion indexes to stable unit IDs', () => {
+  const units = [
+    { id: 'unidad-0', title: 'Introducción' },
+    { id: 'unidad-1', title: 'Unidad 1' },
+    { id: 'unidad-2', title: 'Unidad 2' }
+  ];
+  assert.deepEqual(migrateLegacyUnitProgress([0, 2, 99], units), ['unidad-0', 'unidad-2']);
+  assert.deepEqual(migrateLegacyUnitProgress([], units), []);
 });
 
 test('adds a learned word once and ignores an empty word', () => {
