@@ -5,9 +5,7 @@
   "scripts": {
     "start": "ng serve",
     "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "validate:content": "node scripts/validate-learning-content.mjs",
-    "test:regression": "node --test scripts/tests/*.test.mjs"
+    "watch": "ng build --watch --configuration development"
   },
   "dependencies": {
     "@angular/animations": "22.3.3",

@@ -1,14 +1,13 @@
 import { Injectable } from '@angular/core';
 import { FirebaseApp, getApp, getApps, initializeApp } from 'firebase/app';
 import {
-  Auth, GoogleAuthProvider, User, browserLocalPersistence, indexedDBLocalPersistence, inMemoryPersistence, getAuth, linkWithPopup,
+  Auth, GoogleAuthProvider, User, indexedDBLocalPersistence, getAuth, linkWithPopup,
   setPersistence, signInAnonymously, signInWithPopup, signOut
 } from 'firebase/auth';
 import {
   Firestore, doc, getDoc, getFirestore, serverTimestamp, setDoc
 } from 'firebase/firestore';
 import { firebaseConfig, firebaseConfigured } from './firebase-config';
-import { SerializedWriteQueue } from './progress-data.mjs';
 
 @Injectable({ providedIn: 'root' })
 export class ProgressSyncService {
@@ -16,7 +15,6 @@ export class ProgressSyncService {
   private app: FirebaseApp | null = null;
   private auth: Auth | null = null;
   private db: Firestore | null = null;
-  private readonly saveQueue = new SerializedWriteQueue();
 
   get currentUser(): User | null {
     return this.auth?.currentUser ?? null;
@@ -31,18 +29,7 @@ export class ProgressSyncService {
 
     // Persist auth state in IndexedDB (Firebase's preferred durable browser store).
     // Configure it before waiting for restoration to avoid a guest-session race.
-    try {
-      await setPersistence(this.auth, indexedDBLocalPersistence);
-    } catch (error) {
-      // Some browsers or privacy settings block IndexedDB. Fall back to local
-      // storage, then in-memory auth, instead of disabling cloud progress.
-      try {
-        await setPersistence(this.auth, browserLocalPersistence);
-      } catch {
-        await setPersistence(this.auth, inMemoryPersistence);
-      }
-      console.warn('Firebase IndexedDB persistence is unavailable; using a fallback.', error);
-    }
+    await setPersistence(this.auth, indexedDBLocalPersistence);
 
     // Do not create a guest account until the persisted Google session is restored.
     await this.auth.authStateReady();
@@ -90,26 +77,12 @@ export class ProgressSyncService {
     return snapshot.exists() ? snapshot.data() : null;
   }
 
-  async saveProgress(progress: { completed: number[]; learned: string[]; quizResults: any[]; learningTestResults?: any[] }): Promise<void> {
-    // Capture the destination account and an immutable snapshot now. A queued
-    // write must never follow a later account switch and land in another user.
+  async saveProgress(progress: { completed: number[]; learned: string[]; quizResults: any[] }): Promise<void> {
     const user = this.currentUser;
-    const db = this.db;
-    if (!db || !user) return;
-
-    const snapshot = {
-      completed: [...progress.completed],
-      learned: [...progress.learned],
-      quizResults: progress.quizResults.map(result => ({ ...result })),
-      learningTestResults: (progress.learningTestResults || []).map(result => ({ ...result }))
-    };
-
-    // Serialize writes so a slower, older request cannot overwrite newer progress.
-    await this.saveQueue.enqueue(async () => {
-      await setDoc(doc(db, 'users', user.uid), {
-        ...snapshot,
-        updatedAt: serverTimestamp()
-      }, { merge: true });
-    });
+    if (!this.db || !user) return;
+    await setDoc(doc(this.db, 'users', user.uid), {
+      ...progress,
+      updatedAt: serverTimestamp()
+    }, { merge: true });
   }
 }

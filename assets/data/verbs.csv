@@ -217,5 +217,3 @@ v2069,deber,дължа (пари),verb,-er,false,regular,,,Редовен гла
 v2073,escribir,пиша,verb,-ir,false,regular,,,Редовен глагол от група -ir.,0,general,A1,,
 v2075,esperar,очаквам; чакам,verb,-ar,false,regular,,,Редовен глагол от група -ar.,5,general,A1,,
 v2081,graduar,настройвам,verb,-ar,false,regular,,,Редовен глагол от група -ar.,2,general,A1,,
-v0750,haber,имам (спомагателен глагол; безлична форма hay),verb,-er,false,irregular,,,Безличната форма hay изразява съществуване и не се съгласува по число.,3,general,A1,,
-v1382,ser,съм,verb,-er,false,irregular,,,Неправилен глагол за идентичност, произход и основни характеристики.,1,general,A1,,
