@@ -8,8 +8,10 @@ import {
   prependLearningTestResult,
   emptyProgress,
   migrateLegacyUnitProgress,
-  migrateCompletedUnitKeys
+  migrateCompletedUnitKeys,
+  migrateA1Progress
 } from '../../src/app/progress-actions.mjs';
+import { mergeProgress } from '../../src/app/progress-data.mjs';
 
 test('marks an A1 unit complete and toggles it back off', () => {
   assert.deepEqual(toggleCompletedUnit([0, 2], 1), [0, 2, 1]);
@@ -106,19 +108,37 @@ test('legacy numeric migration ignores malformed indexes and unknown unit shapes
 });
 
 
-test('migrates cloud legacy indexes merged after the catalogue has already loaded', () => {
+test('merges late cloud progress then applies the production A1 migration idempotently', () => {
   const units = [{ id: 'unidad-0' }, { id: 'unidad-1' }, { id: 'unidad-2' }];
-  const migrate = (progress) => ({ ...progress, completedUnits: [...new Set([...migrateCompletedUnitKeys(progress.completedUnits, units, 'A1'), ...migrateLegacyUnitProgress(progress.completed, units, 'A1')])].sort() });
-  const localAfterInitialMigration = migrate({ completed: [0], completedUnits: [] });
+
+  // The catalogue is ready first; local legacy progress is migrated.
+  const localAfterInitialMigration = migrateA1Progress({
+    completed: [0],
+    completedUnits: [],
+    learned: ['hola'],
+    quizResults: [],
+    learningTestResults: []
+  }, units);
   assert.deepEqual(localAfterInitialMigration.completedUnits, ['A1/unidad-0']);
 
-  // Simulate a later cloud merge that contributes a legacy numeric completion.
-  const mergedAfterCloudLoad = {
-    ...localAfterInitialMigration,
-    completed: [0, 2],
-    completedUnits: localAfterInitialMigration.completedUnits
-  };
-  const migratedAfterMerge = migrate(mergedAfterCloudLoad);
-  assert.deepEqual(migratedAfterMerge.completedUnits, ['A1/unidad-0', 'A1/unidad-2']);
-  assert.deepEqual(migrate(migratedAfterMerge), migratedAfterMerge);
+  // Cloud data arrives later with both numeric and unscoped legacy completions.
+  const mergedAfterCloudLoad = mergeProgress({
+    completed: [2],
+    completedUnits: ['unidad-1'],
+    learned: ['gracias'],
+    quizResults: [],
+    learningTestResults: []
+  }, localAfterInitialMigration);
+
+  const migratedAfterMerge = migrateA1Progress(mergedAfterCloudLoad, units);
+  assert.deepEqual(migratedAfterMerge.completed, [0, 2]);
+  assert.deepEqual(migratedAfterMerge.completedUnits, [
+    'A1/unidad-0',
+    'A1/unidad-1',
+    'A1/unidad-2'
+  ]);
+  assert.deepEqual(migratedAfterMerge.learned, ['gracias', 'hola']);
+
+  // Re-running the same production function must not duplicate or alter data.
+  assert.deepEqual(migrateA1Progress(migratedAfterMerge, units), migratedAfterMerge);
 });
