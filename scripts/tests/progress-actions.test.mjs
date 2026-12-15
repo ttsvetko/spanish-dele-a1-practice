@@ -8,7 +8,8 @@ import {
   prependLearningTestResult,
   emptyProgress,
   migrateLegacyUnitProgress,
-  migrateCompletedUnitKeys
+  migrateCompletedUnitKeys,
+  migrateA1Progress
 } from '../../src/app/progress-actions.mjs';
 
 test('marks an A1 unit complete and toggles it back off', () => {
@@ -103,4 +104,21 @@ test('legacy numeric migration ignores malformed indexes and unknown unit shapes
     migrateLegacyUnitProgress([0, '2', -1, 1.5, 99, null], units),
     ['A1/unidad-0']
   );
+});
+
+
+test('migrates cloud legacy indexes merged after the catalogue has already loaded', () => {
+  const units = [{ id: 'unidad-0' }, { id: 'unidad-1' }, { id: 'unidad-2' }];
+  const localAfterInitialMigration = migrateA1Progress({ completed: [0], completedUnits: [] }, units);
+  assert.deepEqual(localAfterInitialMigration.completedUnits, ['A1/unidad-0']);
+
+  // Simulate a later cloud merge that contributes a legacy numeric completion.
+  const mergedAfterCloudLoad = {
+    ...localAfterInitialMigration,
+    completed: [0, 2],
+    completedUnits: localAfterInitialMigration.completedUnits
+  };
+  const migratedAfterMerge = migrateA1Progress(mergedAfterCloudLoad, units);
+  assert.deepEqual(migratedAfterMerge.completedUnits, ['A1/unidad-0', 'A1/unidad-2']);
+  assert.deepEqual(migrateA1Progress(migratedAfterMerge, units), migratedAfterMerge);
 });
