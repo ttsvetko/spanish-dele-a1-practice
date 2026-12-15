@@ -32,7 +32,7 @@ export class LearningLibraryComponent implements OnInit {
       this.catalog = await this.content.loadCatalog();
       if (this.initialLevel) {
         const saved = this.levels.find(level => level.id === this.initialLevel && level.status === 'available');
-        if (saved) await this.selectLevel(saved);
+        if (saved) await this.selectLevel(saved, false);
         else this.levelUnavailable.emit();
       }
     } catch (error) {
@@ -43,10 +43,10 @@ export class LearningLibraryComponent implements OnInit {
   get levels(): LearningLevelEntry[] { return this.catalog?.levels || []; }
   get activeLevel(): LearningLevelEntry | undefined { return this.selectedLevel ? this.levels.find(level => level.id === this.selectedLevel) : undefined; }
 
-  async selectLevel(level: LearningLevelEntry): Promise<void> {
+  async selectLevel(level: LearningLevelEntry, notify = true): Promise<void> {
     if (level.status !== 'available') return;
     this.selectedLevel = level.id;
-    this.levelSelected.emit(level.id);
+    if (notify) this.levelSelected.emit(level.id);
     this.selectedTopic = null;
     this.grammar = null;
     this.error = '';
