@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { ContentTestEntry, GrammarDocument, GrammarTopic, LearningContentCatalog, LearningLevel, LearningLevelEntry } from './learning-content.models';
 import { LearningContentService } from './learning-content.service';
 
@@ -11,8 +11,10 @@ import { LearningContentService } from './learning-content.service';
   styleUrl: './learning-library.component.scss'
 })
 export class LearningLibraryComponent implements OnInit {
+  @Input() initialLevel: string | null = null;
   @Output() openTest = new EventEmitter<ContentTestEntry>();
   @Output() levelSelected = new EventEmitter<string>();
+  @Output() levelUnavailable = new EventEmitter<void>();
   catalog: LearningContentCatalog | null = null;
   selectedLevel: LearningLevel | null = null;
   selectedTopic: GrammarTopic | null = null;
@@ -28,7 +30,11 @@ export class LearningLibraryComponent implements OnInit {
   private async load(): Promise<void> {
     try {
       this.catalog = await this.content.loadCatalog();
-
+      if (this.initialLevel) {
+        const saved = this.levels.find(level => level.id === this.initialLevel && level.status === 'available');
+        if (saved) await this.selectLevel(saved);
+        else this.levelUnavailable.emit();
+      }
     } catch (error) {
       this.error = error instanceof Error ? error.message : 'Учебното съдържание не можа да бъде заредено.';
     } finally { this.loading = false; }
