@@ -232,3 +232,15 @@ The validator checks discovery, metadata, IDs, question types, required fields a
 - Do not assume arbitrary metadata fields are supported; update the contract and generator first.
 - Do not add nested content directories; the current discovery script scans files directly inside each level directory.
 - Never add browser-side content discovery, Markdown parsing or catalogue generation. The generated catalogue is the runtime content payload.
+
+
+## 8. Готови специализирани AI prompts
+
+За повтаряеми задачи използвай готовите prompt файлове в `docs/prompts/`:
+
+- [01 — Генериране на нов урок по граматика](prompts/01-GENERATE-GRAMMAR-LESSON.md)
+- [02 — Подобряване на съществуващ урок по граматика](prompts/02-IMPROVE-GRAMMAR-LESSON.md)
+- [03 — Генериране на тест за урок или общ тест за ниво](prompts/03-GENERATE-TEST.md)
+- [04 — Актуализиране и подобряване на тест за урок или общ тест за ниво](prompts/04-UPDATE-TEST.md)
+
+Всеки prompt изисква от AI да върне цял файл в правилния формат и да запази ограниченията на текущата архитектура. При тестовете режимът „урок“ използва съответния `unitId`, а режимът „цяло ниво“ не задава `unitId`.
