@@ -28,7 +28,8 @@
               {
                 "glob": "**/*",
                 "input": "assets",
-                "output": "assets"
+                "output": "assets",
+                "ignore": ["content/catalog.generated.json"]
               }
             ],
             "styles": [
