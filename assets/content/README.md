@@ -6,7 +6,7 @@
 
 ```text
 assets/content/
-  grammar/<LEVEL>/*.md
+  lessons/<LEVEL>/*.md
   tests/<LEVEL>/*.md
   levels/<LEVEL>.json       # незадължителни display метаданни
   catalog.generated.json   # генерира се; не се редактира ръчно
@@ -16,7 +16,7 @@ assets/content/
 
 ## Граматичен материал
 
-Всеки файл в `grammar/<LEVEL>/` започва с JSON front matter:
+Всеки файл в `lessons/<LEVEL>/` започва с JSON front matter:
 
 ```md
 ---
