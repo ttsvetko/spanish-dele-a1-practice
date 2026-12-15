@@ -12,7 +12,7 @@ async function selectA1(page) {
 test('grammar topic survives direct URL reload through the Pages 404 fallback', async ({ page }) => {
   await selectA1(page);
   await page.locator('.topic-link').first().click();
-  await expect(page).toHaveURL(/\\/grammar\\//);
+  await expect.poll(() => page.url()).toContain('/grammar/');
   await expect(page.locator('.markdown-content')).toBeVisible();
   const deepLink = new URL(page.url());
 
@@ -24,7 +24,7 @@ test('grammar topic survives direct URL reload through the Pages 404 fallback', 
 test('learning test survives direct URL reload', async ({ page }) => {
   await selectA1(page);
   await page.locator('.test-link button').first().click();
-  await expect(page).toHaveURL(/\\/learning-test\\//);
+  await expect.poll(() => page.url()).toContain('/learning-test/');
   await expect(page.locator('.test-shell h1')).toBeVisible();
   await expect(page.locator('.question-card').first()).toBeVisible();
   const deepLink = new URL(page.url());
