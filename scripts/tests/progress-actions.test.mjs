@@ -10,8 +10,8 @@ import {
   migrateLegacyUnitProgress,
   migrateCompletedUnitKeys,
   migrateA1Progress
-} from '../../src/app/progress-actions.mjs';
-import { mergeProgress } from '../../src/app/progress-data.mjs';
+} from '../../src/app/progress-actions.ts';
+import { mergeProgress } from '../../src/app/progress-data.ts';
 
 test('marks an A1 unit complete and toggles it back off', () => {
   assert.deepEqual(toggleCompletedUnit([0, 2], 1), [0, 2, 1]);
