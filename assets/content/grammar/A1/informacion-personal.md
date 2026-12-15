@@ -1,3 +1,12 @@
+---
+{
+  "id": "a1-informacion-personal",
+  "title": "Лична информация · TENER, LLAMARSE и лични данни",
+  "unitId": "unidad-1",
+  "order": 30
+}
+---
+
 # Лична информация · Información personal
 
 Материал от **Unidad 1: Nosotros** в съществуващия A1 курс.
