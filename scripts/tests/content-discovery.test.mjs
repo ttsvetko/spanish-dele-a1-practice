@@ -34,8 +34,8 @@ test('discovers a new level, grammar file and test without a manifest', async ()
     const catalog = await discoverContent(root);
     assert.deepEqual(catalog.levels.map(level => level.id), ['C1']);
     assert.equal(catalog.levels[0].grammar[0].id, 'c1-first-lesson');
-    assert.match(catalog.levels[0].grammar[0].html, /<h1>First lesson<\\/h1>/);
-    assert.match(catalog.levels[0].grammar[0].html, /<p>Lesson body\\.<\\/p>/);
+    assert.ok(catalog.levels[0].grammar[0].html.includes('<h1>First lesson</h1>'));
+    assert.ok(catalog.levels[0].grammar[0].html.includes('<p>Lesson body.</p>'));
     assert.doesNotMatch(catalog.levels[0].grammar[0].html, /c1-first-lesson|unitId/);
     assert.equal(catalog.levels[0].tests[0].id, 'c1-first-test');
     assert.equal(catalog.levels[0].tests[0].content.questions[0].id, 'q1');
