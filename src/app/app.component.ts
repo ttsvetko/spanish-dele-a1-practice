@@ -121,8 +121,12 @@ get dictionaryEntries(){
  get activeQuestion(){return this.questions[this.qIndex]}
  get score(){return this.questions.filter((q:any,i:number)=>this.answers[i]===q.c).length}
  get learningLevelStats(){return this.catalogLevels.map(entry=>{const results=this.learningTestResults.filter((r:any)=>r.level===entry.id);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);const average=results.length?Math.round(results.reduce((sum:number,r:any)=>sum+(Number(r.percentage)||0),0)/results.length):0;return {level:entry.id,attempts:results.length,best,average,available:true};});}
- get learningUnitStats(){const level=this.catalogLevels.find(entry=>entry.id===(this.selectedLevel||'A1'));return (level?.units||[]).map((unit:any,index:number)=>{const results=this.learningTestResults.filter((r:any)=>r.level===level?.id&&r.unitId===unit.id);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);return {unitId:unit.id,title:unit.title,reviewed:level?.id==='A1'&&this.completed.includes(index),attempts:results.length,best};});}
- get progress(){return Math.round(this.completed.length/Math.max(1,this.units.length)*100)}
+ get selectedLevelEntry(){return this.catalogLevels.find(entry=>entry.id===this.selectedLevel)||null;}
+ get catalogUnits(){return this.selectedLevelEntry?.units||[];}
+ legacyUnitIndex(unitId:string):number|null{const match=/^unidad-(\d+)$/.exec(unitId);if(!match)return null;const index=Number(match[1]);return Number.isInteger(index)&&index>=0&&index<this.units.length?index:null;}
+ get legacyA1UnitCount(){return this.catalogLevels.find(entry=>entry.id==='A1')?.units.length||this.units.length;}
+ get learningUnitStats(){const level=this.catalogLevels.find(entry=>entry.id===(this.selectedLevel||'A1'));return (level?.units||[]).map((unit:any)=>{const results=this.learningTestResults.filter((r:any)=>r.level===level?.id&&r.unitId===unit.id);const best=results.reduce((value:number,r:any)=>Math.max(value,Number(r.percentage)||0),0);const legacyIndex=level?.id==='A1'?this.legacyUnitIndex(unit.id):null;return {unitId:unit.id,title:unit.title,reviewed:legacyIndex!==null&&this.completed.includes(legacyIndex),attempts:results.length,best};});}
+ get progress(){return Math.round(this.completed.length/Math.max(1,this.legacyA1UnitCount)*100)}
  get learnedPct(){return this.vocab.length?Math.round(this.learned.length/this.vocab.length*100):0}
  toggleSidenav(){if(this.isMobile)this.mobileOpen=!this.mobileOpen;else this.desktopOpen=!this.desktopOpen;}
  open(view:string){this.view=(view==='home'&&!this.selectedLevel)?'levels':view;this.mobileOpen=false;if(view==='home')this.route('home');if(view==='progress')this.route('progress');if(view==='new-test')this.route('new-test');if(view==='levels')this.route('levels');if(view==='dictionary'){this.dictionaryQuery='';this.route('dictionary')}if(view==='quiz'){this.quizUnit=null;this.selectedTest=null;this.qIndex=0;this.answers={};this.route('tests')}if(view==='cards'){this.cardUnit=null;this.learnedReviewMode=false;this.shuffle();this.syncCardRoute()}}
@@ -147,7 +151,8 @@ jumpToLetter(letter:string){
  openDictionaryWord(word:any){this.openWord(word)}
  onLevelSelected(level:string){if(!/^[A-Z][A-Z0-9-]*$/.test(level))return;this.selectedLevel=level;localStorage.setItem('selectedLearningLevel',level);this.snack.open('Избрано ниво '+level+'. Учебното съдържание е достъпно.','OK',{duration:2500});}
  onLevelUnavailable(){this.selectedLevel=null;localStorage.removeItem('selectedLearningLevel');if(this.view==='home')this.view='levels';}
- openUnit(i:number){if(this.selectedLevel!=='A1')return;this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
+ openCatalogUnit(unitId:string){const legacyIndex=this.selectedLevel==='A1'?this.legacyUnitIndex(unitId):null;if(legacyIndex!==null){this.openUnit(legacyIndex);return;}this.view='levels';this.mobileOpen=false;this.route('levels');this.snack.open('Избери граматичната тема или тест от каталога за '+(this.selectedLevel||'това ниво')+'.','OK',{duration:3500});}
+ openUnit(i:number){if(this.selectedLevel!=='A1'||!Number.isInteger(i)||i<0||i>=this.units.length)return;this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=toggleCompletedUnit(this.completed,this.current);this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.learnedReviewMode=false;this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
  private shuffle(){this.deck=createFlashcardDeck(this.vocab,this.cardUnit,this.learned)}
