@@ -7,7 +7,8 @@ import {
   prependQuizResult,
   prependLearningTestResult,
   emptyProgress,
-  migrateLegacyUnitProgress
+  migrateLegacyUnitProgress,
+  migrateCompletedUnitKeys
 } from '../../src/app/progress-actions.mjs';
 
 test('marks an A1 unit complete and toggles it back off', () => {
@@ -20,6 +21,15 @@ test('scopes stable unit progress keys by level', () => {
   assert.equal(unitProgressKey('A1', 'unidad-1'), 'A1/unidad-1');
   assert.equal(unitProgressKey('A2', 'unidad-1'), 'A2/unidad-1');
   assert.notEqual(unitProgressKey('A1', 'unidad-1'), unitProgressKey('A2', 'unidad-1'));
+});
+
+test('migrates old unscoped unit keys and preserves unknown legacy entries safely', () => {
+  const units = [{ id: 'unidad-0' }, { id: 'unidad-1' }];
+  assert.deepEqual(
+    migrateCompletedUnitKeys(['unidad-0', 'A2/unidad-1', 'orphan-unit'], units),
+    ['A1/unidad-0', 'A2/unidad-1', 'legacy/orphan-unit']
+  );
+  assert.deepEqual(migrateCompletedUnitKeys(['unidad-1'], units, 'A2'), ['A2/unidad-1']);
 });
 
 test('migrates legacy A1 numeric completion indexes to level-scoped stable keys', () => {
