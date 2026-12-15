@@ -11,7 +11,7 @@
 - `src/main.ts` зарежда речника и данните за глаголите чрез `fetch`, след което стартира Angular.
 - `assets/js/lessons.js` и `assets/js/practice.js` се включват като глобални скриптове през `angular.json`.
 - `assets/js/app.js` не е включен в списъка `scripts` на Angular build конфигурацията; изглежда като legacy реализация и не трябва да се премахва, преди да се потвърди дали има други зависимости.
-- Приложението използва hash-based навигация, реализирана в компонента чрез `location.hash`, `hashchange` и `popstate`. Angular Router е конфигуриран с wildcard маршрут към AppComponent, но не управлява отделни страници.
+- Приложението използва собствена path-based навигация чрез History API (`pushState`/`replaceState`) и помощните функции в `src/app/app-routing.mjs`; компонентът обработва `popstate` и възстановяване на страницата. Има миграция от стари `#/...` URL адреси към новите path URL адреси. Angular Router остава конфигуриран с wildcard маршрут към AppComponent, но не управлява отделните учебни изгледи.
 - Production build се записва в `docs`, а GitHub Actions публикува `docs/browser` в GitHub Pages.
 
 ## 2. Съществуващо учебно съдържание
