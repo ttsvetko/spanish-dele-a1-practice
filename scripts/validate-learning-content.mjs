@@ -1,10 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { resolve, relative, sep } from 'node:path';
+import { discoverContent } from './content-discovery.mjs';
 
 const root = process.cwd();
-const manifestPath = resolve(root, 'assets/content/manifest.json');
-const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
-const allowedLevels = new Set(['A1', 'A2', 'B1', 'B2']);
+const manifest = await discoverContent(root);
 const allowedTypes = new Set([
   'single-choice', 'multiple-choice', 'short-answer', 'fill-in-the-blanks',
   'matching', 'ordering', 'true-false', 'dropdown', 'categorization'
@@ -34,17 +33,13 @@ const readContent = (relativePath, prefix) => {
   return readFileSync(absolute, 'utf8');
 };
 
-if (manifest.schemaVersion !== 1 || !Array.isArray(manifest.levels)) fail('Невалиден manifest.');
-const levelIds = manifest.levels.map(level => level.id);
-if (!unique(levelIds) || levelIds.length !== 4 || !['A1', 'A2', 'B1', 'B2'].every(id => levelIds.includes(id))) {
-  fail('Manifest трябва да съдържа точно четирите CEFR нива.');
-}
+if (manifest.schemaVersion !== 1 || !Array.isArray(manifest.levels)) fail('Невалиден генериран каталог.');
 
 let grammarCount = 0;
 let testCount = 0;
 let questionCount = 0;
 for (const level of manifest.levels) {
-  if (!allowedLevels.has(level.id) || !['available', 'planned'].includes(level.status)) fail('Невалидно ниво: ' + level.id);
+  if (!level.id || level.status !== 'available') fail('Невалидно открито ниво: ' + level.id);
   for (const [collection, prefix] of [
     ['grammar', 'assets/content/grammar/' + level.id + '/'],
     ['tests', 'assets/content/tests/' + level.id + '/']
@@ -116,4 +111,4 @@ for (const level of manifest.levels) {
     if (!unique(entryIds)) fail('Дублирани ID-та в ' + level.id + '.' + collection);
   }
 }
-console.log('Content validation passed: ' + grammarCount + ' grammar files, ' + testCount + ' tests, ' + questionCount + ' questions across ' + manifest.levels.length + ' CEFR levels.');
+console.log('Content validation passed: ' + grammarCount + ' grammar files, ' + testCount + ' tests, ' + questionCount + ' questions across ' + manifest.levels.length + ' discovered level(s).');
