@@ -22,23 +22,23 @@ Create one Markdown file per grammar topic and one Markdown file per test. Files
 
 ```text
 assets/content/
-  grammar/<LEVEL>/*.md
+  lessons/<LEVEL>/*.md
   tests/<LEVEL>/*.md
   levels/<LEVEL>.json          # optional display metadata
   catalog.generated.json      # generated; do not edit
 ```
 
-Examples: `assets/content/grammar/A1/ser-identidad.md` and `assets/content/tests/A1/ser-identidad-practice.md`.
+Examples: `assets/content/lessons/A1/ser-identidad.md` and `assets/content/tests/A1/ser-identidad-practice.md`.
 
 The level folder is the level ID (`A1`, `A2`, `B1`, `B2`). Use URL-safe lowercase filenames containing letters, digits, dots and hyphens, ending in `.md`. A level becomes available automatically when at least one valid grammar or test file exists.
 
 ## 3. Grammar lesson format
 
-A grammar file begins with a JSON front matter block followed by Markdown. Required metadata:
+A lesson file begins with a JSON front matter block followed by Markdown. Required metadata:
 
 - `id`: globally unique, stable content ID, e.g. `a1-ser-identidad`. Do not derive it from a translated title or change it after publication.
 - `title`: learner-facing title.
-- `unitId`: stable unit grouping ID, e.g. `unidad-1`. Several grammar files may share a unit.
+- `unitId`: stable unit grouping ID, e.g. `unidad-1`. Several lesson files may share a unit.
 
 Optional metadata: `order` (non-negative integer) and `description` (short summary).
 
@@ -123,7 +123,7 @@ Required test fields:
 - `title`: learner-facing title.
 - `questions`: non-empty array.
 
-Optional fields: `unitId` (must match a unit discovered from grammar files in the same level), `order` (non-negative integer), and `description`. Omit `unitId` for level-wide/cumulative tests.
+Optional fields: `unitId` (must match a unit discovered from lesson files in the same level), `order` (non-negative integer), and `description`. Omit `unitId` for level-wide/cumulative tests.
 
 Every question requires a unique `id` within the test, `type`, `prompt`, positive numeric `points` and explanatory `feedback`. `hint` is optional and must guide thinking without revealing the answer. Questions must be independent of each other.
 
@@ -194,7 +194,7 @@ For working examples of all nine question types, see `assets/content/tests/A1/qu
 Provide the relevant source material (coursebook pages, grammar reference, vocabulary list or notes), CEFR level, unit ID and learning objectives. Ask AI to:
 
 1. Use only what the supplied sources support; explicitly flag gaps instead of inventing source-specific facts.
-2. Produce one grammar file per coherent topic using the exact front matter contract.
+2. Produce one lesson file per coherent topic using the exact front matter contract.
 3. Produce a separate test file containing exactly one valid JSON block.
 4. Use Castilian Spanish and Bulgarian explanations/translations; keep content within the requested CEFR level.
 5. Test the stated learning objectives with varied, meaningful questions.
@@ -206,7 +206,7 @@ Provide the relevant source material (coursebook pages, grammar reference, vocab
 
 > Using only the supplied source material, create content for Spanish (Castilian), level [A1/A2/B1/B2], unit [unitId].
 >
-> First identify the grammar points and learning objectives supported by the source. Then create one or more focused grammar Markdown files and a learner-facing test Markdown file with [number] questions, following `docs/AI-CONTENT-AUTHORING.md`.
+> First identify the grammar points and learning objectives supported by the source. Then create one or more focused lesson Markdown files and a learner-facing test Markdown file with [number] questions, following `docs/AI-CONTENT-AUTHORING.md`.
 >
 > Write explanations and translations in Bulgarian. Spanish examples must be natural for Spain and appropriate to the CEFR level. Do not invent rules or source content. Avoid ambiguity, duplicate questions and hints that reveal answers. Include useful feedback and all genuinely correct accepted-answer variants.
 >
