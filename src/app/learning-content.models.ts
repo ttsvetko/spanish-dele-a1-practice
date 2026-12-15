@@ -1,5 +1,5 @@
-export type LearningLevel = 'A1' | 'A2' | 'B1' | 'B2';
-export interface LearningTest { schemaVersion: 1; id: string; level: LearningLevel; unitId?: string; title: string; description?: string; questions: LearningQuestion[]; }
+export type LearningLevel = string;
+export interface LearningTest { schemaVersion: 1; id: string; level: LearningLevel; unitId?: string; title: string; description?: string; order?: number; questions: LearningQuestion[]; }
 export interface BaseQuestion { id: string; prompt: string; points: number; hint?: string; feedback: string; }
 export interface ChoiceOption { id: string; text: string; }
 export interface SingleChoiceQuestion extends BaseQuestion { type: 'single-choice' | 'dropdown'; options: ChoiceOption[]; correctOptionId: string; }
@@ -12,16 +12,17 @@ export interface TrueFalseQuestion extends BaseQuestion { type: 'true-false'; co
 export interface CategorizationQuestion extends BaseQuestion { type: 'categorization'; categories: Array<{ id: string; label: string }>; items: Array<{ id: string; text: string; correctCategoryId: string }>; }
 export type LearningQuestion = SingleChoiceQuestion | MultipleChoiceQuestion | ShortAnswerQuestion | FillInTheBlanksQuestion | MatchingQuestion | OrderingQuestion | TrueFalseQuestion | CategorizationQuestion;
 
-export interface GrammarTopic { id: string; title: string; unitId?: string; path: string; }
-export interface ContentTestEntry { id: string; title: string; description?: string; path: string; }
+export interface GrammarTopic { id: string; title: string; unitId: string; order?: number; description?: string; path: string; }
+export interface ContentTestEntry { id: string; title: string; description?: string; unitId?: string; order?: number; path: string; }
+export interface LearningUnit { id: string; title: string; }
 export interface LearningLevelEntry {
   id: LearningLevel;
   title: string;
   subtitle: string;
-  status: 'available' | 'planned';
-  units: number;
+  status: 'available';
+  units: LearningUnit[];
   grammar: GrammarTopic[];
   tests: ContentTestEntry[];
 }
-export interface LearningContentManifest { schemaVersion: 1; levels: LearningLevelEntry[]; }
+export interface LearningContentCatalog { schemaVersion: 1; levels: LearningLevelEntry[]; }
 export interface GrammarDocument { title: string; markdown: string; }
