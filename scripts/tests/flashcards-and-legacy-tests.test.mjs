@@ -25,7 +25,7 @@ test('direct flashcard URL restores the requested card, including a learned card
  assert.equal(restored.deck[restored.index][3], 'hola');
 });
 
-test('flashcard URL cannot inject a word from another unit into the selected unit', () => {
+test('learned-card review restores the complete learned deck after direct navigation', () => {\n const vocab = [[0,'hola','здравей','hola'],[0,'adiós','довиждане','adios'],[1,'casa','къща','casa']];\n const restored = restoreFlashcardDeck(vocab, 0, ['hola','adiós'], 'adios', () => 0, true);\n assert.deepEqual(restored.deck.map(word=>word[3]), ['hola','adios']);\n assert.equal(restored.deck[restored.index][3], 'adios');\n});\n\ntest('flashcard URL cannot inject a word from another unit into the selected unit', () => {
  const vocab = [[0,'hola','здравей','hola'],[1,'casa','къща','casa']];
  const restored = restoreFlashcardDeck(vocab, 0, [], 'casa', () => 0);
  assert.equal(restored.deck.some(word=>word[3]==='casa'), false);
