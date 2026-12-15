@@ -18,7 +18,7 @@ test('grammar topic survives direct URL reload through the Pages 404 fallback', 
 
   await page.goto(deepLink.pathname);
   await expect(page.locator('.markdown-content')).toBeVisible();
-  await expect(page).toHaveURL(/\\/grammar\\//);
+  await expect.poll(() => page.url()).toContain('/grammar/');
 });
 
 test('learning test survives direct URL reload', async ({ page }) => {
