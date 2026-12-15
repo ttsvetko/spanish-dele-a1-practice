@@ -72,3 +72,34 @@ test('GitHub Pages build publishes the deep-link fallback at the site root', asy
   assert.match(fallback, /sessionStorage\.setItem\('__spanish_spa_path'/);
   assert.match(fallback, /location\.replace\(base\)/);
 });
+
+test('parses grammar and catalogue test deep links with stable IDs', () => {
+  const grammar = parseAppLocation(
+    '/spanish-dele-a1-practice/grammar/a1-ser-identidad',
+    '',
+    '/spanish-dele-a1-practice/'
+  );
+  const learningTest = parseAppLocation(
+    '/spanish-dele-a1-practice/learning-test/a1-general-easy',
+    '',
+    '/spanish-dele-a1-practice/'
+  );
+  assert.deepEqual(grammar.segments, ['grammar', 'a1-ser-identidad']);
+  assert.deepEqual(learningTest.segments, ['learning-test', 'a1-general-easy']);
+  assert.equal(
+    buildAppLocation('/spanish-dele-a1-practice/', 'grammar/a1-ser-identidad'),
+    '/spanish-dele-a1-practice/grammar/a1-ser-identidad'
+  );
+  assert.equal(
+    buildAppLocation('/spanish-dele-a1-practice/', 'learning-test/a1-general-easy'),
+    '/spanish-dele-a1-practice/learning-test/a1-general-easy'
+  );
+});
+
+test('app resolves catalogue deep links and clears stale grammar selection', async () => {
+  const source = await readFile(new URL('../../src/app/app.component.ts', import.meta.url), 'utf8');
+  assert.match(source, /p\[0\]==='grammar'[\s\S]*?item\.topic\.id===p\[1\]/);
+  assert.match(source, /p\[0\]==='learning-test'[\s\S]*?item\.test\.id===p\[1\]/);
+  assert.match(source, /if\(p\[0\]!=='grammar'\)this\.activeGrammarTopicId=null/);
+  assert.match(source, /route\('learning-test\/'\+test\.id\)/);
+});
