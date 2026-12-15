@@ -1,7 +1,6 @@
 import { CommonModule } from '@angular/common';
-import { ChangeDetectorRef, Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, OnChanges, Output, SimpleChanges } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { LearningContentService } from './learning-content.service';
 import { LearningQuestion, LearningTest } from './learning-content.models';
 
 @Component({
@@ -11,11 +10,10 @@ import { LearningQuestion, LearningTest } from './learning-content.models';
   templateUrl: './learning-test-player.component.html',
   styleUrl: './learning-test-player.component.scss'
 })
-export class LearningTestPlayerComponent implements OnInit {
+export class LearningTestPlayerComponent implements OnChanges {
   @Output() completed = new EventEmitter<{ testId: string; level: string; unitId?: string; title: string; score: number; maxScore: number; percentage: number; date: string }>();
-  @Input() testPath = 'assets/content/tests/A1/question-types-demo.md';
-  test: LearningTest | null = null;
-  loading = true;
+  @Input() test: LearningTest | null = null;
+  loading = false;
   error = '';
   submitted = false;
   visibleHints: Record<string, boolean> = {};
@@ -23,18 +21,16 @@ export class LearningTestPlayerComponent implements OnInit {
   score = 0;
   maxScore = 0;
 
-  constructor(private content: LearningContentService, private changeDetector: ChangeDetectorRef) {}
+  constructor(private changeDetector: ChangeDetectorRef) {}
 
-  ngOnInit(): void { void this.loadTest(); }
-
-  private async loadTest(): Promise<void> {
-    try {
-      this.test = await this.content.loadTest(this.testPath);
+  ngOnChanges(changes: SimpleChanges): void {
+    if (changes['test']) {
+      this.error = '';
+      this.submitted = false;
+      this.score = 0;
+      this.maxScore = 0;
+      this.visibleHints = {};
       this.initializeAnswers();
-    }
-    catch (error) { this.error = error instanceof Error ? error.message : 'Тестът не можа да бъде зареден.'; }
-    finally {
-      this.loading = false;
       this.changeDetector.markForCheck();
     }
   }
