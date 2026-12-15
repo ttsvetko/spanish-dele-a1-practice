@@ -20,6 +20,7 @@ import {mergeProgress} from './progress-data.mjs';
 import {readProgress,writeProgress} from './progress-storage.mjs';
 import {toggleCompletedUnit,addLearnedWord,prependQuizResult,prependLearningTestResult,emptyProgress} from './progress-actions.mjs';
 import {buildAppLocation,parseAppLocation,migrateLegacyHash} from './app-routing.mjs';
+import {createFlashcardDeck,restoreFlashcardDeck} from './flashcard-data.mjs';
 import {LearningTestPlayerComponent} from './learning-test-player.component';
 import {LearningLibraryComponent} from './learning-library.component';
 
@@ -51,10 +52,10 @@ export class AppComponent implements OnInit {
   else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
     this.cardUnit=p[1]&&p[1]!=='all'?Number(p[1]):null;
-    this.view='cards';this.shuffle();
-    const id=p[2];
-    if(id){const target=this.vocab.find((w:any)=>String(w[3])===id);if(target){if(!this.deck.some((w:any)=>String(w[3])===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>String(w[3])===id)}}
-  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'}
+    this.view='cards';
+    const restored=restoreFlashcardDeck(this.vocab,this.cardUnit,this.learned,p[2]??null);
+    this.deck=restored.deck;this.cardIndex=restored.index;this.revealed=false;
+  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={};this.resultShown=false}else{this.view='home'}
  }
  private route(path:string){
   const query=path==='dictionary'&&this.dictionaryQuery.trim()?'?q='+encodeURIComponent(this.dictionaryQuery.trim()):'';
@@ -140,7 +141,7 @@ jumpToLetter(letter:string){
  openUnit(i:number){this.current=i;this.view='unit';this.mobileOpen=false;this.route('unit/'+i)}
  markDone(){this.completed=toggleCompletedUnit(this.completed,this.current);this.save();this.snack.open('Напредъкът е запазен','OK',{duration:1800})}
  openCards(unit:number|null){this.cardUnit=unit;this.cardIndex=0;this.revealed=false;this.shuffle();this.view='cards';this.syncCardRoute()}
- private shuffle(){this.deck=this.vocab.filter(v=>(this.cardUnit===null||v[0]===this.cardUnit)&&!this.learned.includes(v[1])).slice().sort(()=>Math.random()-.5)}
+ private shuffle(){this.deck=createFlashcardDeck(this.vocab,this.cardUnit,this.learned)}
  flip(){this.revealed=!this.revealed}
  previousCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex-1+this.deck.length)%this.deck.length;this.revealed=false;this.syncCardRoute()}
  nextCard(){if(!this.deck.length)return;this.cardIndex=(this.cardIndex+1)%this.deck.length;this.revealed=false;this.syncCardRoute()}
