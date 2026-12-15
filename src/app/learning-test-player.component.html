@@ -12,7 +12,7 @@
         <h2>{{ question.prompt }}</h2>
         @if (question.hint) {
           <div class="hint-area">
-            <button type="button" class="hint-action" (click)="toggleHint(question.id)" [attr.aria-expanded]="!!visibleHints[question.id]">{{ visibleHints[question.id] ? 'Скрий подсказката' : 'Покажи подсказкатата' }}</button>
+            <button type="button" class="hint-action" (click)="toggleHint(question.id)" [attr.aria-expanded]="!!visibleHints[question.id]">{{ visibleHints[question.id] ? 'Скрий подсказката' : 'Покажи подсказката' }}</button>
             @if (visibleHints[question.id]) { <p class="hint-text">{{ question.hint }}</p> }
           </div>
         }
