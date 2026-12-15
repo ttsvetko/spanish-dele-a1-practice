@@ -1,3 +1,12 @@
+---
+{
+  "id": "a1-unidad-0",
+  "title": "En el aula",
+  "unitId": "unidad-0",
+  "order": 10
+}
+---
+
 # En el aula · Unidad 0
 
 _В класната стая_
