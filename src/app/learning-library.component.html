@@ -2,10 +2,10 @@
   <header class="library-header">
     <p class="eyebrow">PLAN DE ESTUDIOS · CEFR</p>
     <h1>Учебни нива</h1>
-    <p>Първо избери езиково ниво. Уроците ще се покажат в менюто след избора.</p>
+    <p>Избери ниво, за да видиш откритите граматични материали и тестове.</p>
   </header>
   @if (loading) { <p class="state">Зареждам учебния каталог…</p> }
-  @else if (error && !manifest) { <div class="state error" role="alert">{{ error }}</div> }
+  @else if (error && !catalog) { <div class="state error" role="alert">{{ error }}</div> }
   @else {
     <nav class="level-grid" aria-label="Избор на езиково ниво">
       @for (level of levels; track level.id) {
@@ -13,7 +13,7 @@
           <span class="level-code">{{ level.id }}</span>
           <strong>{{ level.title }}</strong>
           <small>{{ level.subtitle }}</small>
-          <span class="level-status">{{ level.status === 'available' ? 'Налично' : 'Предстои' }}</span>
+          <span class="level-status">Налично</span>
         </button>
       }
     </nav>
