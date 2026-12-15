@@ -19,6 +19,7 @@ import {ProgressSyncService} from './progress-sync.service';
 import {mergeProgress} from './progress-data.mjs';
 import {readProgress,writeProgress} from './progress-storage.mjs';
 import {toggleCompletedUnit,addLearnedWord,prependQuizResult,prependLearningTestResult,emptyProgress} from './progress-actions.mjs';
+import {buildAppLocation,parseAppLocation} from './app-routing.mjs';
 import {LearningTestPlayerComponent} from './learning-test-player.component';
 import {LearningLibraryComponent} from './learning-library.component';
 
@@ -33,38 +34,36 @@ export class AppComponent implements OnInit {
  cardUnit:number|null=null; cardIndex=0; revealed=false; deck:any[]=[];
  completed:number[]=[]; learned:string[]=[]; quizResults:any[]=[]; learningTestResults:any[]=[]; authUser:any=null; authBusy=false; firebaseConfigured=false; private cloudSaveWarningShown=false; mobileOpen=false; desktopOpen=true; isMobile=window.matchMedia('(max-width: 800px)').matches;
  constructor(private snack:MatSnackBar,private progressSync:ProgressSyncService,private zone:NgZone){}
- ngOnInit(){this.firebaseConfigured=this.progressSync.configured;const stored=readProgress(localStorage);this.completed=stored.completed;this.learned=stored.learned;this.quizResults=stored.quizResults;this.learningTestResults=stored.learningTestResults;this.applyLocation();window.addEventListener('hashchange',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('pageshow',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
+ ngOnInit(){this.firebaseConfigured=this.progressSync.configured;const stored=readProgress(localStorage);this.completed=stored.completed;this.learned=stored.learned;this.quizResults=stored.quizResults;this.learningTestResults=stored.learningTestResults;this.restorePendingRoute();this.applyLocation();window.addEventListener('popstate',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('pageshow',()=>this.zone.run(()=>this.applyLocation()));window.addEventListener('resize',()=>{this.isMobile=window.matchMedia('(max-width: 800px)').matches;});void this.initializeCloudSync();}
   private progressPayload(){return {completed:this.completed,learned:this.learned,quizResults:this.quizResults,learningTestResults:this.learningTestResults};}
  private save(){writeProgress(localStorage,this.progressPayload());void this.progressSync.saveProgress(this.progressPayload()).then(()=>{this.cloudSaveWarningShown=false;}).catch(error=>{console.error('Cloud progress save failed; local progress remains saved.',error);if(!this.cloudSaveWarningShown){this.cloudSaveWarningShown=true;this.snack.open('Локалният напредък е запазен, но облачната синхронизация не успя. Провери връзката си.','OK',{duration:5000});}});}
  private mergeProgress(cloud:any,local:any){const merged=mergeProgress(cloud,local);this.completed=merged.completed;this.learned=merged.learned;this.quizResults=merged.quizResults;this.learningTestResults=merged.learningTestResults;}
  private async initializeCloudSync(){if(!this.firebaseConfigured)return;try{this.authUser=await this.progressSync.initialize();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,this.progressPayload());this.save();}catch(error){console.error(error);this.snack.open('Не успяхме да синхронизираме прогреса. Локалните данни са запазени.','OK',{duration:3500});}}
  async logoutGoogle(){this.authBusy=true;try{this.authUser=await this.progressSync.logoutGoogle();await this.progressSync.saveProgress(this.progressPayload());this.snack.open('Излезе от Google профила. Продължаваш като гост.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Не успяхме да излезем от профила. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
  async connectGoogle(){if(!this.firebaseConfigured){this.snack.open('Firebase още не е конфигуриран. Виж настройките в README.','OK',{duration:3500});return;}this.authBusy=true;const local=this.progressPayload();try{this.authUser=await this.progressSync.connectGoogle();const cloud=await this.progressSync.loadProgress();this.mergeProgress(cloud,local);this.save();this.snack.open('Google профилът е свързан. Прогресът е синхронизиран.','OK',{duration:3000});}catch(error:any){console.error(error);this.snack.open('Входът с Google не беше успешен. '+(error?.message||''),'OK',{duration:4500});}finally{this.authBusy=false;}}
+ private get basePath(){const href=document.querySelector('base')?.getAttribute('href')||'/';return href.endsWith('/')?href:href+'/';}
+ private restorePendingRoute(){try{const pending=sessionStorage.getItem('__spanish_spa_path');if(pending){sessionStorage.removeItem('__spanish_spa_path');if(pending.startsWith(this.basePath)){history.replaceState({appRoute:true},'',pending);}}}catch(error){console.warn('Could not restore deep link from session storage.',error);}}
  private applyLocation(){
-  const hashParts=location.hash.replace(/^#\/?/,'').split('?');
-  const p=hashParts[0].split('/').filter(Boolean);
-  const hashQuery=new URLSearchParams(hashParts[1]||'');
-  this.dictionaryQuery=new URLSearchParams(location.search).get('q')??hashQuery.get('q')??'';
+  const {segments:p,query}=parseAppLocation(location.pathname,location.search,this.basePath);
+  this.dictionaryQuery=query.get('q')??'';
   if(p[0]==='unit'){this.current=+p[1]||0;this.view='unit'}
-  else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>w[3]===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
+  else if(p[0]==='word'){this.selectedWord=this.vocab.find((w:any)=>String(w[3])===p[1])||null;this.view=this.selectedWord?'word':'dictionary'}
   else if(p[0]==='flashcards'){
     this.cardUnit=p[1]&&p[1]!=='all'?Number(p[1]):null;
     this.view='cards';this.shuffle();
     const id=p[2];
-    if(id){const target=this.vocab.find((w:any)=>w[3]===id);if(target){if(!this.deck.some((w:any)=>w[3]===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>w[3]===id)}}
-  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'} }
+    if(id){const target=this.vocab.find((w:any)=>String(w[3])===id);if(target){if(!this.deck.some((w:any)=>String(w[3])===id))this.deck.unshift(target);this.cardIndex=this.deck.findIndex((w:any)=>String(w[3])===id)}}
+  }else if(p[0]==='new-test'){this.view='new-test'}else if(p[0]==='levels'){this.view='levels'}else if(p[0]==='progress'){this.view='progress'}else if(p[0]==='dictionary'){this.view='dictionary'}else if(p[0]==='tests'){this.view='quiz';this.quizUnit=p[1]==='unit'?+p[2]:null;this.selectedTest=p[1]==='general'?this.tests.find(t=>t.id===p[2])||null:null;this.qIndex=0;this.answers={}}else{this.view='home'}
+ }
  private route(path:string){
   const query=path==='dictionary'&&this.dictionaryQuery.trim()?'?q='+encodeURIComponent(this.dictionaryQuery.trim()):'';
-  const targetHash='#/'+path;
-  const currentQuery=location.search;
-  if(currentQuery!==query)history.replaceState(history.state,'',location.pathname+query+location.hash);
-  if(location.hash!==targetHash)location.hash=targetHash;
-  else this.applyLocation();
+  const target=buildAppLocation(this.basePath,path,query);
+  if(location.pathname+location.search!==target)history.pushState({appRoute:true},'',target);
  }
  updateDictionaryQuery(value:string){
   this.dictionaryQuery=value;
   const query=value.trim()?'?q='+encodeURIComponent(value.trim()):'';
-  history.replaceState({appRoute:true},'',query+'#/dictionary');
+  history.replaceState({appRoute:true},'',buildAppLocation(this.basePath,'dictionary',query));
  }
  get currentUnit(){return this.units[this.current]||this.units[0]}
  get words(){return this.vocab.filter(v=>v[0]===this.current)}
