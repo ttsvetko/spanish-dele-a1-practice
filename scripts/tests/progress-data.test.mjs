@@ -21,6 +21,14 @@ test('merges stable completed unit IDs from cloud and local progress', () => {
   assert.deepEqual(merged.completedUnits, ['unidad-1', 'unidad-2', 'unidad-3']);
 });
 
+test('keeps same unit IDs isolated across levels during cloud merge', () => {
+  const merged = mergeProgress(
+    { completedUnits: ['A1/unidad-1'] },
+    { completedUnits: ['A2/unidad-1'] }
+  );
+  assert.deepEqual(merged.completedUnits, ['A1/unidad-1', 'A2/unidad-1']);
+});
+
 test('deduplicates identified results, keeps newest first and caps history at 100', () => {
   const cloud = Array.from({ length: 70 }, (_, i) => ({ id: String(i), date: new Date(2026, 0, i + 1).toISOString() }));
   const local = [
