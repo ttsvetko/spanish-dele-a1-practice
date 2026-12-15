@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   toggleCompletedUnit,
+  unitProgressKey,
   addLearnedWord,
   prependQuizResult,
   prependLearningTestResult,
@@ -15,13 +16,20 @@ test('marks an A1 unit complete and toggles it back off', () => {
 });
 
 
-test('migrates legacy A1 numeric completion indexes to stable unit IDs', () => {
+test('scopes stable unit progress keys by level', () => {
+  assert.equal(unitProgressKey('A1', 'unidad-1'), 'A1/unidad-1');
+  assert.equal(unitProgressKey('A2', 'unidad-1'), 'A2/unidad-1');
+  assert.notEqual(unitProgressKey('A1', 'unidad-1'), unitProgressKey('A2', 'unidad-1'));
+});
+
+test('migrates legacy A1 numeric completion indexes to level-scoped stable keys', () => {
   const units = [
     { id: 'unidad-0', title: 'Introducción' },
     { id: 'unidad-1', title: 'Unidad 1' },
     { id: 'unidad-2', title: 'Unidad 2' }
   ];
-  assert.deepEqual(migrateLegacyUnitProgress([0, 2, 99], units), ['unidad-0', 'unidad-2']);
+  assert.deepEqual(migrateLegacyUnitProgress([0, 2, 99], units), ['A1/unidad-0', 'A1/unidad-2']);
+  assert.deepEqual(migrateLegacyUnitProgress([1], units, 'A2'), ['A2/unidad-1']);
   assert.deepEqual(migrateLegacyUnitProgress([], units), []);
 });
 
