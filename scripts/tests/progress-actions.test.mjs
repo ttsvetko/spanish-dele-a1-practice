@@ -8,8 +8,7 @@ import {
   prependLearningTestResult,
   emptyProgress,
   migrateLegacyUnitProgress,
-  migrateCompletedUnitKeys,
-  migrateA1Progress
+  migrateCompletedUnitKeys
 } from '../../src/app/progress-actions.mjs';
 
 test('marks an A1 unit complete and toggles it back off', () => {
@@ -109,7 +108,8 @@ test('legacy numeric migration ignores malformed indexes and unknown unit shapes
 
 test('migrates cloud legacy indexes merged after the catalogue has already loaded', () => {
   const units = [{ id: 'unidad-0' }, { id: 'unidad-1' }, { id: 'unidad-2' }];
-  const localAfterInitialMigration = migrateA1Progress({ completed: [0], completedUnits: [] }, units);
+  const migrate = (progress) => ({ ...progress, completedUnits: [...new Set([...migrateCompletedUnitKeys(progress.completedUnits, units, 'A1'), ...migrateLegacyUnitProgress(progress.completed, units, 'A1')])].sort() });
+  const localAfterInitialMigration = migrate({ completed: [0], completedUnits: [] });
   assert.deepEqual(localAfterInitialMigration.completedUnits, ['A1/unidad-0']);
 
   // Simulate a later cloud merge that contributes a legacy numeric completion.
@@ -118,7 +118,7 @@ test('migrates cloud legacy indexes merged after the catalogue has already loade
     completed: [0, 2],
     completedUnits: localAfterInitialMigration.completedUnits
   };
-  const migratedAfterMerge = migrateA1Progress(mergedAfterCloudLoad, units);
+  const migratedAfterMerge = migrate(mergedAfterCloudLoad);
   assert.deepEqual(migratedAfterMerge.completedUnits, ['A1/unidad-0', 'A1/unidad-2']);
-  assert.deepEqual(migrateA1Progress(migratedAfterMerge, units), migratedAfterMerge);
+  assert.deepEqual(migrate(migratedAfterMerge), migratedAfterMerge);
 });
