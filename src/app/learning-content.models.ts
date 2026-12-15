@@ -12,8 +12,8 @@ export interface TrueFalseQuestion extends BaseQuestion { type: 'true-false'; co
 export interface CategorizationQuestion extends BaseQuestion { type: 'categorization'; categories: Array<{ id: string; label: string }>; items: Array<{ id: string; text: string; correctCategoryId: string }>; }
 export type LearningQuestion = SingleChoiceQuestion | MultipleChoiceQuestion | ShortAnswerQuestion | FillInTheBlanksQuestion | MatchingQuestion | OrderingQuestion | TrueFalseQuestion | CategorizationQuestion;
 
-export interface GrammarTopic { id: string; title: string; unitId: string; order?: number; description?: string; path: string; }
-export interface ContentTestEntry { id: string; title: string; description?: string; unitId?: string; order?: number; path: string; }
+export interface GrammarTopic { id: string; title: string; unitId: string; order?: number; description?: string; html: string; path: string; }
+export interface ContentTestEntry { id: string; title: string; description?: string; unitId?: string; order?: number; content: LearningTest; path: string; }
 export interface LearningUnit { id: string; title: string; }
 export interface LearningLevelEntry {
   id: LearningLevel;
