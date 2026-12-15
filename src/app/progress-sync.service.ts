@@ -8,7 +8,7 @@ import {
   Firestore, doc, getDoc, getFirestore, serverTimestamp, setDoc
 } from 'firebase/firestore';
 import { firebaseConfig, firebaseConfigured } from './firebase-config';
-import { SerializedWriteQueue } from './progress-data.mjs';
+import { SerializedWriteQueue } from './progress-data';
 
 @Injectable({ providedIn: 'root' })
 export class ProgressSyncService {
