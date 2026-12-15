@@ -1,0 +1,55 @@
+<section class="library-shell">
+  <header class="library-header">
+    <p class="eyebrow">PLAN DE ESTUDIOS · CEFR</p>
+    <h1>Учебни нива</h1>
+    <p>Избери ниво, за да разгледаш наличните уроци, граматика и тестове.</p>
+  </header>
+  @if (loading) { <p class="state">Зареждам учебния каталог…</p> }
+  @else if (error && !manifest) { <div class="state error" role="alert">{{ error }}</div> }
+  @else {
+    <nav class="level-grid" aria-label="Избор на езиково ниво">
+      @for (level of levels; track level.id) {
+        <button type="button" class="level-card" [class.selected]="selectedLevel === level.id" [disabled]="level.status !== 'available'" (click)="selectLevel(level)">
+          <span class="level-code">{{ level.id }}</span>
+          <strong>{{ level.title }}</strong>
+          <small>{{ level.subtitle }}</small>
+          <span class="level-status">{{ level.status === 'available' ? 'Налично' : 'Предстои' }}</span>
+        </button>
+      }
+    </nav>
+    @if (activeLevel; as level) {
+      <section class="level-overview">
+        <div><p class="eyebrow">{{ level.id }} · CONTENIDO</p><h2>{{ level.title }}</h2><p>{{ level.subtitle }}</p></div>
+        <div class="level-stats"><span>{{ level.units }} урока</span><span>{{ level.grammar.length }} граматични теми</span><span>{{ level.tests.length }} теста</span></div>
+      </section>
+      @if (level.status === 'planned') {
+        <div class="coming-soon"><h3>Съдържанието за {{ level.id }} предстои</h3><p>Нивото е включено в структурата на платформата, но все още няма публикувани уроци, граматика или тестове.</p></div>
+      } @else {
+        <div class="library-columns">
+          <aside class="library-list">
+            <h3>Граматика · Gramática</h3>
+            @if (level.grammar.length) {
+              @for (topic of level.grammar; track topic.id) {
+                <button type="button" class="topic-link" [class.active]="selectedTopic?.id === topic.id" (click)="selectGrammar(topic)">
+                  <span>{{ topic.title }}</span><small>{{ topic.unitId || level.id }}</small>
+                </button>
+              }
+            } @else { <p class="empty">Все още няма добавени граматични теми.</p> }
+            <h3 class="tests-heading">Тестове · Práctica</h3>
+            @if (level.tests.length) {
+              @for (test of level.tests; track test.id) {
+                <article class="test-link"><strong>{{ test.title }}</strong><p>{{ test.description }}</p><button type="button" (click)="openTest.emit(test)">Отвори тест →</button></article>
+              }
+            } @else { <p class="empty">Все още няма публикувани тестове.</p> }
+          </aside>
+          <article class="grammar-panel">
+            @if (grammarLoading) { <p class="state">Зареждам граматиката…</p> }
+            @else if (error) { <p class="state error" role="alert">{{ error }}</p> }
+            @else if (grammar) { <div class="markdown-content" [innerHTML]="renderMarkdown(grammar.markdown)"></div> }
+            @else { <p class="empty">Избери граматична тема от списъка.</p> }
+          </article>
+        </div>
+      }
+    }
+  }
+</section>
