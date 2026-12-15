@@ -25,3 +25,13 @@ export function buildAppLocation(basePath, routePath = '', query = '') {
   const normalizedQuery = query ? (query.startsWith('?') ? query : '?' + query) : '';
   return pathname + normalizedQuery;
 }
+
+export function migrateLegacyHash(hash, search = '', basePath = '/') {
+  if (!String(hash || '').startsWith('#/')) return null;
+  const legacy = String(hash).slice(2);
+  const separator = legacy.indexOf('?');
+  const routePath = separator < 0 ? legacy : legacy.slice(0, separator);
+  const hashQuery = separator < 0 ? '' : legacy.slice(separator + 1);
+  const query = search || (hashQuery ? '?' + hashQuery : '');
+  return buildAppLocation(basePath, routePath, query);
+}
