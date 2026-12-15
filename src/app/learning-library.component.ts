@@ -1,6 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component, EventEmitter, OnInit, Output } from '@angular/core';
-import { ContentTestEntry, GrammarDocument, GrammarTopic, LearningContentManifest, LearningLevel, LearningLevelEntry } from './learning-content.models';
+import { ContentTestEntry, GrammarDocument, GrammarTopic, LearningContentCatalog, LearningLevel, LearningLevelEntry } from './learning-content.models';
 import { LearningContentService } from './learning-content.service';
 
 @Component({
@@ -13,7 +13,7 @@ import { LearningContentService } from './learning-content.service';
 export class LearningLibraryComponent implements OnInit {
   @Output() openTest = new EventEmitter<ContentTestEntry>();
   @Output() levelSelected = new EventEmitter<string>();
-  manifest: LearningContentManifest | null = null;
+  catalog: LearningContentCatalog | null = null;
   selectedLevel: LearningLevel | null = null;
   selectedTopic: GrammarTopic | null = null;
   grammar: GrammarDocument | null = null;
@@ -27,14 +27,14 @@ export class LearningLibraryComponent implements OnInit {
 
   private async load(): Promise<void> {
     try {
-      this.manifest = await this.content.loadManifest();
+      this.catalog = await this.content.loadCatalog();
 
     } catch (error) {
       this.error = error instanceof Error ? error.message : 'Учебното съдържание не можа да бъде заредено.';
     } finally { this.loading = false; }
   }
 
-  get levels(): LearningLevelEntry[] { return this.manifest?.levels || []; }
+  get levels(): LearningLevelEntry[] { return this.catalog?.levels || []; }
   get activeLevel(): LearningLevelEntry | undefined { return this.selectedLevel ? this.levels.find(level => level.id === this.selectedLevel) : undefined; }
 
   async selectLevel(level: LearningLevelEntry): Promise<void> {
